@@ -1,0 +1,504 @@
+{
+  "source_sha256": "ee1e7fa6df8c8069c60435970622fd6d130dbe30f470fe9d728a238544ea02d2",
+  "scores": {
+    "2695": {
+      "reason": "format"
+    },
+    "2696": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2712": {
+      "reason": "format"
+    },
+    "2715": {
+      "reason": "length"
+    },
+    "2733": {
+      "reason": "format"
+    },
+    "2739": {
+      "reason": "length"
+    },
+    "2748": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2688": {
+      "reason": null,
+      "probabilities": [
+        0.7447831034660339,
+        0.23028017580509186,
+        0.024936744943261147
+      ]
+    },
+    "2689": {
+      "reason": null,
+      "probabilities": [
+        0.09859370440244675,
+        0.6876758337020874,
+        0.21373048424720764
+      ],
+      "retained_prefix": "In the heart of a fable, the opening sequence transports viewers straight into a world so vast it's hard to grasp."
+    },
+    "2690": {
+      "reason": null,
+      "probabilities": [
+        0.9077972769737244,
+        0.08275952190160751,
+        0.009443162940442562
+      ]
+    },
+    "2691": {
+      "reason": null,
+      "probabilities": [
+        0.005820231046527624,
+        0.043550919741392136,
+        0.9506288766860962
+      ]
+    },
+    "2692": {
+      "reason": null,
+      "probabilities": [
+        0.8968200087547302,
+        0.09602787345647812,
+        0.00715209124609828
+      ]
+    },
+    "2693": {
+      "reason": null,
+      "probabilities": [
+        0.015230011194944382,
+        0.5901719331741333,
+        0.3945980668067932
+      ],
+      "retained_prefix": "Warriors clash as they fight to secure gold, with each team's captain trying to outwit and outperform the other."
+    },
+    "2694": {
+      "reason": null,
+      "probabilities": [
+        0.8774781823158264,
+        0.11432735621929169,
+        0.008194450289011002
+      ],
+      "retained_prefix": "The documentary fails to capture genuine friendship's essence because of its overly formal approach to characters and settings, instead focusing on shallow relationships that often lack depth and warmth."
+    },
+    "2697": {
+      "reason": null,
+      "probabilities": [
+        0.008921751752495766,
+        0.5362332463264465,
+        0.45484501123428345
+      ]
+    },
+    "2698": {
+      "reason": null,
+      "probabilities": [
+        0.9054571986198425,
+        0.08863961696624756,
+        0.005903215613216162
+      ]
+    },
+    "2699": {
+      "reason": null,
+      "probabilities": [
+        0.005286989267915487,
+        0.03756048530340195,
+        0.9571524858474731
+      ],
+      "retained_prefix": "Innovative score sets mood, captures the essence of opera with wit and flair. Perfect complement to Wagner's music – dynamic yet elegant in every scene."
+    },
+    "2700": {
+      "reason": null,
+      "probabilities": [
+        0.6234182715415955,
+        0.3593207001686096,
+        0.01726100966334343
+      ]
+    },
+    "2701": {
+      "reason": null,
+      "probabilities": [
+        0.006346025504171848,
+        0.1478935182094574,
+        0.8457604050636292
+      ]
+    },
+    "2702": {
+      "reason": null,
+      "probabilities": [
+        0.9167358875274658,
+        0.07650664448738098,
+        0.006757523398846388
+      ]
+    },
+    "2703": {
+      "reason": null,
+      "probabilities": [
+        0.0026788064278662205,
+        0.018069187179207802,
+        0.9792520403862
+      ],
+      "retained_prefix": "The supporting cast comes alive in this cinematic masterpiece, providing a depth that enhances the main hero's journey."
+    },
+    "2704": {
+      "reason": null,
+      "probabilities": [
+        0.8504525423049927,
+        0.1343865692615509,
+        0.015160818584263325
+      ],
+      "retained_prefix": "The soundtrack was just plain drab, lacking in emotion and signature tracks that evoked feelings of nostalgia or joy."
+    },
+    "2705": {
+      "reason": null,
+      "probabilities": [
+        0.004290998913347721,
+        0.024742957204580307,
+        0.970966100692749
+      ],
+      "retained_prefix": "This cinematic experience left me breathless, with breathtaking imagery capturing the essence of the journey through the uncharted territory."
+    },
+    "2706": {
+      "reason": null,
+      "probabilities": [
+        0.9125953912734985,
+        0.08007238805294037,
+        0.00733217503875494
+      ],
+      "retained_prefix": "On the tongue-tied bloopers, this family comedy fails like a perfectly dead tree: its characters are all too predictable with a few laughs from unexpected directions."
+    },
+    "2707": {
+      "reason": null,
+      "probabilities": [
+        0.0023226423654705286,
+        0.018184369429945946,
+        0.9794929623603821
+      ]
+    },
+    "2708": {
+      "reason": null,
+      "probabilities": [
+        0.18246237933635712,
+        0.6212249398231506,
+        0.19631266593933105
+      ],
+      "retained_prefix": "In this sports flick, the heart is on the shoulders of a few over the heads, with the game itself overshadowing all else."
+    },
+    "2709": {
+      "reason": null,
+      "probabilities": [
+        0.0022486753296107054,
+        0.13251814246177673,
+        0.8652331829071045
+      ]
+    },
+    "2710": {
+      "reason": null,
+      "probabilities": [
+        0.31684407591819763,
+        0.5562852025032043,
+        0.12687072157859802
+      ],
+      "retained_prefix": "Imagine this movie: In a world where every puppeteer is supposed to be the perfect master, yet in each performance there's a tiny imperfection."
+    },
+    "2711": {
+      "reason": null,
+      "probabilities": [
+        0.7358059883117676,
+        0.25288212299346924,
+        0.011311850510537624
+      ]
+    },
+    "2713": {
+      "reason": null,
+      "probabilities": [
+        0.0026714091654866934,
+        0.025929251685738564,
+        0.9713993072509766
+      ],
+      "retained_prefix": "The director skillfully weaves intricate plots, balancing humor with heartwarming moments. Young friends find solace in each other’s company and their shared adventures."
+    },
+    "2714": {
+      "reason": null,
+      "probabilities": [
+        0.8177481889724731,
+        0.17392103374004364,
+        0.008330815471708775
+      ],
+      "retained_prefix": "At first glance, this heist feels like a setup rather than a good idea. Too much is revealed too soon, leaving much to guess about the outcome."
+    },
+    "2716": {
+      "reason": null,
+      "probabilities": [
+        0.813317060470581,
+        0.17332036793231964,
+        0.013362620025873184
+      ]
+    },
+    "2717": {
+      "reason": null,
+      "probabilities": [
+        0.009530032984912395,
+        0.09899242967367172,
+        0.8914775848388672
+      ],
+      "retained_prefix": "The cinematography captured the essence of rugged terrain perfectly. The grandeur was enhanced by meticulous brushstrokes and a dynamic balance between low angle shots and sharp, detailed vistas."
+    },
+    "2718": {
+      "reason": null,
+      "probabilities": [
+        0.7430183291435242,
+        0.2477956861257553,
+        0.00918602105230093
+      ],
+      "retained_prefix": "In edits that sometimes drag us down, it seems—sometimes like a misaligned montage through a forgotten film sequence."
+    },
+    "2719": {
+      "reason": null,
+      "probabilities": [
+        0.7908753752708435,
+        0.19441911578178406,
+        0.014705419540405273
+      ]
+    },
+    "2720": {
+      "reason": null,
+      "probabilities": [
+        0.5565108060836792,
+        0.3682701289653778,
+        0.0752190351486206
+      ],
+      "retained_prefix": "In an animated movie that seemed destined for failure, director's hand didn't waver in their quest for emotional restraint."
+    },
+    "2721": {
+      "reason": null,
+      "probabilities": [
+        0.003207800444215536,
+        0.0788150355219841,
+        0.9179772138595581
+      ],
+      "retained_prefix": "In a film that defies genre conventions, the climax of \"Fog City\" is a pivotal moment where both plot thrills and character depth are realized."
+    },
+    "2722": {
+      "reason": null,
+      "probabilities": [
+        0.7923004627227783,
+        0.194766566157341,
+        0.012932980433106422
+      ]
+    },
+    "2723": {
+      "reason": null,
+      "probabilities": [
+        0.0174577459692955,
+        0.4062209129333496,
+        0.5763213634490967
+      ]
+    },
+    "2724": {
+      "reason": null,
+      "probabilities": [
+        0.9092681407928467,
+        0.0828230082988739,
+        0.007908850908279419
+      ]
+    },
+    "2725": {
+      "reason": null,
+      "probabilities": [
+        0.671308159828186,
+        0.2997850179672241,
+        0.028906863182783127
+      ]
+    },
+    "2726": {
+      "reason": null,
+      "probabilities": [
+        0.5289095044136047,
+        0.4229399263858795,
+        0.04815058037638664
+      ]
+    },
+    "2727": {
+      "reason": null,
+      "probabilities": [
+        0.0029477665666490793,
+        0.04999226704239845,
+        0.9470599293708801
+      ],
+      "retained_prefix": "The funny family struggles unfold beautifully, highlighting unexpected comedic moments between two charming teenagers as they navigate their relationship in a bittersweet romantic comedy."
+    },
+    "2728": {
+      "reason": null,
+      "probabilities": [
+        0.14684249460697174,
+        0.8166958093643188,
+        0.03646160662174225
+      ],
+      "retained_prefix": "In this ghost-ridden film, the camera drifts through a graveyard where the only sound is the eerie rustling of leaves and the distant hum of a clock."
+    },
+    "2729": {
+      "reason": null,
+      "probabilities": [
+        0.0028989913407713175,
+        0.03645775839686394,
+        0.9606432914733887
+      ]
+    },
+    "2730": {
+      "reason": null,
+      "probabilities": [
+        0.7970913648605347,
+        0.1942249983549118,
+        0.008683702908456326
+      ],
+      "retained_prefix": "In the harrowing tale of lost souls bound for redemption, the documentary paints a grim picture of a forsaken church beneath a stormy sky."
+    },
+    "2731": {
+      "reason": null,
+      "probabilities": [
+        0.002994946436956525,
+        0.022611187770962715,
+        0.9743938446044922
+      ]
+    },
+    "2732": {
+      "reason": null,
+      "probabilities": [
+        0.8977160453796387,
+        0.09564466029405594,
+        0.006639244966208935
+      ]
+    },
+    "2734": {
+      "reason": null,
+      "probabilities": [
+        0.8110259771347046,
+        0.17945076525211334,
+        0.009523296728730202
+      ]
+    },
+    "2735": {
+      "reason": null,
+      "probabilities": [
+        0.09787809103727341,
+        0.6498854160308838,
+        0.2522365152835846
+      ]
+    },
+    "2736": {
+      "reason": null,
+      "probabilities": [
+        0.8685572743415833,
+        0.12159272283315659,
+        0.00984992552548647
+      ]
+    },
+    "2737": {
+      "reason": null,
+      "probabilities": [
+        0.0026659746654331684,
+        0.04323064163327217,
+        0.954103410243988
+      ]
+    },
+    "2738": {
+      "reason": null,
+      "probabilities": [
+        0.4615210294723511,
+        0.5220877528190613,
+        0.016391243785619736
+      ]
+    },
+    "2740": {
+      "reason": null,
+      "probabilities": [
+        0.7241957783699036,
+        0.2591572403907776,
+        0.016646986827254295
+      ]
+    },
+    "2741": {
+      "reason": null,
+      "probabilities": [
+        0.004202195443212986,
+        0.07058754563331604,
+        0.9252102971076965
+      ],
+      "retained_prefix": "While the plot unfolds, the characters grow stronger through the raw emotions they encounter, proving that love always finds a way."
+    },
+    "2742": {
+      "reason": null,
+      "probabilities": [
+        0.9250913262367249,
+        0.06921178847551346,
+        0.005696855019778013
+      ]
+    },
+    "2743": {
+      "reason": null,
+      "probabilities": [
+        0.004754477180540562,
+        0.04857965558767319,
+        0.94666588306427
+      ]
+    },
+    "2744": {
+      "reason": null,
+      "probabilities": [
+        0.7239648103713989,
+        0.2611812353134155,
+        0.014853953383862972
+      ]
+    },
+    "2745": {
+      "reason": null,
+      "probabilities": [
+        0.004376279655843973,
+        0.021434172987937927,
+        0.9741895794868469
+      ]
+    },
+    "2746": {
+      "reason": null,
+      "probabilities": [
+        0.9193499088287354,
+        0.07522252947092056,
+        0.005427636671811342
+      ]
+    },
+    "2747": {
+      "reason": null,
+      "probabilities": [
+        0.47846975922584534,
+        0.49264445900917053,
+        0.02888573706150055
+      ],
+      "retained_prefix": "Doubtful as her performance was—perhaps even more likely a misunderstanding—I believe she put the ball in play, and the rest is history."
+    },
+    "2749": {
+      "reason": null,
+      "probabilities": [
+        0.0026775291189551353,
+        0.04609124734997749,
+        0.9512313008308411
+      ]
+    },
+    "2750": {
+      "reason": null,
+      "probabilities": [
+        0.9239534139633179,
+        0.06962192803621292,
+        0.006424722261726856
+      ]
+    },
+    "2751": {
+      "reason": null,
+      "probabilities": [
+        0.0018317385111004114,
+        0.04449424147605896,
+        0.9536740183830261
+      ],
+      "retained_prefix": "Opening scene: Bright sunlight bathes the bustling market square under the neon lights of its street food vendors. Customers swarm around, excited by a tantalizing aroma."
+    }
+  }
+}

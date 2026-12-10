@@ -1,0 +1,491 @@
+{
+  "source_sha256": "ff3e2a98ec1c2a6adc40656f1e08f408377372be5c7f530bb3f4035bc9774ae7",
+  "scores": {
+    "1352": {
+      "reason": "length"
+    },
+    "1355": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1369": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1370": {
+      "reason": "language"
+    },
+    "1371": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1377": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1392": {
+      "reason": "format"
+    },
+    "1398": {
+      "reason": "language"
+    },
+    "1400": {
+      "reason": "format"
+    },
+    "1404": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1407": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1344": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.02712034247815609,
+        0.0933777391910553,
+        0.8795018792152405
+      ]
+    },
+    "1345": {
+      "reason": null,
+      "probabilities": [
+        0.0019139484502375126,
+        0.028950853273272514,
+        0.9691351652145386
+      ]
+    },
+    "1346": {
+      "reason": null,
+      "probabilities": [
+        0.8610881567001343,
+        0.13057664036750793,
+        0.008335229940712452
+      ],
+      "retained_prefix": "A lack of flair and execution in the script, leading to uninspired performances by characters."
+    },
+    "1347": {
+      "reason": null,
+      "probabilities": [
+        0.12301044166088104,
+        0.32292062044143677,
+        0.5540688633918762
+      ]
+    },
+    "1348": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0025686270091682673,
+        0.07019472122192383,
+        0.9272366762161255
+      ],
+      "retained_prefix": "The air was thick with anticipation as the filmmakers meticulously prepared for their immersive journey through time."
+    },
+    "1349": {
+      "reason": null,
+      "probabilities": [
+        0.0030458387918770313,
+        0.010940629057586193,
+        0.9860135912895203
+      ]
+    },
+    "1350": {
+      "reason": null,
+      "probabilities": [
+        0.4510137736797333,
+        0.48325055837631226,
+        0.06573568284511566
+      ]
+    },
+    "1351": {
+      "reason": null,
+      "probabilities": [
+        0.03977341949939728,
+        0.4582725465297699,
+        0.5019540786743164
+      ],
+      "retained_prefix": "Cheerful chaos reigns among the characters as Charlie, the main protagonist, effortlessly combines juggling elements with comedic timing."
+    },
+    "1353": {
+      "reason": null,
+      "probabilities": [
+        0.002347684232518077,
+        0.05957484245300293,
+        0.9380775094032288
+      ],
+      "retained_prefix": "The final days of the game were filled with excitement as the sun dipped below the horizon, casting shadows over the stadium."
+    },
+    "1354": {
+      "reason": null,
+      "probabilities": [
+        0.8574523329734802,
+        0.13412995636463165,
+        0.00841774232685566
+      ]
+    },
+    "1356": {
+      "reason": null,
+      "probabilities": [
+        0.6164476275444031,
+        0.33274850249290466,
+        0.05080382525920868
+      ],
+      "retained_prefix": "There's always room for the unexpected in games. On some shows, the dialogue comes across as a cheap tangle. The comedy, while enjoyable, is uneven at best."
+    },
+    "1357": {
+      "reason": null,
+      "probabilities": [
+        0.28115203976631165,
+        0.6795963644981384,
+        0.03925164416432381
+      ],
+      "retained_prefix": "Chaos swirled as eerie shadows danced among the walls, each frame a stark canvas of suspense, capturing fleeting moments like neon lights flicker on a wall."
+    },
+    "1358": {
+      "reason": null,
+      "probabilities": [
+        0.8170304894447327,
+        0.17200429737567902,
+        0.010965220630168915
+      ],
+      "retained_prefix": "The war score, though lavish, failed to project action or emotion effectively. It often served more as a background tune than primary driving force of cinematic battles."
+    },
+    "1359": {
+      "reason": null,
+      "probabilities": [
+        0.002042822539806366,
+        0.022823624312877655,
+        0.9751335978507996
+      ],
+      "retained_prefix": "In this highly anticipated romantic comedy, the pacing is seamlessly managed, ensuring every scene flows effortlessly, leaving viewers wanting more."
+    },
+    "1360": {
+      "reason": null,
+      "probabilities": [
+        0.8868299722671509,
+        0.10549075156450272,
+        0.007679258473217487
+      ]
+    },
+    "1361": {
+      "reason": null,
+      "probabilities": [
+        0.003513192757964134,
+        0.03357817605137825,
+        0.9629086852073669
+      ]
+    },
+    "1362": {
+      "reason": null,
+      "probabilities": [
+        0.8724409937858582,
+        0.117808997631073,
+        0.009750126861035824
+      ]
+    },
+    "1363": {
+      "reason": null,
+      "probabilities": [
+        0.004613295663148165,
+        0.27776476740837097,
+        0.717621922492981
+      ],
+      "retained_prefix": "In the riveting film adaptation of his legendary novel, James Bond returns as James Bond III, who is no less brash or stoic than he was in his time to command."
+    },
+    "1364": {
+      "reason": null,
+      "probabilities": [
+        0.8274127244949341,
+        0.16367538273334503,
+        0.008911882527172565
+      ]
+    },
+    "1365": {
+      "reason": null,
+      "probabilities": [
+        0.013955937698483467,
+        0.4952593147754669,
+        0.49078479409217834
+      ],
+      "retained_prefix": "In the air there buzzed news of a movie so high, where the lights shimmered above the stage, and every screen was a stage itself, no time for mere numbers."
+    },
+    "1366": {
+      "reason": null,
+      "probabilities": [
+        0.8539360165596008,
+        0.13806308805942535,
+        0.008000891655683517
+      ]
+    },
+    "1367": {
+      "reason": null,
+      "probabilities": [
+        0.07016754895448685,
+        0.8674198985099792,
+        0.062412552535533905
+      ],
+      "retained_prefix": "In a world where dreams collide with reality, a young protagonist stumbles upon a hidden universe."
+    },
+    "1368": {
+      "reason": null,
+      "probabilities": [
+        0.9121127724647522,
+        0.08338262140750885,
+        0.004504691809415817
+      ],
+      "retained_prefix": "The family dynamic was strained, and their interactions with each other often left them feeling isolated and frustrated. No love, just strict rules, and it's not fair."
+    },
+    "1372": {
+      "reason": null,
+      "probabilities": [
+        0.8084335327148438,
+        0.179458349943161,
+        0.012108094058930874
+      ]
+    },
+    "1373": {
+      "reason": null,
+      "probabilities": [
+        0.003751588985323906,
+        0.039837680757045746,
+        0.9564107656478882
+      ],
+      "retained_prefix": "In this documentary, the cinematography beautifully captures the textures of the landscapes. The lighting, composed with subtle gradients, adds depth to the serene environment, enhancing the viewer's immersion."
+    },
+    "1374": {
+      "reason": null,
+      "probabilities": [
+        0.895450234413147,
+        0.09592995047569275,
+        0.00861988216638565
+      ],
+      "retained_prefix": "The alien creature we saw was as heartless as a blade, devoid of all empathy or compassion."
+    },
+    "1375": {
+      "reason": null,
+      "probabilities": [
+        0.03185223042964935,
+        0.32218247652053833,
+        0.6459652185440063
+      ],
+      "retained_prefix": "The crisp cinematography brings the world of the absurd film to life with its vivid color contrasts."
+    },
+    "1376": {
+      "reason": null,
+      "probabilities": [
+        0.9298638701438904,
+        0.06447357684373856,
+        0.005662631243467331
+      ]
+    },
+    "1378": {
+      "reason": null,
+      "probabilities": [
+        0.40359675884246826,
+        0.48463839292526245,
+        0.11176485568284988
+      ],
+      "retained_prefix": "One reviewer noted that her son's favorite song - \"My Heart Will Go On\" - was performed by a man who looked like a rock star but had no voice at all!"
+    },
+    "1379": {
+      "reason": null,
+      "probabilities": [
+        0.005342687014490366,
+        0.28268948197364807,
+        0.7119677662849426
+      ],
+      "retained_prefix": "When two souls meet, their bonds strengthen, akin to passing by a familiar path."
+    },
+    "1380": {
+      "reason": null,
+      "probabilities": [
+        0.8785359859466553,
+        0.11319776624441147,
+        0.008266180753707886
+      ]
+    },
+    "1381": {
+      "reason": null,
+      "probabilities": [
+        0.006640587002038956,
+        0.12000013887882233,
+        0.8733592629432678
+      ],
+      "retained_prefix": "Innovative documentary employs minimalist storytelling that effectively distills complex subjects into digestible segments. Visuals expertly portray moments of profound humanity through evocative cinematography."
+    },
+    "1382": {
+      "reason": null,
+      "probabilities": [
+        0.14185108244419098,
+        0.540115237236023,
+        0.3180336654186249
+      ],
+      "retained_prefix": "The chemistry between the main leads was a recipe for comedic mishaps, with each character’s quirks leading to hilarious misunderstandings."
+    },
+    "1383": {
+      "reason": null,
+      "probabilities": [
+        0.009689769707620144,
+        0.08837756514549255,
+        0.9019326567649841
+      ]
+    },
+    "1384": {
+      "reason": null,
+      "probabilities": [
+        0.06560344994068146,
+        0.8200123310089111,
+        0.1143842488527298
+      ]
+    },
+    "1385": {
+      "reason": null,
+      "probabilities": [
+        0.005816649179905653,
+        0.1191072016954422,
+        0.875076174736023
+      ]
+    },
+    "1386": {
+      "reason": null,
+      "probabilities": [
+        0.9217178821563721,
+        0.07226894050836563,
+        0.006013095378875732
+      ],
+      "retained_prefix": "The final installment of this tense war drama falls apart like a bad-humor-fisted slapstick sketch, leaving the viewer wondering at how the curtain will never come up."
+    },
+    "1387": {
+      "reason": null,
+      "probabilities": [
+        0.002225058851763606,
+        0.02378150261938572,
+        0.9739934206008911
+      ]
+    },
+    "1388": {
+      "reason": null,
+      "probabilities": [
+        0.9054514169692993,
+        0.08437249809503555,
+        0.010176118463277817
+      ],
+      "retained_prefix": "In the underwhelming \"Big Bear Boys\" animated feature, the supporting cast is less than stellar, with actors who lack depth and range."
+    },
+    "1389": {
+      "reason": null,
+      "probabilities": [
+        0.004133081994950771,
+        0.07448273152112961,
+        0.9213842153549194
+      ]
+    },
+    "1390": {
+      "reason": null,
+      "probabilities": [
+        0.8922265768051147,
+        0.10224346816539764,
+        0.005529941525310278
+      ]
+    },
+    "1391": {
+      "reason": null,
+      "probabilities": [
+        0.0024275267496705055,
+        0.02789527364075184,
+        0.9696772694587708
+      ]
+    },
+    "1393": {
+      "reason": null,
+      "probabilities": [
+        0.0866183415055275,
+        0.6280179619789124,
+        0.28536370396614075
+      ],
+      "retained_prefix": "At first glance, the documentary-style films like this might be viewed as dated. However, the production design elevates the characters and their story arc above mere entertainment."
+    },
+    "1394": {
+      "reason": null,
+      "probabilities": [
+        0.24160979688167572,
+        0.6294327974319458,
+        0.1289573460817337
+      ],
+      "retained_prefix": "The suspense was palpable from the start, almost like someone had sealed the room with a few drops of sweat."
+    },
+    "1395": {
+      "reason": null,
+      "probabilities": [
+        0.0029886316042393446,
+        0.014465902000665665,
+        0.9825454950332642
+      ],
+      "retained_prefix": "What an exhilarating plot! The chemistry within the duo of Jack and Sarah was palpable as they meticulously planned each move, their bond unwavering despite the odds."
+    },
+    "1396": {
+      "reason": null,
+      "probabilities": [
+        0.6811854839324951,
+        0.30756065249443054,
+        0.011253846809267998
+      ],
+      "retained_prefix": "In \"The Last Ride of the Bluey\" (H.R. Giger), the opening montage fails to jibe seamlessly with the action sequence, causing a brief pause that serves little purpose."
+    },
+    "1397": {
+      "reason": null,
+      "probabilities": [
+        0.01516592875123024,
+        0.6131789684295654,
+        0.3716551661491394
+      ],
+      "retained_prefix": "In the opening sequence, the cinematography transforms the vast, unencumbered landscape of the Western backcountry into a dense, moody black-and-white tableau."
+    },
+    "1399": {
+      "reason": null,
+      "probabilities": [
+        0.04046661779284477,
+        0.24256274104118347,
+        0.7169706225395203
+      ],
+      "retained_prefix": "In a world where dreams are but shadows of sorrow, \"The Rain That Never Falls\" shines with raw, honest beauty."
+    },
+    "1401": {
+      "reason": null,
+      "probabilities": [
+        0.004064107779413462,
+        0.11660382896661758,
+        0.8793320655822754
+      ],
+      "retained_prefix": "The dialogue in this coming-of-age drama is sharp with humor and authenticity, showcasing the filmmakers' ability to convey the characters' emotions through their words."
+    },
+    "1402": {
+      "reason": null,
+      "probabilities": [
+        0.7247269749641418,
+        0.24496044218540192,
+        0.030312607064843178
+      ],
+      "retained_prefix": "Despite its captivating screenplay, the cinematography of \"The Road\" seemed somewhat stale and devoid of visual interest."
+    },
+    "1403": {
+      "reason": null,
+      "probabilities": [
+        0.0054054055362939835,
+        0.06932004541158676,
+        0.9252746105194092
+      ]
+    },
+    "1405": {
+      "reason": null,
+      "probabilities": [
+        0.0050988830626010895,
+        0.026992911472916603,
+        0.9679082036018372
+      ]
+    },
+    "1406": {
+      "reason": null,
+      "probabilities": [
+        0.8179280757904053,
+        0.1633591502904892,
+        0.018712807446718216
+      ]
+    }
+  }
+}

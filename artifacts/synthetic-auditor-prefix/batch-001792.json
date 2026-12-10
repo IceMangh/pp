@@ -1,0 +1,501 @@
+{
+  "source_sha256": "4396de806bf7e07d9d462bac5bae28d8113c09925d76f1ff2cb4173d12ed4f03",
+  "scores": {
+    "1796": {
+      "reason": "language"
+    },
+    "1799": {
+      "reason": "length"
+    },
+    "1808": {
+      "reason": "length"
+    },
+    "1821": {
+      "reason": "length"
+    },
+    "1827": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1832": {
+      "reason": "length"
+    },
+    "1833": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1834": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1846": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1792": {
+      "reason": null,
+      "probabilities": [
+        0.8533369898796082,
+        0.13951200246810913,
+        0.007151000201702118
+      ],
+      "retained_prefix": "The film fell flat on its comic timing drive, taking a break from its premise and straying into wacky tropes."
+    },
+    "1793": {
+      "reason": null,
+      "probabilities": [
+        0.005077999085187912,
+        0.13767120242118835,
+        0.8572508096694946
+      ]
+    },
+    "1794": {
+      "reason": null,
+      "probabilities": [
+        0.8668311238288879,
+        0.12574897706508636,
+        0.007419870235025883
+      ],
+      "retained_prefix": "The music's rhythm was marred by awkward melodies, leaving the storytelling weak. The editing became a challenge as the film seemed lost in a sea of disjointed shots."
+    },
+    "1795": {
+      "reason": null,
+      "probabilities": [
+        0.004492602776736021,
+        0.08117097616195679,
+        0.9143364429473877
+      ]
+    },
+    "1797": {
+      "reason": null,
+      "probabilities": [
+        0.004253846127539873,
+        0.01706709712743759,
+        0.9786791205406189
+      ],
+      "retained_prefix": "In this visually arresting production, the cinematography's attention to detail pays off in breathtaking storytelling. The film's pacing is perfect, with slow-motion shots creating moments of profound depth."
+    },
+    "1798": {
+      "reason": null,
+      "probabilities": [
+        0.9347434043884277,
+        0.059224024415016174,
+        0.0060325730592012405
+      ]
+    },
+    "1800": {
+      "reason": null,
+      "probabilities": [
+        0.736635684967041,
+        0.2369929850101471,
+        0.026371344923973083
+      ],
+      "retained_prefix": "The protagonist's performance was nothing short of... unconvincing."
+    },
+    "1801": {
+      "reason": null,
+      "probabilities": [
+        0.004604514222592115,
+        0.07818614691495895,
+        0.9172093868255615
+      ],
+      "retained_prefix": "The documentary narrative was intricate yet cohesive, seamlessly interweaving historical events into visual performances that were equally immersive and lifelike."
+    },
+    "1802": {
+      "reason": null,
+      "probabilities": [
+        0.8825161457061768,
+        0.11169486492872238,
+        0.005788995884358883
+      ]
+    },
+    "1803": {
+      "reason": null,
+      "probabilities": [
+        0.012897827662527561,
+        0.33532246947288513,
+        0.6517797112464905
+      ]
+    },
+    "1804": {
+      "reason": null,
+      "probabilities": [
+        0.014565715566277504,
+        0.3167307674884796,
+        0.6687034368515015
+      ]
+    },
+    "1805": {
+      "reason": null,
+      "probabilities": [
+        0.003383270464837551,
+        0.020350804552435875,
+        0.9762659072875977
+      ]
+    },
+    "1806": {
+      "reason": null,
+      "probabilities": [
+        0.8860393166542053,
+        0.1080821305513382,
+        0.005878649652004242
+      ],
+      "retained_prefix": "The plot was predictable and convoluted with awkward dialogue scenes that felt forced, leaving the audience feeling neglected. The chemistry between John and Kate seemed strained despite their initial chemistry."
+    },
+    "1807": {
+      "reason": null,
+      "probabilities": [
+        0.003611266380175948,
+        0.7086191177368164,
+        0.2877696454524994
+      ],
+      "retained_prefix": "The movie clocked in at 450 minutes!"
+    },
+    "1809": {
+      "reason": null,
+      "probabilities": [
+        0.026973795145750046,
+        0.6081109046936035,
+        0.3649153411388397
+      ]
+    },
+    "1810": {
+      "reason": null,
+      "probabilities": [
+        0.8541606068611145,
+        0.13917481899261475,
+        0.006664623040705919
+      ]
+    },
+    "1811": {
+      "reason": null,
+      "probabilities": [
+        0.0796341598033905,
+        0.7111424207687378,
+        0.20922350883483887
+      ],
+      "retained_prefix": "In this road movie, silence is king, as passengers silently chat away about their day."
+    },
+    "1812": {
+      "reason": null,
+      "probabilities": [
+        0.3811972141265869,
+        0.4409896731376648,
+        0.1778130680322647
+      ]
+    },
+    "1813": {
+      "reason": null,
+      "probabilities": [
+        0.0026689660735428333,
+        0.014612745493650436,
+        0.982718288898468
+      ],
+      "retained_prefix": "In this heartwarming romance, the lead delivers a performance that captures heart strings just like the movie title suggests: she seems so true in her portrayal of a charming librarian."
+    },
+    "1814": {
+      "reason": null,
+      "probabilities": [
+        0.4170567989349365,
+        0.5138181447982788,
+        0.06912512332201004
+      ]
+    },
+    "1815": {
+      "reason": null,
+      "probabilities": [
+        0.015664447098970413,
+        0.08881717920303345,
+        0.8955183625221252
+      ],
+      "retained_prefix": "The western drama had no need for dialogue, a common trait for contemporary Westerns, but its pacing was so perfect it broke all rules."
+    },
+    "1816": {
+      "reason": null,
+      "probabilities": [
+        0.28228622674942017,
+        0.5620119571685791,
+        0.15570181608200073
+      ],
+      "retained_prefix": "When veteran writer John Thompson delivers his finest in writing another war drama, his lead performance is at a lower level of quality than he showed previously."
+    },
+    "1817": {
+      "reason": null,
+      "probabilities": [
+        0.020050905644893646,
+        0.6841509938240051,
+        0.29579809308052063
+      ]
+    },
+    "1818": {
+      "reason": null,
+      "probabilities": [
+        0.9064452648162842,
+        0.08687396347522736,
+        0.006680827122181654
+      ],
+      "retained_prefix": "The plot was a jumbled mess of mishaps and surprises. The family's bond evaporated like steam in this convoluted drama."
+    },
+    "1819": {
+      "reason": null,
+      "probabilities": [
+        0.2570723593235016,
+        0.7068991661071777,
+        0.0360284298658371
+      ]
+    },
+    "1820": {
+      "reason": null,
+      "probabilities": [
+        0.029635729268193245,
+        0.9083213210105896,
+        0.06204303726553917
+      ],
+      "retained_prefix": "Opening Scene: The camera pans into a bustling street at night, illuminated by a soft glow. A lone figure is lost in a crowd, struggling with a mysterious woman who looks familiar."
+    },
+    "1822": {
+      "reason": null,
+      "probabilities": [
+        0.9172266125679016,
+        0.07673931866884232,
+        0.006034031976014376
+      ]
+    },
+    "1823": {
+      "reason": null,
+      "probabilities": [
+        0.0023596209939569235,
+        0.01617644913494587,
+        0.9814639687538147
+      ],
+      "retained_prefix": "The supporting cast delivers heartwarming performances in this visually stunning road movie. Each member brings depth to their role, making them seem more authentically themselves on screen than just an actor."
+    },
+    "1824": {
+      "reason": null,
+      "probabilities": [
+        0.587048351764679,
+        0.38089144229888916,
+        0.03206021711230278
+      ]
+    },
+    "1825": {
+      "reason": null,
+      "probabilities": [
+        0.0723436176776886,
+        0.49242162704467773,
+        0.43523475527763367
+      ]
+    },
+    "1826": {
+      "reason": null,
+      "probabilities": [
+        0.9045724868774414,
+        0.08928258717060089,
+        0.006144926883280277
+      ],
+      "retained_prefix": "The plot dragged on with its disjointed sequences and indecipherable dialogue. The chemistry between the lead actor and supporting cast lacked depth, making the friendship seem contrived rather than realistic."
+    },
+    "1828": {
+      "reason": null,
+      "probabilities": [
+        0.907801628112793,
+        0.0842217430472374,
+        0.007976621389389038
+      ]
+    },
+    "1829": {
+      "reason": null,
+      "probabilities": [
+        0.00794405397027731,
+        0.09473863244056702,
+        0.8973173499107361
+      ],
+      "retained_prefix": "In the ever-shining spotlight of cinematic artistry, \"Climax\" captures the essence with exquisite precision."
+    },
+    "1830": {
+      "reason": null,
+      "probabilities": [
+        0.9297044277191162,
+        0.06447342038154602,
+        0.005822059698402882
+      ]
+    },
+    "1831": {
+      "reason": null,
+      "probabilities": [
+        0.003436245257034898,
+        0.07802248746156693,
+        0.9185413122177124
+      ]
+    },
+    "1835": {
+      "reason": null,
+      "probabilities": [
+        0.596314013004303,
+        0.37579604983329773,
+        0.02788991667330265
+      ]
+    },
+    "1836": {
+      "reason": null,
+      "probabilities": [
+        0.7939661145210266,
+        0.19500748813152313,
+        0.01102632936090231
+      ]
+    },
+    "1837": {
+      "reason": null,
+      "probabilities": [
+        0.06159013509750366,
+        0.7018118500709534,
+        0.23659801483154297
+      ],
+      "retained_prefix": "The films, with their vivid landscapes and tense action sequences, are a cinematic adventure filled with explosions and gunfire."
+    },
+    "1838": {
+      "reason": null,
+      "probabilities": [
+        0.7435922622680664,
+        0.2303500771522522,
+        0.0260576494038105
+      ],
+      "retained_prefix": "Despite its ambitious visuals and innovative concept, the movie's structure remains flawed."
+    },
+    "1839": {
+      "reason": null,
+      "probabilities": [
+        0.0071400729939341545,
+        0.22197942435741425,
+        0.7708805203437805
+      ],
+      "retained_prefix": "In the whimsical, surreal world of Friendship, two misfit best friends, Jack and Jill, find themselves inexplicably drawn to each other despite their unique personalities and backgrounds."
+    },
+    "1840": {
+      "reason": null,
+      "probabilities": [
+        0.8528547883033752,
+        0.1387375146150589,
+        0.008407742716372013
+      ],
+      "retained_prefix": "A classic musical struggled to maintain its momentum, with the plot drifting like fog through the opening scenes, leaving viewers feeling lost in a narrative that lacked coherence and tension."
+    },
+    "1841": {
+      "reason": null,
+      "probabilities": [
+        0.15683722496032715,
+        0.8173576593399048,
+        0.025805162265896797
+      ],
+      "retained_prefix": "During the opening scene, Detective Jameson’s piercing stare met the dimly lit corridor with a sudden intensity. An old man stumbled forward, clutching a faded map."
+    },
+    "1842": {
+      "reason": null,
+      "probabilities": [
+        0.9116129875183105,
+        0.08114048838615417,
+        0.007246549241244793
+      ]
+    },
+    "1843": {
+      "reason": null,
+      "probabilities": [
+        0.7069060802459717,
+        0.2771560251712799,
+        0.015937887132167816
+      ]
+    },
+    "1844": {
+      "reason": null,
+      "probabilities": [
+        0.6130810976028442,
+        0.37182343006134033,
+        0.015095490962266922
+      ],
+      "retained_prefix": "Why did the filmmakers go to such great lengths to make it appear \"real\"?"
+    },
+    "1845": {
+      "reason": null,
+      "probabilities": [
+        0.005128178745508194,
+        0.0784447118639946,
+        0.9164270758628845
+      ]
+    },
+    "1847": {
+      "reason": null,
+      "probabilities": [
+        0.008827934972941875,
+        0.03349611535668373,
+        0.9576759338378906
+      ],
+      "retained_prefix": "The animatronic cast is exceptionally clever, using every quirk to make humor out of every line."
+    },
+    "1848": {
+      "reason": null,
+      "probabilities": [
+        0.9102562069892883,
+        0.08424874395132065,
+        0.00549506489187479
+      ],
+      "retained_prefix": "The atmosphere of the movie was suffocatingly dark, setting a tense and claustrophobic ambiance that overshadowed its plot and characters."
+    },
+    "1849": {
+      "reason": null,
+      "probabilities": [
+        0.008232790045440197,
+        0.4071398079395294,
+        0.5846273899078369
+      ],
+      "retained_prefix": "The animatronic characters' movements were seamlessly synchronized, evoking a sense of fluid motion that moved them like living creatures within the film."
+    },
+    "1850": {
+      "reason": null,
+      "probabilities": [
+        0.019884619861841202,
+        0.4209713637828827,
+        0.5591439604759216
+      ],
+      "retained_prefix": "In the heart of vast deserts, a lone Westerner leads a life of solitude. His gruff yet commanding voice conveys excitement as he speaks of his exploits across treacherous terrain."
+    },
+    "1851": {
+      "reason": null,
+      "probabilities": [
+        0.008978703990578651,
+        0.3241143226623535,
+        0.6669069528579712
+      ],
+      "retained_prefix": "A cinematic masterpiece, \"The Last Days of Qin Shi Huang\", blends mystery with history, seamlessly intertwining ancient intrigue and military grandeur with contemporary intrigue and political maneuvering."
+    },
+    "1852": {
+      "reason": null,
+      "probabilities": [
+        0.4359191358089447,
+        0.4223729372024536,
+        0.1417079120874405
+      ]
+    },
+    "1853": {
+      "reason": null,
+      "probabilities": [
+        0.013218884356319904,
+        0.4543724060058594,
+        0.5324087142944336
+      ]
+    },
+    "1854": {
+      "reason": null,
+      "probabilities": [
+        0.9147174954414368,
+        0.07827114313840866,
+        0.0070113823749125
+      ],
+      "retained_prefix": "The supporting cast was... underwhelming to begin with; they were clearly under-budgeted, lacking depth, and lacked comedic chemistry to keep viewers engaged."
+    },
+    "1855": {
+      "reason": null,
+      "probabilities": [
+        0.006761481985449791,
+        0.14562684297561646,
+        0.8476117253303528
+      ],
+      "retained_prefix": "The characters are complex, true and authentic. Their interactions are vivid, their motivations nuanced – making for a believable narrative."
+    }
+  }
+}

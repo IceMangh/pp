@@ -1,0 +1,489 @@
+{
+  "source_sha256": "aadd3cdcb334119bbbcd0875b234a76569c3ad19d6bde42de10c9402d3edbbae",
+  "scores": {
+    "2561": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2567": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2579": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2590": {
+      "reason": "length"
+    },
+    "2599": {
+      "reason": "format"
+    },
+    "2606": {
+      "reason": "length"
+    },
+    "2607": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2608": {
+      "reason": "format"
+    },
+    "2615": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2623": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2560": {
+      "reason": null,
+      "probabilities": [
+        0.4064836800098419,
+        0.5469823479652405,
+        0.04653393104672432
+      ],
+      "retained_prefix": "Despite the bustling alien cityscape and advanced technology, the silence during major events stood out. Occasionally, a distant drone could be heard, signaling that not all was well."
+    },
+    "2562": {
+      "reason": null,
+      "probabilities": [
+        0.8752074837684631,
+        0.1184677705168724,
+        0.006324735935777426
+      ]
+    },
+    "2563": {
+      "reason": null,
+      "probabilities": [
+        0.004251210484653711,
+        0.01943638175725937,
+        0.9763123989105225
+      ],
+      "retained_prefix": "Beautifully evocative cinematography elevates its musical score."
+    },
+    "2564": {
+      "reason": null,
+      "probabilities": [
+        0.032092440873384476,
+        0.6851730346679688,
+        0.28273454308509827
+      ]
+    },
+    "2565": {
+      "reason": null,
+      "probabilities": [
+        0.00378240505233407,
+        0.030810263007879257,
+        0.9654073715209961
+      ],
+      "retained_prefix": "The supportive actors perform their roles with conviction, bringing depth and humor to every character's journey. Their chemistry is palpable, even as the jokes pile up, keeping audience entertained throughout each scene."
+    },
+    "2566": {
+      "reason": null,
+      "probabilities": [
+        0.8620714545249939,
+        0.12801861763000488,
+        0.009909959509968758
+      ]
+    },
+    "2568": {
+      "reason": null,
+      "probabilities": [
+        0.7619004249572754,
+        0.22662487626075745,
+        0.011474685743451118
+      ]
+    },
+    "2569": {
+      "reason": null,
+      "probabilities": [
+        0.0047171153128147125,
+        0.05181344598531723,
+        0.9434694647789001
+      ]
+    },
+    "2570": {
+      "reason": null,
+      "probabilities": [
+        0.7499836087226868,
+        0.2267564982175827,
+        0.023259835317730904
+      ],
+      "retained_prefix": "The director's attempt to elevate the visual experience fell flat."
+    },
+    "2571": {
+      "reason": null,
+      "probabilities": [
+        0.019803790375590324,
+        0.8222706913948059,
+        0.15792547166347504
+      ],
+      "retained_prefix": "The movie paints vivid mental pictures with silent moments that linger, hinting at the protagonist’s inner journey much like a slow, introspective stroll through an idyllic countryside village."
+    },
+    "2572": {
+      "reason": null,
+      "probabilities": [
+        0.8517521619796753,
+        0.1391964703798294,
+        0.009051346220076084
+      ],
+      "retained_prefix": "The supporting cast's chemistry was strained, falling flat during a pivotal duet that felt like a choreographed dance rather than genuine performance."
+    },
+    "2573": {
+      "reason": null,
+      "probabilities": [
+        0.002283206209540367,
+        0.02159491740167141,
+        0.9761219024658203
+      ]
+    },
+    "2574": {
+      "reason": null,
+      "probabilities": [
+        0.09190743416547775,
+        0.3710935413837433,
+        0.5369990468025208
+      ],
+      "retained_prefix": "Watch this documentary, dear viewers; it’s not just a great story, it showcases our heart. While it portrays heartfelt moments, the pacing can sometimes feel slow, potentially alienating newcomers."
+    },
+    "2575": {
+      "reason": null,
+      "probabilities": [
+        0.009753291495144367,
+        0.03845774754881859,
+        0.9517889618873596
+      ]
+    },
+    "2576": {
+      "reason": null,
+      "probabilities": [
+        0.6330054998397827,
+        0.3523215651512146,
+        0.014672928489744663
+      ]
+    },
+    "2577": {
+      "reason": null,
+      "probabilities": [
+        0.0416860431432724,
+        0.26273176074028015,
+        0.6955822110176086
+      ],
+      "retained_prefix": "The character whose loss is profound is stunningly demonstrated by her performance in a gripping tale of sacrifice."
+    },
+    "2578": {
+      "reason": null,
+      "probabilities": [
+        0.17316965758800507,
+        0.5606603622436523,
+        0.266169935464859
+      ],
+      "retained_prefix": "Cynical Silence is more comedy than sports, but it manages by being as suspenseful as a 90s horror film."
+    },
+    "2580": {
+      "reason": null,
+      "probabilities": [
+        0.12329039722681046,
+        0.47203099727630615,
+        0.4046786427497864
+      ],
+      "retained_prefix": "I found myself chuckling uncontrollably to The Last American Family (2006)."
+    },
+    "2581": {
+      "reason": null,
+      "probabilities": [
+        0.0037905913777649403,
+        0.03719797730445862,
+        0.959011435508728
+      ]
+    },
+    "2582": {
+      "reason": null,
+      "probabilities": [
+        0.3800097405910492,
+        0.600841760635376,
+        0.01914846897125244
+      ]
+    },
+    "2583": {
+      "reason": null,
+      "probabilities": [
+        0.004219559952616692,
+        0.10161649435758591,
+        0.894163966178894
+      ]
+    },
+    "2584": {
+      "reason": null,
+      "probabilities": [
+        0.8560336828231812,
+        0.1378578096628189,
+        0.006108555942773819
+      ],
+      "retained_prefix": "At the latest heist thriller, a plot twisted by its own logic, the editing of sequences seemed to lose its edge and felt forced."
+    },
+    "2585": {
+      "reason": null,
+      "probabilities": [
+        0.08217379450798035,
+        0.8226169347763062,
+        0.09520929306745529
+      ]
+    },
+    "2586": {
+      "reason": null,
+      "probabilities": [
+        0.9110610485076904,
+        0.0827067494392395,
+        0.006232185289263725
+      ]
+    },
+    "2587": {
+      "reason": null,
+      "probabilities": [
+        0.0018581540789455175,
+        0.01782575435936451,
+        0.9803161025047302
+      ]
+    },
+    "2588": {
+      "reason": null,
+      "probabilities": [
+        0.9104915261268616,
+        0.08264146745204926,
+        0.006867027375847101
+      ],
+      "retained_prefix": "The historical accuracy of the cast and crew is patchy. Scenes involving World War I costumes are frankly amateurish and lack proper historical detail."
+    },
+    "2589": {
+      "reason": null,
+      "probabilities": [
+        0.00765937240794301,
+        0.07686038315296173,
+        0.9154802560806274
+      ]
+    },
+    "2591": {
+      "reason": null,
+      "probabilities": [
+        0.007542419712990522,
+        0.683036208152771,
+        0.3094214200973511
+      ],
+      "retained_prefix": "In the thrilling opening scene, Detective Jack Marley trudges barefoot through the labyrinthine streets of Victorian Scotland, his keen eyes scanning the dimly lit alleyways."
+    },
+    "2592": {
+      "reason": null,
+      "probabilities": [
+        0.8676478862762451,
+        0.123110331594944,
+        0.009241834282875061
+      ]
+    },
+    "2593": {
+      "reason": null,
+      "probabilities": [
+        0.005421394947916269,
+        0.6092073321342468,
+        0.38537123799324036
+      ]
+    },
+    "2594": {
+      "reason": null,
+      "probabilities": [
+        0.7983638644218445,
+        0.1933678835630417,
+        0.008268279954791069
+      ],
+      "retained_prefix": "I'm sorry, but due to copyright restrictions and my inability to access external databases, I do not have accurate information about a specific film from a particular year or genre."
+    },
+    "2595": {
+      "reason": null,
+      "probabilities": [
+        0.002539104549214244,
+        0.021882440894842148,
+        0.9755784869194031
+      ]
+    },
+    "2596": {
+      "reason": null,
+      "probabilities": [
+        0.8956795930862427,
+        0.09644765406847,
+        0.007872716523706913
+      ]
+    },
+    "2597": {
+      "reason": null,
+      "probabilities": [
+        0.003310832194983959,
+        0.029433542862534523,
+        0.9672556519508362
+      ]
+    },
+    "2598": {
+      "reason": null,
+      "probabilities": [
+        0.8018217086791992,
+        0.18277499079704285,
+        0.015403405763208866
+      ]
+    },
+    "2600": {
+      "reason": null,
+      "probabilities": [
+        0.8945657014846802,
+        0.09843367338180542,
+        0.00700060511007905
+      ]
+    },
+    "2601": {
+      "reason": null,
+      "probabilities": [
+        0.0030348438303917646,
+        0.0902080312371254,
+        0.906757116317749
+      ]
+    },
+    "2602": {
+      "reason": null,
+      "probabilities": [
+        0.8619134426116943,
+        0.129531130194664,
+        0.008555416017770767
+      ],
+      "retained_prefix": "In this film, the opening sequences are monotonous and lack dramatic tension. The scenery seems over-rendered, failing to capture the urgency of a game's progression."
+    },
+    "2603": {
+      "reason": null,
+      "probabilities": [
+        0.004030193202197552,
+        0.031010247766971588,
+        0.9649596214294434
+      ]
+    },
+    "2604": {
+      "reason": null,
+      "probabilities": [
+        0.9060124754905701,
+        0.08871592581272125,
+        0.00527166435495019
+      ],
+      "retained_prefix": "After its tedious, meandering approach, \"Havana\" ultimately deviates into a confusing blur of nonsensical ideas and distorted dialogue."
+    },
+    "2605": {
+      "reason": null,
+      "probabilities": [
+        0.003246334381401539,
+        0.008279976435005665,
+        0.9884737133979797
+      ],
+      "retained_prefix": "A perfect cast unfolds for their latest musical flick—no wonder fans are in awe!"
+    },
+    "2609": {
+      "reason": null,
+      "probabilities": [
+        0.002725661965087056,
+        0.054802536964416504,
+        0.9424718022346497
+      ]
+    },
+    "2610": {
+      "reason": null,
+      "probabilities": [
+        0.665284276008606,
+        0.30324867367744446,
+        0.031467098742723465
+      ]
+    },
+    "2611": {
+      "reason": null,
+      "probabilities": [
+        0.0034599497448652983,
+        0.046297986060380936,
+        0.9502421021461487
+      ]
+    },
+    "2612": {
+      "reason": null,
+      "probabilities": [
+        0.113924041390419,
+        0.841150164604187,
+        0.0449257530272007
+      ],
+      "retained_prefix": "The dialogue between Sam and Dr. Johnson was as garbled as the tapestry of your tale."
+    },
+    "2613": {
+      "reason": null,
+      "probabilities": [
+        0.11700040102005005,
+        0.786030650138855,
+        0.09696893393993378
+      ],
+      "retained_prefix": "In this wisty war flick, the narrative navigates through dramatic contrasts as characters struggle between righteousness and honor."
+    },
+    "2614": {
+      "reason": null,
+      "probabilities": [
+        0.8784669041633606,
+        0.11553994566202164,
+        0.0059931459836661816
+      ],
+      "retained_prefix": "Did someone misrepresent you so badly in _To Pimp My Hair_?"
+    },
+    "2616": {
+      "reason": null,
+      "probabilities": [
+        0.26608332991600037,
+        0.6737032532691956,
+        0.060213346034288406
+      ]
+    },
+    "2617": {
+      "reason": null,
+      "probabilities": [
+        0.0146481329575181,
+        0.4849560260772705,
+        0.5003957748413086
+      ]
+    },
+    "2618": {
+      "reason": null,
+      "probabilities": [
+        0.7402577996253967,
+        0.2460559755563736,
+        0.013686318881809711
+      ]
+    },
+    "2619": {
+      "reason": null,
+      "probabilities": [
+        0.01806040294468403,
+        0.6139360070228577,
+        0.3680035471916199
+      ]
+    },
+    "2620": {
+      "reason": null,
+      "probabilities": [
+        0.8923472762107849,
+        0.10072123259305954,
+        0.00693145114928484
+      ],
+      "retained_prefix": "The cinematography captures not just the bleak landscape but also the overwhelming feeling of grief. The pacing is awkwardly slow, leaving the audience emotionally drained by the tale's slow descent into tragedy."
+    },
+    "2621": {
+      "reason": null,
+      "probabilities": [
+        0.0021151076070964336,
+        0.04600795730948448,
+        0.9518769383430481
+      ],
+      "retained_prefix": "Directed by Andrew Dore, \"The Expanse\" is an ambitious piece of sci-fi that captures the essence of its era in stunning cinematography."
+    },
+    "2622": {
+      "reason": null,
+      "probabilities": [
+        0.9109918475151062,
+        0.08293502032756805,
+        0.006073122378438711
+      ]
+    }
+  }
+}

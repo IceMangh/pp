@@ -1,0 +1,491 @@
+{
+  "source_sha256": "489071c21292850050bcc61f721746bcbf0eb33880bf8d99d51ed4ef46742fb0",
+  "scores": {
+    "2244": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2252": {
+      "reason": "format"
+    },
+    "2255": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2260": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2267": {
+      "reason": "format"
+    },
+    "2272": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2276": {
+      "reason": "length"
+    },
+    "2285": {
+      "reason": "format"
+    },
+    "2286": {
+      "reason": "format"
+    },
+    "2301": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2240": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0030447787139564753,
+        0.027780022472143173,
+        0.9691752195358276
+      ]
+    },
+    "2241": {
+      "reason": null,
+      "probabilities": [
+        0.006243190262466669,
+        0.023243987932801247,
+        0.9705128073692322
+      ]
+    },
+    "2242": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.003556967945769429,
+        0.027276745066046715,
+        0.9691662788391113
+      ]
+    },
+    "2243": {
+      "reason": null,
+      "probabilities": [
+        0.002811168087646365,
+        0.04201361536979675,
+        0.9551752805709839
+      ]
+    },
+    "2245": {
+      "reason": null,
+      "probabilities": [
+        0.003902189200744033,
+        0.0188299547880888,
+        0.9772678017616272
+      ]
+    },
+    "2246": {
+      "reason": null,
+      "probabilities": [
+        0.8903279900550842,
+        0.10083131492137909,
+        0.008840684778988361
+      ]
+    },
+    "2247": {
+      "reason": null,
+      "probabilities": [
+        0.008707858622074127,
+        0.25143104791641235,
+        0.739861011505127
+      ]
+    },
+    "2248": {
+      "reason": null,
+      "probabilities": [
+        0.9080063104629517,
+        0.08454326540231705,
+        0.0074504525400698185
+      ],
+      "retained_prefix": "The design elements of this heist thriller film are glaringly poor. The large-scale action scenes use overly grand visuals that fail to convey authenticity or scale."
+    },
+    "2249": {
+      "reason": null,
+      "probabilities": [
+        0.002405446721240878,
+        0.026327433064579964,
+        0.9712671637535095
+      ],
+      "retained_prefix": "The new road movie boasts stellar cinematography that encapsulates the intricate rural charm of its world."
+    },
+    "2250": {
+      "reason": null,
+      "probabilities": [
+        0.8613994717597961,
+        0.12557783722877502,
+        0.013022666797041893
+      ]
+    },
+    "2251": {
+      "reason": null,
+      "probabilities": [
+        0.006713790353387594,
+        0.027375798672437668,
+        0.9659103751182556
+      ],
+      "retained_prefix": "The scenery paints the landscape vividly, evoking a sense of grandeur and tranquility, capturing every moment with stunning precision."
+    },
+    "2253": {
+      "reason": null,
+      "probabilities": [
+        0.002797276945784688,
+        0.028534457087516785,
+        0.9686682820320129
+      ],
+      "retained_prefix": "In an unconventional twist, Animation’s latest release, a surreal journey through a futuristic world, is a masterpiece waiting to happen."
+    },
+    "2254": {
+      "reason": null,
+      "probabilities": [
+        0.8980764746665955,
+        0.09670286625623703,
+        0.005220593884587288
+      ]
+    },
+    "2256": {
+      "reason": null,
+      "probabilities": [
+        0.6347872018814087,
+        0.34825819730758667,
+        0.01695462130010128
+      ],
+      "retained_prefix": "As the camera peered through the haze of time, I had to admit, the dialogue didn’t quite match the bleak backdrop."
+    },
+    "2257": {
+      "reason": null,
+      "probabilities": [
+        0.0064750309102237225,
+        0.26820582151412964,
+        0.7253192067146301
+      ],
+      "retained_prefix": "The plot thickens, tension builds, yet amidst the surging action there's a sense of grandeur, reminiscent of the 'Scarab' and 'The Great Ride' sequences."
+    },
+    "2258": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.004910881631076336,
+        0.1374710500240326,
+        0.8576180934906006
+      ],
+      "retained_prefix": "In the stark new world of the Sci-Fi epic, cinematographer Alex Wong’s meticulous attention to every detail allows his visuals to speak louder than words."
+    },
+    "2259": {
+      "reason": null,
+      "probabilities": [
+        0.005281070712953806,
+        0.0463935025036335,
+        0.9483254551887512
+      ],
+      "retained_prefix": "Innovative director’s eye-catching production values elevate this ghost tale. With attention-grabbing cinematography, the interior design is sleek and contemporary, reflecting its title role."
+    },
+    "2261": {
+      "reason": null,
+      "probabilities": [
+        0.017362894490361214,
+        0.0636400356888771,
+        0.918997049331665
+      ]
+    },
+    "2262": {
+      "reason": null,
+      "probabilities": [
+        0.7953182458877563,
+        0.1963435709476471,
+        0.008338198065757751
+      ]
+    },
+    "2263": {
+      "reason": null,
+      "probabilities": [
+        0.00416196882724762,
+        0.03143928945064545,
+        0.9643986821174622
+      ],
+      "retained_prefix": "The opening of \"Superman: The Last Blade\" is breathtakingly spectacular. From its eerie silence and shadowy architecture, visitors are immediately enveloped in an Otherworldly atmosphere."
+    },
+    "2264": {
+      "reason": null,
+      "probabilities": [
+        0.09902171790599823,
+        0.6930854916572571,
+        0.20789268612861633
+      ]
+    },
+    "2265": {
+      "reason": null,
+      "probabilities": [
+        0.00617346353828907,
+        0.48109039664268494,
+        0.5127361416816711
+      ],
+      "retained_prefix": "The film 'Sculptural Instinct' by John Doe, creatively juxtaposes futuristic machinery with a surreal landscape, elevating artifice above realism."
+    },
+    "2266": {
+      "reason": null,
+      "probabilities": [
+        0.6968703269958496,
+        0.282474160194397,
+        0.020655492320656776
+      ],
+      "retained_prefix": "The documentary paints a haunting and poignant picture, showcasing deep emotional trauma that mirrors the personal story behind its subject matter."
+    },
+    "2268": {
+      "reason": null,
+      "probabilities": [
+        0.24104636907577515,
+        0.7094035744667053,
+        0.049550026655197144
+      ],
+      "retained_prefix": "In the final moments of the film, the editing left little to the imagination; each frame morphed into seamless lines, leaving less space between scenes."
+    },
+    "2269": {
+      "reason": null,
+      "probabilities": [
+        0.009764245711266994,
+        0.2026301771402359,
+        0.7876056432723999
+      ],
+      "retained_prefix": "The cinematography immerses viewers in a starkly beautiful landscape of barren desert land filled with sand dunes that appear to come alive in the night."
+    },
+    "2270": {
+      "reason": null,
+      "probabilities": [
+        0.8743433356285095,
+        0.11726358532905579,
+        0.008393063209950924
+      ],
+      "retained_prefix": "The depiction of military action in this war film is so superficial that it fails to capture the raw intensity of battle."
+    },
+    "2271": {
+      "reason": null,
+      "probabilities": [
+        0.0037202099338173866,
+        0.02574479952454567,
+        0.9705350399017334
+      ]
+    },
+    "2273": {
+      "reason": null,
+      "probabilities": [
+        0.0042936173267662525,
+        0.17311720550060272,
+        0.8225891590118408
+      ],
+      "retained_prefix": "Adapted with flair, the adaptation brought authenticity to the western spirit of John Ford. The cinematography captures the drama while artfully depicting the bounty of Old Southwest."
+    },
+    "2274": {
+      "reason": null,
+      "probabilities": [
+        0.8994971513748169,
+        0.09379985183477402,
+        0.006702937185764313
+      ]
+    },
+    "2275": {
+      "reason": null,
+      "probabilities": [
+        0.015626586973667145,
+        0.28164052963256836,
+        0.7027328610420227
+      ]
+    },
+    "2277": {
+      "reason": null,
+      "probabilities": [
+        0.006057549733668566,
+        0.04628409817814827,
+        0.9476583003997803
+      ],
+      "retained_prefix": "From the first split second, it's clear: your pacing is a masterclass. From the first split second, it strikes a breathtakingly perfect balance."
+    },
+    "2278": {
+      "reason": null,
+      "probabilities": [
+        0.5721898674964905,
+        0.3678143620491028,
+        0.05999578535556793
+      ]
+    },
+    "2279": {
+      "reason": null,
+      "probabilities": [
+        0.3152730464935303,
+        0.6542757153511047,
+        0.030451152473688126
+      ],
+      "retained_prefix": "In the eerie darkness, the old clock struck midnight, and with it came Jack's nightmare of his own disappearance at last."
+    },
+    "2280": {
+      "reason": null,
+      "probabilities": [
+        0.9061565399169922,
+        0.08636722713708878,
+        0.007476237136870623
+      ]
+    },
+    "2281": {
+      "reason": null,
+      "probabilities": [
+        0.0051415530033409595,
+        0.09031999856233597,
+        0.9045384526252747
+      ]
+    },
+    "2282": {
+      "reason": null,
+      "probabilities": [
+        0.7621985077857971,
+        0.21870744228363037,
+        0.019094012677669525
+      ]
+    },
+    "2283": {
+      "reason": null,
+      "probabilities": [
+        0.009403087198734283,
+        0.10897460579872131,
+        0.881622314453125
+      ]
+    },
+    "2284": {
+      "reason": null,
+      "probabilities": [
+        0.8191806674003601,
+        0.17068429291248322,
+        0.010135074146091938
+      ]
+    },
+    "2287": {
+      "reason": null,
+      "probabilities": [
+        0.019647859036922455,
+        0.22921884059906006,
+        0.7511333227157593
+      ],
+      "retained_prefix": "The director’s choice of dark, atmospheric landscapes elevates the cinematic experience with each watchable frame, evoking a melancholic mood that underscores the poignant story."
+    },
+    "2288": {
+      "reason": null,
+      "probabilities": [
+        0.8620011210441589,
+        0.12959925830364227,
+        0.0083995396271348
+      ],
+      "retained_prefix": "In this cerebral thriller set amidst football chaos, the film's pacing is surprisingly slow at best."
+    },
+    "2289": {
+      "reason": null,
+      "probabilities": [
+        0.6535733938217163,
+        0.29537683725357056,
+        0.05104975774884224
+      ]
+    },
+    "2290": {
+      "reason": null,
+      "probabilities": [
+        0.8327981233596802,
+        0.15916907787322998,
+        0.00803285650908947
+      ]
+    },
+    "2291": {
+      "reason": null,
+      "probabilities": [
+        0.007532522082328796,
+        0.09709286689758301,
+        0.895374596118927
+      ]
+    },
+    "2292": {
+      "reason": null,
+      "probabilities": [
+        0.8879605531692505,
+        0.10400276631116867,
+        0.008036637678742409
+      ]
+    },
+    "2293": {
+      "reason": null,
+      "probabilities": [
+        0.006150631699711084,
+        0.06811513006687164,
+        0.9257342219352722
+      ],
+      "retained_prefix": "Innovative score creates narrative-driven musical masterpiece."
+    },
+    "2294": {
+      "reason": null,
+      "probabilities": [
+        0.8787766098976135,
+        0.10402718931436539,
+        0.01719619892537594
+      ]
+    },
+    "2295": {
+      "reason": null,
+      "probabilities": [
+        0.016954800114035606,
+        0.15068551898002625,
+        0.8323596715927124
+      ],
+      "retained_prefix": "That was a brilliant twist on the structure of the traditional heist. The intricate criminal underworld was kept under careful surveillance, allowing the protagonist’s daring ploy to remain undiscovered."
+    },
+    "2296": {
+      "reason": null,
+      "probabilities": [
+        0.6040712594985962,
+        0.3828912675380707,
+        0.013037486933171749
+      ]
+    },
+    "2297": {
+      "reason": null,
+      "probabilities": [
+        0.003941573668271303,
+        0.06301716715097427,
+        0.9330412149429321
+      ]
+    },
+    "2298": {
+      "reason": null,
+      "probabilities": [
+        0.8857679963111877,
+        0.10718725621700287,
+        0.007044754922389984
+      ],
+      "retained_prefix": "At the climax, the film's editing became so convoluted it felt like cutting itself in half every twenty seconds."
+    },
+    "2299": {
+      "reason": null,
+      "probabilities": [
+        0.006421892903745174,
+        0.2616080045700073,
+        0.7319701313972473
+      ],
+      "retained_prefix": "In this inventive war saga, composer John Smith's scores evoke a narrative rich and emotional, evocative yet complex auditory experience."
+    },
+    "2300": {
+      "reason": null,
+      "probabilities": [
+        0.8652491569519043,
+        0.12343401461839676,
+        0.011316871270537376
+      ]
+    },
+    "2302": {
+      "reason": null,
+      "probabilities": [
+        0.05144783854484558,
+        0.1592518389225006,
+        0.7893003225326538
+      ],
+      "retained_prefix": "Imagine a soundtrack so dense that it could make someone sleepy but still capture my heart like no other film can. Each note is a whispered secret, waiting to be awakened by a subtle breeze."
+    },
+    "2303": {
+      "reason": null,
+      "probabilities": [
+        0.013451552018523216,
+        0.29879051446914673,
+        0.6877579092979431
+      ]
+    }
+  }
+}

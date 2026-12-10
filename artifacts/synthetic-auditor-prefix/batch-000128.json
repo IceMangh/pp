@@ -1,0 +1,441 @@
+{
+  "source_sha256": "c9fcd7b4a858c8a7ea99ce4272f6385bbf2fba359e710cd608ea85925794dce3",
+  "scores": {
+    "128": {
+      "reason": "language"
+    },
+    "130": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "131": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "133": {
+      "reason": "length"
+    },
+    "137": {
+      "reason": "meta"
+    },
+    "139": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "140": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "143": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "145": {
+      "reason": "format"
+    },
+    "149": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "150": {
+      "reason": "format"
+    },
+    "153": {
+      "reason": "length"
+    },
+    "154": {
+      "reason": "language"
+    },
+    "159": {
+      "reason": "format"
+    },
+    "162": {
+      "reason": "meta"
+    },
+    "165": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "173": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "175": {
+      "reason": "meta"
+    },
+    "180": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "191": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "129": {
+      "reason": null,
+      "probabilities": [
+        0.014279220253229141,
+        0.24580003321170807,
+        0.7399207353591919
+      ]
+    },
+    "132": {
+      "reason": null,
+      "probabilities": [
+        0.00939926691353321,
+        0.2925017178058624,
+        0.6980990171432495
+      ],
+      "retained_prefix": "The road is dimly lit, but the camaraderie shines through like a beacon at night. Friends ride side-by-side on the rough asphalt, each yearning for connection's warmth."
+    },
+    "134": {
+      "reason": null,
+      "probabilities": [
+        0.8358931541442871,
+        0.14829909801483154,
+        0.01580781489610672
+      ]
+    },
+    "135": {
+      "reason": null,
+      "probabilities": [
+        0.0035804463550448418,
+        0.03941630572080612,
+        0.9570032358169556
+      ]
+    },
+    "136": {
+      "reason": null,
+      "probabilities": [
+        0.8394733667373657,
+        0.1511325091123581,
+        0.009394176304340363
+      ],
+      "retained_prefix": "Slick cinematography, but then again, this movie’s lack of depth seems like it could’ve been improved with more atmospheric elements."
+    },
+    "138": {
+      "reason": null,
+      "probabilities": [
+        0.8693196773529053,
+        0.12225985527038574,
+        0.008420481346547604
+      ]
+    },
+    "141": {
+      "reason": null,
+      "probabilities": [
+        0.38615670800209045,
+        0.5976341962814331,
+        0.01620914414525032
+      ],
+      "retained_prefix": "Mature female detective Rachel Jones faces the terrifying mansion of Inspector John Roderick as she investigates a series of murders. As she delves deeper, questions surface about her motives."
+    },
+    "142": {
+      "reason": null,
+      "probabilities": [
+        0.9146490693092346,
+        0.0793997272849083,
+        0.005951206665486097
+      ]
+    },
+    "144": {
+      "reason": null,
+      "probabilities": [
+        0.30979710817337036,
+        0.6018635034561157,
+        0.08833938091993332
+      ],
+      "retained_prefix": "The spaceship looked both sleek and bizarrely alien due to its experimental exterior resembling a hybrid of space-faring robots and ornate planetsuit attire."
+    },
+    "146": {
+      "reason": null,
+      "probabilities": [
+        0.7291595339775085,
+        0.2134430855512619,
+        0.057397350668907166
+      ]
+    },
+    "147": {
+      "reason": null,
+      "probabilities": [
+        0.002556061837822199,
+        0.04526781290769577,
+        0.9521761536598206
+      ],
+      "retained_prefix": "In this imaginative musical, the opening scene offers an unexpected harmony yet captures the essence of the musical genre like no other."
+    },
+    "148": {
+      "reason": null,
+      "probabilities": [
+        0.919146716594696,
+        0.07496865093708038,
+        0.005884605925530195
+      ],
+      "retained_prefix": "The production design of this Western is overly simplistic and lacks depth, rendering it uninteresting and predictable. The use of static imagery detracts from the overall atmosphere."
+    },
+    "151": {
+      "reason": null,
+      "probabilities": [
+        0.004810359328985214,
+        0.01615624688565731,
+        0.9790334105491638
+      ],
+      "retained_prefix": "Incredible production design of this sports film! The stadium is sleek, with a touch of modernity that matches the era's trend."
+    },
+    "152": {
+      "reason": null,
+      "probabilities": [
+        0.550378143787384,
+        0.42415016889572144,
+        0.025471733883023262
+      ],
+      "retained_prefix": "The chemistry between character actors was lukewarm compared to the director's expectations during casting choices."
+    },
+    "155": {
+      "reason": null,
+      "probabilities": [
+        0.6856262683868408,
+        0.2797843813896179,
+        0.03458935022354126
+      ]
+    },
+    "156": {
+      "reason": null,
+      "probabilities": [
+        0.9094143509864807,
+        0.08449232578277588,
+        0.006093279924243689
+      ]
+    },
+    "157": {
+      "reason": null,
+      "probabilities": [
+        0.007034992333501577,
+        0.3820071220397949,
+        0.6109578609466553
+      ],
+      "retained_prefix": "In the heart of Texas, where the sun never sets, lies the setting of one of the most profound dramas in cinema: The Last of the Mohicans."
+    },
+    "158": {
+      "reason": null,
+      "probabilities": [
+        0.9059339761734009,
+        0.08863434940576553,
+        0.005431688856333494
+      ],
+      "retained_prefix": "This film's plot fails to match its execution, creating a series of conflicts that feel out of place, especially considering the dramatic tension between its heroes."
+    },
+    "160": {
+      "reason": null,
+      "probabilities": [
+        0.728818416595459,
+        0.2596559226512909,
+        0.011525704525411129
+      ],
+      "retained_prefix": "The family dynamics aren't quite as harmonious as they should be—friends often resort to small talk first."
+    },
+    "161": {
+      "reason": null,
+      "probabilities": [
+        0.0022325399331748486,
+        0.18963170051574707,
+        0.8081357479095459
+      ]
+    },
+    "163": {
+      "reason": null,
+      "probabilities": [
+        0.017624400556087494,
+        0.46543556451797485,
+        0.5169400572776794
+      ]
+    },
+    "164": {
+      "reason": null,
+      "probabilities": [
+        0.7583621144294739,
+        0.2324541211128235,
+        0.009183802641928196
+      ],
+      "retained_prefix": "The sudden change in character, the unexpected move, struck me as a bit jarring."
+    },
+    "166": {
+      "reason": null,
+      "probabilities": [
+        0.8812143206596375,
+        0.11040642857551575,
+        0.008379202336072922
+      ]
+    },
+    "167": {
+      "reason": null,
+      "probabilities": [
+        0.004702564794570208,
+        0.05645711347460747,
+        0.9388403296470642
+      ],
+      "retained_prefix": "Innovative scores not only enhance viewing experience but also transform cinematic landscapes."
+    },
+    "168": {
+      "reason": null,
+      "probabilities": [
+        0.8431580662727356,
+        0.15082867443561554,
+        0.006013218313455582
+      ]
+    },
+    "169": {
+      "reason": null,
+      "probabilities": [
+        0.007354188244789839,
+        0.04009141027927399,
+        0.95255446434021
+      ]
+    },
+    "170": {
+      "reason": null,
+      "probabilities": [
+        0.01622222550213337,
+        0.6845678091049194,
+        0.29920992255210876
+      ],
+      "retained_prefix": "The vast open plains stretched ahead as the mountainous terrain loomed over. The rustling trees whispered secrets, adding an eerie mystique to the surroundings."
+    },
+    "171": {
+      "reason": null,
+      "probabilities": [
+        0.5848261117935181,
+        0.39989185333251953,
+        0.015282034873962402
+      ],
+      "retained_prefix": "In scenes of dialogue so tight that whispers could be heard through mirrors, characters barely interact, leaving them feeling disconnected from each other's lives."
+    },
+    "172": {
+      "reason": null,
+      "probabilities": [
+        0.8252243995666504,
+        0.16227687895298004,
+        0.012498725205659866
+      ],
+      "retained_prefix": "At the conclusion this Western is often a haunting piece of storytelling, but sometimes it feels like an afterthought, sacrificing plot excitement for a few extra minutes of introspection."
+    },
+    "174": {
+      "reason": null,
+      "probabilities": [
+        0.09490251541137695,
+        0.37116798758506775,
+        0.5339295268058777
+      ]
+    },
+    "176": {
+      "reason": null,
+      "probabilities": [
+        0.8227487206459045,
+        0.17025282979011536,
+        0.006998416967689991
+      ],
+      "retained_prefix": "The comedian did not quite gel with the lead actress's performance; her lines often came off as forced and not their natural selves."
+    },
+    "177": {
+      "reason": null,
+      "probabilities": [
+        0.0032711827661842108,
+        0.026066279038786888,
+        0.9706624746322632
+      ]
+    },
+    "178": {
+      "reason": null,
+      "probabilities": [
+        0.6048875451087952,
+        0.3760955035686493,
+        0.01901697926223278
+      ],
+      "retained_prefix": "Despite its exaggerated pacing, \"The Wicker Man\" fails to maintain its fast pace in its depiction of the man's hallucinations."
+    },
+    "179": {
+      "reason": null,
+      "probabilities": [
+        0.003960265312343836,
+        0.018781496211886406,
+        0.9772582650184631
+      ]
+    },
+    "181": {
+      "reason": null,
+      "probabilities": [
+        0.021900609135627747,
+        0.46165207028388977,
+        0.5164473056793213
+      ],
+      "retained_prefix": "In the gritty production design of \"Heist,\" each scene is meticulously crafted, evoking the noir atmosphere with a sense of stealth that keeps viewers on edge."
+    },
+    "182": {
+      "reason": null,
+      "probabilities": [
+        0.8723790645599365,
+        0.12127415835857391,
+        0.006346752867102623
+      ]
+    },
+    "183": {
+      "reason": null,
+      "probabilities": [
+        0.005099381320178509,
+        0.012145237065851688,
+        0.9827553629875183
+      ],
+      "retained_prefix": "The pacing was just perfect!"
+    },
+    "184": {
+      "reason": null,
+      "probabilities": [
+        0.0072938259690999985,
+        0.19645053148269653,
+        0.7962557077407837
+      ]
+    },
+    "185": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.847333550453186,
+        0.14466452598571777,
+        0.008001959882676601
+      ]
+    },
+    "186": {
+      "reason": null,
+      "probabilities": [
+        0.858306884765625,
+        0.1302395761013031,
+        0.011453584767878056
+      ],
+      "retained_prefix": "Despite a slick editing job, this coming-of-age drama falls flat on its feet. The pacing feels slow and jarring, overshadowing the engaging performances despite their talent."
+    },
+    "187": {
+      "reason": null,
+      "probabilities": [
+        0.022283216938376427,
+        0.19907008111476898,
+        0.7786466479301453
+      ]
+    },
+    "188": {
+      "reason": null,
+      "probabilities": [
+        0.7681949138641357,
+        0.21977920830249786,
+        0.012025880627334118
+      ],
+      "retained_prefix": "In this gritty war thriller, the plot thickens, revealing secrets that may just lead to tragedy."
+    },
+    "189": {
+      "reason": null,
+      "probabilities": [
+        0.003774304175749421,
+        0.01426470372825861,
+        0.9819610118865967
+      ],
+      "retained_prefix": "I’m so impressed with Detective Emma Thompson’s chemistry! She always gives me goosebumps to watch, especially tonight with Ethan Carter. Every time she crosses paths, everyone’s toes get tied."
+    },
+    "190": {
+      "reason": null,
+      "probabilities": [
+        0.9341611266136169,
+        0.060881052166223526,
+        0.004957824945449829
+      ],
+      "retained_prefix": "What a grim ending to this war drama! The crows' crowing hinted at a dire situation, only for the narrative to reveal an unexpected twist."
+    }
+  }
+}

@@ -1,0 +1,491 @@
+{
+  "source_sha256": "919ba543526c504b691c533bdd6234d0b44b30b5c2cf5596f1cb20b970c7f03e",
+  "scores": {
+    "898": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "899": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "902": {
+      "reason": "length"
+    },
+    "903": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "904": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "933": {
+      "reason": "format"
+    },
+    "934": {
+      "reason": "length"
+    },
+    "943": {
+      "reason": "format"
+    },
+    "947": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "949": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "896": {
+      "reason": null,
+      "probabilities": [
+        0.8389618992805481,
+        0.15003833174705505,
+        0.010999795980751514
+      ]
+    },
+    "897": {
+      "reason": null,
+      "probabilities": [
+        0.0020543274004012346,
+        0.03581801429390907,
+        0.9621276259422302
+      ],
+      "retained_prefix": "The dynamic protagonist, played by the versatile, charismatic actor, Nadeem Ahmad Faruqi, showcases excellent charisma throughout, commanding attention with his engaging dialogue and charismatic presence."
+    },
+    "900": {
+      "reason": null,
+      "probabilities": [
+        0.8091500997543335,
+        0.17534558475017548,
+        0.015504342503845692
+      ]
+    },
+    "901": {
+      "reason": null,
+      "probabilities": [
+        0.003262679325416684,
+        0.020386697724461555,
+        0.9763506054878235
+      ]
+    },
+    "905": {
+      "reason": null,
+      "probabilities": [
+        0.002531082136556506,
+        0.011797699145972729,
+        0.9856712222099304
+      ]
+    },
+    "906": {
+      "reason": null,
+      "probabilities": [
+        0.7447726726531982,
+        0.23434136807918549,
+        0.02088594250380993
+      ],
+      "retained_prefix": "The main character's dialogue with his mother was so monotonous that it lost all breath. Her voice barely registered when he demanded her attention, like a relentless grind."
+    },
+    "907": {
+      "reason": null,
+      "probabilities": [
+        0.0028372404631227255,
+        0.01298072561621666,
+        0.9841820597648621
+      ]
+    },
+    "908": {
+      "reason": null,
+      "probabilities": [
+        0.8488307595252991,
+        0.13891664147377014,
+        0.012252619490027428
+      ],
+      "retained_prefix": "Innovative visual design fails to captivate viewer interest. The minimalist layout adds to the plot's absence. Missed opportunities with over-the-top visual effects detract from narrative complexity."
+    },
+    "909": {
+      "reason": null,
+      "probabilities": [
+        0.002754401881247759,
+        0.08145689219236374,
+        0.9157887101173401
+      ]
+    },
+    "910": {
+      "reason": null,
+      "probabilities": [
+        0.8942623138427734,
+        0.09862736612558365,
+        0.007110274396836758
+      ]
+    },
+    "911": {
+      "reason": null,
+      "probabilities": [
+        0.01506013423204422,
+        0.5769069790840149,
+        0.4080328643321991
+      ],
+      "retained_prefix": "The film’s cinematography captures the gritty, character-driven atmosphere of detective stories."
+    },
+    "912": {
+      "reason": null,
+      "probabilities": [
+        0.31622985005378723,
+        0.6169283390045166,
+        0.06684181094169617
+      ]
+    },
+    "913": {
+      "reason": null,
+      "probabilities": [
+        0.006309761665761471,
+        0.051401253789663315,
+        0.9422889947891235
+      ]
+    },
+    "914": {
+      "reason": null,
+      "probabilities": [
+        0.7947641611099243,
+        0.1802247315645218,
+        0.025011075660586357
+      ]
+    },
+    "915": {
+      "reason": null,
+      "probabilities": [
+        0.0031557325273752213,
+        0.027629250660538673,
+        0.9692149758338928
+      ],
+      "retained_prefix": "In this heartwarming coming-of-age tale, dialogue shines through. With heartfelt dialogue infused with wisdom, it feels like we're watching a live chat with the central character."
+    },
+    "916": {
+      "reason": null,
+      "probabilities": [
+        0.6740902662277222,
+        0.2957238554954529,
+        0.030185872688889503
+      ]
+    },
+    "917": {
+      "reason": null,
+      "probabilities": [
+        0.005783638451248407,
+        0.09179699420928955,
+        0.90241938829422
+      ]
+    },
+    "918": {
+      "reason": null,
+      "probabilities": [
+        0.7926056981086731,
+        0.18752114474773407,
+        0.01987309381365776
+      ],
+      "retained_prefix": "How’s that movie theater? It doesn’t have the spark of life at night like a vibrant starlit city."
+    },
+    "919": {
+      "reason": null,
+      "probabilities": [
+        0.38243940472602844,
+        0.5839248895645142,
+        0.03363567590713501
+      ],
+      "retained_prefix": "The opening jolt of thunder echoed once more over the creaking floorboards of the small, dilapidated homestead."
+    },
+    "920": {
+      "reason": null,
+      "probabilities": [
+        0.8372989892959595,
+        0.15396027266979218,
+        0.008740783669054508
+      ]
+    },
+    "921": {
+      "reason": null,
+      "probabilities": [
+        0.004382196813821793,
+        0.02704409323632717,
+        0.9685737490653992
+      ],
+      "retained_prefix": "Innovative storytelling, cleverly designed characters, and breathtaking visual spectacle – these are strong enough to keep your jaw hanging in suspense."
+    },
+    "922": {
+      "reason": null,
+      "probabilities": [
+        0.943331241607666,
+        0.05179237946867943,
+        0.004876327235251665
+      ],
+      "retained_prefix": "It’s a travesty that a road movie should take up this role. The premise is simplistic and the storyline is unconvincing, much like an excuse for an overpriced game."
+    },
+    "923": {
+      "reason": null,
+      "probabilities": [
+        0.014951813966035843,
+        0.12531913816928864,
+        0.859728991985321
+      ],
+      "retained_prefix": "As a 20-year-old grappling with life's challenges, the screenplay’s streamlined narrative style is commendable."
+    },
+    "924": {
+      "reason": null,
+      "probabilities": [
+        0.8273664712905884,
+        0.16232405602931976,
+        0.010309450328350067
+      ]
+    },
+    "925": {
+      "reason": null,
+      "probabilities": [
+        0.0026286679785698652,
+        0.03295259550213814,
+        0.9644187688827515
+      ]
+    },
+    "926": {
+      "reason": null,
+      "probabilities": [
+        0.6246291995048523,
+        0.35698598623275757,
+        0.018384793773293495
+      ]
+    },
+    "927": {
+      "reason": null,
+      "probabilities": [
+        0.0030557545833289623,
+        0.09763549268245697,
+        0.8993087410926819
+      ],
+      "retained_prefix": "In this magical adventure, the characters are as dynamic as two cartoon ducks floating effortlessly through space."
+    },
+    "928": {
+      "reason": null,
+      "probabilities": [
+        0.760392427444458,
+        0.22681766748428345,
+        0.01278994232416153
+      ]
+    },
+    "929": {
+      "reason": null,
+      "probabilities": [
+        0.4419005513191223,
+        0.5402424931526184,
+        0.01785700023174286
+      ]
+    },
+    "930": {
+      "reason": null,
+      "probabilities": [
+        0.6996650099754333,
+        0.2920564115047455,
+        0.008278481662273407
+      ]
+    },
+    "931": {
+      "reason": null,
+      "probabilities": [
+        0.04459628090262413,
+        0.20324639976024628,
+        0.7521572709083557
+      ],
+      "retained_prefix": "Despite the tense and conflicted nature of the conflict, the battle scenes are beautifully cinematographed and feel rich with depth. The cinematic flair captures the horrors of war without sensationalizing it."
+    },
+    "932": {
+      "reason": null,
+      "probabilities": [
+        0.8569100499153137,
+        0.13666142523288727,
+        0.006428532302379608
+      ],
+      "retained_prefix": "In the thrum of the dark arts, an innocent soul found herself on the brink of a parody's fate."
+    },
+    "935": {
+      "reason": null,
+      "probabilities": [
+        0.02376108057796955,
+        0.5217402577400208,
+        0.45449867844581604
+      ],
+      "retained_prefix": "In the vast expanses of the cinematic universe, each film story defies the limitations of linear narrative."
+    },
+    "936": {
+      "reason": null,
+      "probabilities": [
+        0.008582805283367634,
+        0.3116184175014496,
+        0.6797987818717957
+      ]
+    },
+    "937": {
+      "reason": null,
+      "probabilities": [
+        0.0027338177897036076,
+        0.02800014801323414,
+        0.9692660570144653
+      ]
+    },
+    "938": {
+      "reason": null,
+      "probabilities": [
+        0.46571293473243713,
+        0.46735531091690063,
+        0.06693172454833984
+      ],
+      "retained_prefix": "In the heart-throated, emotionally charged musical, friendship was often portrayed as a fleeting illusion, a fragile spark that quickly faded beneath the dazzling visuals."
+    },
+    "939": {
+      "reason": null,
+      "probabilities": [
+        0.009060913696885109,
+        0.12101472914218903,
+        0.8699244260787964
+      ]
+    },
+    "940": {
+      "reason": null,
+      "probabilities": [
+        0.8850665092468262,
+        0.10561558604240417,
+        0.009317920543253422
+      ]
+    },
+    "941": {
+      "reason": null,
+      "probabilities": [
+        0.006488670129328966,
+        0.035668157041072845,
+        0.9578432440757751
+      ],
+      "retained_prefix": "The acting deserves credit; each character's performance is impeccable. The story unfolds with precision and complexity, making the complex characters seem more alive than they appear."
+    },
+    "942": {
+      "reason": null,
+      "probabilities": [
+        0.21728140115737915,
+        0.2765704393386841,
+        0.5061481595039368
+      ],
+      "retained_prefix": "Incredible cinematography captures the serene beauty of this road movie. Poor choice of scenery adds much-needed contrast. Overpriced cars and inflated seats create unsanitary conditions."
+    },
+    "944": {
+      "reason": null,
+      "probabilities": [
+        0.8338747024536133,
+        0.15402846038341522,
+        0.012096814811229706
+      ],
+      "retained_prefix": "In reality, it was frustrating watching a movie about a real road less traveled when I went to see it back home."
+    },
+    "945": {
+      "reason": null,
+      "probabilities": [
+        0.0039655836299061775,
+        0.07148680835962296,
+        0.9245476126670837
+      ],
+      "retained_prefix": "In a gripping ghost story, the film's seasoned vampire player delivers a mesmerizingly compelling performance that transports audiences into another realm beneath the surface of our worlds."
+    },
+    "946": {
+      "reason": null,
+      "probabilities": [
+        0.020976673811674118,
+        0.5182780623435974,
+        0.460745245218277
+      ],
+      "retained_prefix": "The chemistry between John Wayne's Robin Reed and Roscoe Hunter's Ed McBride is impeccable, but their relationship with John Ford's Texas Ranger Jim Bowie is less fluid."
+    },
+    "948": {
+      "reason": null,
+      "probabilities": [
+        0.9116148948669434,
+        0.08196835964918137,
+        0.006416776683181524
+      ],
+      "retained_prefix": "A poorly paced sequence, reminiscent of film noir's iconic style. Scenes rushed to completion, characters acting hastily to maintain momentum."
+    },
+    "950": {
+      "reason": null,
+      "probabilities": [
+        0.32844680547714233,
+        0.34799981117248535,
+        0.3235533833503723
+      ]
+    },
+    "951": {
+      "reason": null,
+      "probabilities": [
+        0.004431920126080513,
+        0.043155983090400696,
+        0.9524121284484863
+      ]
+    },
+    "952": {
+      "reason": null,
+      "probabilities": [
+        0.9219741821289062,
+        0.0720900222659111,
+        0.005935779307037592
+      ]
+    },
+    "953": {
+      "reason": null,
+      "probabilities": [
+        0.020281968638300896,
+        0.1614304482936859,
+        0.8182875514030457
+      ]
+    },
+    "954": {
+      "reason": null,
+      "probabilities": [
+        0.8729315996170044,
+        0.12028380483388901,
+        0.006784595549106598
+      ]
+    },
+    "955": {
+      "reason": null,
+      "probabilities": [
+        0.0036221568007022142,
+        0.11151465028524399,
+        0.8848632574081421
+      ],
+      "retained_prefix": "In the heart of 'Mighty Morphin Power Rangers' is where friendship thrives."
+    },
+    "956": {
+      "reason": null,
+      "probabilities": [
+        0.3462218940258026,
+        0.4670167565345764,
+        0.18676134943962097
+      ],
+      "retained_prefix": "In this low-key masterpiece, dialogue lacks the lilt that makes \"Fiddler on the Roof\" resonate."
+    },
+    "957": {
+      "reason": null,
+      "probabilities": [
+        0.001887336140498519,
+        0.02694578282535076,
+        0.9711668491363525
+      ]
+    },
+    "958": {
+      "reason": null,
+      "probabilities": [
+        0.3396589457988739,
+        0.648409903049469,
+        0.011931121349334717
+      ]
+    },
+    "959": {
+      "reason": null,
+      "probabilities": [
+        0.32694828510284424,
+        0.5783085227012634,
+        0.09474322944879532
+      ],
+      "retained_prefix": "Despite the lush, lush sets and picturesque streets that beckoned these filmmakers, they often found themselves drowning their characters in silence, leaving the audience wondering when they would actually speak."
+    }
+  }
+}

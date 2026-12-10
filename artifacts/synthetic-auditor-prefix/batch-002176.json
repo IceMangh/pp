@@ -1,0 +1,450 @@
+{
+  "source_sha256": "69c295d01f4251869f587abcc8c25ca0363bd735d0d40a99b73b462a0bd3c395",
+  "scores": {
+    "2184": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2187": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2191": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2193": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2196": {
+      "reason": "language"
+    },
+    "2201": {
+      "reason": "length"
+    },
+    "2205": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2207": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2208": {
+      "reason": "length"
+    },
+    "2209": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2210": {
+      "reason": "language"
+    },
+    "2215": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2219": {
+      "reason": "language"
+    },
+    "2229": {
+      "reason": "format"
+    },
+    "2235": {
+      "reason": "format"
+    },
+    "2237": {
+      "reason": "length"
+    },
+    "2239": {
+      "reason": "format"
+    },
+    "2176": {
+      "reason": null,
+      "probabilities": [
+        0.8277719020843506,
+        0.16009929776191711,
+        0.012128838337957859
+      ],
+      "retained_prefix": "The pacing was slow and the dialogue flowed less naturally than the main narrative, detracting from the exhilarating action sequence."
+    },
+    "2177": {
+      "reason": null,
+      "probabilities": [
+        0.0017961285775527358,
+        0.04202694073319435,
+        0.9561769366264343
+      ]
+    },
+    "2178": {
+      "reason": null,
+      "probabilities": [
+        0.4083445072174072,
+        0.275993674993515,
+        0.31566187739372253
+      ]
+    },
+    "2179": {
+      "reason": null,
+      "probabilities": [
+        0.003840543795377016,
+        0.015052528120577335,
+        0.9811068773269653
+      ]
+    },
+    "2180": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.02913292683660984,
+        0.16486819088459015,
+        0.8059988617897034
+      ]
+    },
+    "2181": {
+      "reason": null,
+      "probabilities": [
+        0.0070081111043691635,
+        0.10146606713533401,
+        0.8915258049964905
+      ]
+    },
+    "2182": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0027069654315710068,
+        0.046824388206005096,
+        0.9504685997962952
+      ]
+    },
+    "2183": {
+      "reason": null,
+      "probabilities": [
+        0.005847553256899118,
+        0.03695055469870567,
+        0.9572018980979919
+      ],
+      "retained_prefix": "In a breathtakingly stunning cinematic feat, directorial prowess shines through in \"Driveless,\" a tale of a lone mechanic navigating through an otherwise idyllic world."
+    },
+    "2185": {
+      "reason": null,
+      "probabilities": [
+        0.39380186796188354,
+        0.5129221677780151,
+        0.09327592700719833
+      ]
+    },
+    "2186": {
+      "reason": null,
+      "probabilities": [
+        0.02510487101972103,
+        0.9197919964790344,
+        0.0551031231880188
+      ],
+      "retained_prefix": "In the tense atmosphere of his investigation, Detective Alex Chen saw the tension between Detective Xiaohui as palpable."
+    },
+    "2188": {
+      "reason": null,
+      "probabilities": [
+        0.6981902718544006,
+        0.27431464195251465,
+        0.027495143935084343
+      ],
+      "retained_prefix": "In this Pixar-driven fantasy flick, while it might have been a creative touch, the ensemble seems rather unconvincing."
+    },
+    "2189": {
+      "reason": null,
+      "probabilities": [
+        0.004723858088254929,
+        0.505119264125824,
+        0.49015679955482483
+      ]
+    },
+    "2190": {
+      "reason": null,
+      "probabilities": [
+        0.8106154203414917,
+        0.1809750646352768,
+        0.008409567177295685
+      ]
+    },
+    "2192": {
+      "reason": null,
+      "probabilities": [
+        0.7013044953346252,
+        0.2822681963443756,
+        0.016427280381321907
+      ],
+      "retained_prefix": "In this war drama, silent scenes paint the country in every corner. The plot drags, with no twists or turns to keep the audience engaged."
+    },
+    "2194": {
+      "reason": null,
+      "probabilities": [
+        0.5542344450950623,
+        0.41802698373794556,
+        0.02773856557905674
+      ],
+      "retained_prefix": "In an attempt to blend authenticity with cleverness, the new science-fiction adaptation here falls short."
+    },
+    "2195": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8248449563980103,
+        0.1593102216720581,
+        0.015844888985157013
+      ],
+      "retained_prefix": "An all-night romance flick that doesn’t involve romance by far. No surprises or humor, just bland, melodramatic plot that never really moves."
+    },
+    "2197": {
+      "reason": null,
+      "probabilities": [
+        0.003100951900705695,
+        0.0393754318356514,
+        0.9575236439704895
+      ],
+      "retained_prefix": "The cinematography of this sci-fi film has truly captured the essence of our universe's potential."
+    },
+    "2198": {
+      "reason": null,
+      "probabilities": [
+        0.49074479937553406,
+        0.441099613904953,
+        0.06815553456544876
+      ],
+      "retained_prefix": "I would like to highlight how this satirical film could have been far more impactful rather than its current approach that seems to elide the humor."
+    },
+    "2199": {
+      "reason": null,
+      "probabilities": [
+        0.006904234178364277,
+        0.17603804171085358,
+        0.8170576691627502
+      ]
+    },
+    "2200": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.011875076219439507,
+        0.13899199664592743,
+        0.8491329550743103
+      ]
+    },
+    "2202": {
+      "reason": null,
+      "probabilities": [
+        0.7409406900405884,
+        0.23676012456417084,
+        0.022299252450466156
+      ],
+      "retained_prefix": "Despite the promising title, \"Beneath the Surface,\" this indie road thriller flopped early."
+    },
+    "2203": {
+      "reason": null,
+      "probabilities": [
+        0.0032199504785239697,
+        0.02179875783622265,
+        0.9749812483787537
+      ]
+    },
+    "2204": {
+      "reason": null,
+      "probabilities": [
+        0.8799523711204529,
+        0.11311749368906021,
+        0.006930135656148195
+      ]
+    },
+    "2206": {
+      "reason": null,
+      "probabilities": [
+        0.759742021560669,
+        0.22270993888378143,
+        0.01754801906645298
+      ]
+    },
+    "2211": {
+      "reason": null,
+      "probabilities": [
+        0.03351359814405441,
+        0.19324949383735657,
+        0.7732369303703308
+      ]
+    },
+    "2212": {
+      "reason": null,
+      "probabilities": [
+        0.903388500213623,
+        0.08317121863365173,
+        0.013440373353660107
+      ],
+      "retained_prefix": "I'm terrible at laughing so I couldn't write a movie review like that. However, just for fun: The movie's pacing sometimes felt like a bad joke."
+    },
+    "2213": {
+      "reason": null,
+      "probabilities": [
+        0.010060261934995651,
+        0.04610442742705345,
+        0.9438353180885315
+      ]
+    },
+    "2214": {
+      "reason": null,
+      "probabilities": [
+        0.8434351086616516,
+        0.14665824174880981,
+        0.009906686842441559
+      ]
+    },
+    "2216": {
+      "reason": null,
+      "probabilities": [
+        0.9005677700042725,
+        0.09319531917572021,
+        0.006236878223717213
+      ],
+      "retained_prefix": "The road movie's plot was poorly planned, leaving viewers questioning its continuity. The cinematography lacked depth, and the pacing was rapid but off-topic, failing to captivate potential audiences."
+    },
+    "2217": {
+      "reason": null,
+      "probabilities": [
+        0.03340018913149834,
+        0.6651974320411682,
+        0.30140239000320435
+      ]
+    },
+    "2218": {
+      "reason": null,
+      "probabilities": [
+        0.8663545846939087,
+        0.12596239149570465,
+        0.007683041039854288
+      ],
+      "retained_prefix": "Surely, this movie’s production design doesn’t mesh with its comedic vibe."
+    },
+    "2220": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.008526976220309734,
+        0.11787047982215881,
+        0.873602569103241
+      ]
+    },
+    "2221": {
+      "reason": null,
+      "probabilities": [
+        0.005672881845384836,
+        0.5965097546577454,
+        0.39781734347343445
+      ],
+      "retained_prefix": "In the silent heart of Wyoming, A&E's \"The Grand Old Panhandle,\" showcases a blend of the old west, romance, and the enduring power of suspense."
+    },
+    "2222": {
+      "reason": null,
+      "probabilities": [
+        0.37937337160110474,
+        0.5971506237983704,
+        0.023476019501686096
+      ]
+    },
+    "2223": {
+      "reason": null,
+      "probabilities": [
+        0.006334707606583834,
+        0.09232259541749954,
+        0.9013426899909973
+      ]
+    },
+    "2224": {
+      "reason": null,
+      "probabilities": [
+        0.9277752637863159,
+        0.06617448478937149,
+        0.006050284020602703
+      ]
+    },
+    "2225": {
+      "reason": null,
+      "probabilities": [
+        0.020927593111991882,
+        0.1652735322713852,
+        0.8137989044189453
+      ]
+    },
+    "2226": {
+      "reason": null,
+      "probabilities": [
+        0.8747300505638123,
+        0.11538667976856232,
+        0.00988329853862524
+      ]
+    },
+    "2227": {
+      "reason": null,
+      "probabilities": [
+        0.009074334986507893,
+        0.3475090265274048,
+        0.643416702747345
+      ]
+    },
+    "2228": {
+      "reason": null,
+      "probabilities": [
+        0.9434654712677002,
+        0.05018142983317375,
+        0.006353104952722788
+      ]
+    },
+    "2230": {
+      "reason": null,
+      "probabilities": [
+        0.8881087303161621,
+        0.10545885562896729,
+        0.00643238564953208
+      ],
+      "retained_prefix": "The opening scene lacked intensity; it felt rushed, lacking the dramatic tension typical of such films."
+    },
+    "2231": {
+      "reason": null,
+      "probabilities": [
+        0.0045164781622588634,
+        0.022911574691534042,
+        0.9725719094276428
+      ],
+      "retained_prefix": "Crafted is a mesmerizing journey through stellar visual dynamics that captivates with breathtaking visuals that rival even the most epic movies."
+    },
+    "2232": {
+      "reason": null,
+      "probabilities": [
+        0.8912000060081482,
+        0.10220540314912796,
+        0.006594568956643343
+      ]
+    },
+    "2233": {
+      "reason": null,
+      "probabilities": [
+        0.011176920495927334,
+        0.1391635537147522,
+        0.8496594429016113
+      ]
+    },
+    "2234": {
+      "reason": null,
+      "probabilities": [
+        0.2780459225177765,
+        0.6418746113777161,
+        0.08007945120334625
+      ],
+      "retained_prefix": "The atmosphere was as tense and charged as the storm in the sky, with each scene adding to the growing tension that built like a wall around you."
+    },
+    "2236": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0026999334804713726,
+        0.05300907418131828,
+        0.9442909955978394
+      ]
+    },
+    "2238": {
+      "reason": null,
+      "probabilities": [
+        0.6076967120170593,
+        0.3709917366504669,
+        0.021311521530151367
+      ],
+      "retained_prefix": "The composer's hand trembles as she struggles with the key, barely quelling the tumultuous chorus that erupts into a somber symphony of silence before finally breaking once again."
+    }
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "source_sha256": "3fd1dc4927f515b0e1d2665395544e9ecb045339c96ff360be51cfa0ef042198",
+  "scores": {
+    "595": {
+      "reason": "format"
+    },
+    "597": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "607": {
+      "reason": "language"
+    },
+    "611": {
+      "reason": "format"
+    },
+    "619": {
+      "reason": "length"
+    },
+    "624": {
+      "reason": "language"
+    },
+    "635": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "576": {
+      "reason": null,
+      "probabilities": [
+        0.714257538318634,
+        0.27106407284736633,
+        0.014678328298032284
+      ],
+      "retained_prefix": "It’s like the camera pans with a choppy pace, distorting the focus of each scene. The actors’ faces barely register as if someone’s had too many filters."
+    },
+    "577": {
+      "reason": null,
+      "probabilities": [
+        0.008873047307133675,
+        0.2340415120124817,
+        0.7570854425430298
+      ]
+    },
+    "578": {
+      "reason": null,
+      "probabilities": [
+        0.38186708092689514,
+        0.5870410203933716,
+        0.031091857701539993
+      ],
+      "retained_prefix": "It was a foggy dawn that morning."
+    },
+    "579": {
+      "reason": null,
+      "probabilities": [
+        0.009442780166864395,
+        0.04565850645303726,
+        0.944898784160614
+      ],
+      "retained_prefix": "The main actor shines with grace in the scene, embodying the role perfectly with such skill that it's hard to imagine him not doing well."
+    },
+    "580": {
+      "reason": null,
+      "probabilities": [
+        0.1363460272550583,
+        0.8004280924797058,
+        0.0632258728146553
+      ]
+    },
+    "581": {
+      "reason": null,
+      "probabilities": [
+        0.19773167371749878,
+        0.7552785873413086,
+        0.046989697962999344
+      ],
+      "retained_prefix": "In the satire, <Narrator> takes it upon himself to skewer the conventional friendship by juxtaposing the eponymous characters in <Film title> through a comedic lens."
+    },
+    "582": {
+      "reason": null,
+      "probabilities": [
+        0.7307103872299194,
+        0.2571098804473877,
+        0.012179707176983356
+      ],
+      "retained_prefix": "In this sci-fi flick, characters chemistry was a bit raw and lacking nuance, a small oversight that significantly impacted their dynamic."
+    },
+    "583": {
+      "reason": null,
+      "probabilities": [
+        0.004572153557091951,
+        0.17996299266815186,
+        0.8154648542404175
+      ],
+      "retained_prefix": "In pursuit of immortality on the road, the lead actor's charm shines."
+    },
+    "584": {
+      "reason": null,
+      "probabilities": [
+        0.5663254261016846,
+        0.3275524973869324,
+        0.10612206906080246
+      ],
+      "retained_prefix": "The bustling atmosphere here was nothing short of chaotic... it felt like fireworks were exploding in theaters..."
+    },
+    "585": {
+      "reason": null,
+      "probabilities": [
+        0.06183010712265968,
+        0.8025239109992981,
+        0.13564595580101013
+      ]
+    },
+    "586": {
+      "reason": null,
+      "probabilities": [
+        0.7712541222572327,
+        0.21404992043972015,
+        0.014695965684950352
+      ],
+      "retained_prefix": "In the somber underbrush, a young miner's voice cut through the dense fog of violence, his gravelly, indomitable voice a silent testament to years of mining hardship."
+    },
+    "587": {
+      "reason": null,
+      "probabilities": [
+        0.006506422068923712,
+        0.11117424815893173,
+        0.8823193311691284
+      ]
+    },
+    "588": {
+      "reason": null,
+      "probabilities": [
+        0.8327465057373047,
+        0.15636470913887024,
+        0.010888731107115746
+      ]
+    },
+    "589": {
+      "reason": null,
+      "probabilities": [
+        0.008236492052674294,
+        0.5740880966186523,
+        0.4176754057407379
+      ]
+    },
+    "590": {
+      "reason": null,
+      "probabilities": [
+        0.8804150819778442,
+        0.10915172100067139,
+        0.010433194227516651
+      ]
+    },
+    "591": {
+      "reason": null,
+      "probabilities": [
+        0.00444087153300643,
+        0.03718574717640877,
+        0.9583734273910522
+      ]
+    },
+    "592": {
+      "reason": null,
+      "probabilities": [
+        0.8886170387268066,
+        0.10025084763765335,
+        0.011132119223475456
+      ],
+      "retained_prefix": "The camera work was so unappealing, you couldn't even detect the stars inside the lenses. Every frame was empty of character and emotion."
+    },
+    "593": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.9171923398971558,
+        0.07722426950931549,
+        0.005583425052464008
+      ]
+    },
+    "594": {
+      "reason": null,
+      "probabilities": [
+        0.4424390196800232,
+        0.5276700258255005,
+        0.029891006648540497
+      ],
+      "retained_prefix": "The ambiance in the theater was eerily quiet, with eerie lights casting ominous shadows that barely touched the stage."
+    },
+    "596": {
+      "reason": null,
+      "probabilities": [
+        0.4799046516418457,
+        0.4848781228065491,
+        0.03521720692515373
+      ]
+    },
+    "598": {
+      "reason": null,
+      "probabilities": [
+        0.21020391583442688,
+        0.6864895224571228,
+        0.10330652445554733
+      ],
+      "retained_prefix": "In the heart of summer's heat, the movie’s atmosphere was as sultry as its subjects, creating an uncomfortable buzz that lingered long after the credits."
+    },
+    "599": {
+      "reason": null,
+      "probabilities": [
+        0.5372035503387451,
+        0.4456300735473633,
+        0.017166389152407646
+      ]
+    },
+    "600": {
+      "reason": null,
+      "probabilities": [
+        0.5626198649406433,
+        0.346271276473999,
+        0.09110885113477707
+      ]
+    },
+    "601": {
+      "reason": null,
+      "probabilities": [
+        0.005926866549998522,
+        0.04067464917898178,
+        0.9533984661102295
+      ],
+      "retained_prefix": "Inventive filmmaker crafts whimsical montage-style comedy with perfect pacing. Perfectly timed music underscores key scenes, maintaining emotional resonance all the way through."
+    },
+    "602": {
+      "reason": null,
+      "probabilities": [
+        0.8975531458854675,
+        0.09468415379524231,
+        0.007762734778225422
+      ],
+      "retained_prefix": "Road trip drama lacks depth. While engaging with its protagonist but lacks effective plotting and character development. The pacing feels sluggish, adding to boredom. The cinematography can be slick but lacks substance."
+    },
+    "603": {
+      "reason": null,
+      "probabilities": [
+        0.05013681575655937,
+        0.5941376090049744,
+        0.35572558641433716
+      ],
+      "retained_prefix": "In the wistful twilight season, \"This Little City\" manages to maintain its deflating balance with its biting satire."
+    },
+    "604": {
+      "reason": null,
+      "probabilities": [
+        0.5863196849822998,
+        0.31315624713897705,
+        0.10052403807640076
+      ]
+    },
+    "605": {
+      "reason": null,
+      "probabilities": [
+        0.003393458668142557,
+        0.019858330488204956,
+        0.9767482280731201
+      ],
+      "retained_prefix": "A breathtaking musical masterpiece that navigates complex themes with unparalleled depth and flair. The ensemble cast delivers compelling performances, capturing each character's journey with clarity and emotional intensity."
+    },
+    "606": {
+      "reason": null,
+      "probabilities": [
+        0.7355424165725708,
+        0.23592790961265564,
+        0.02852977067232132
+      ]
+    },
+    "608": {
+      "reason": null,
+      "probabilities": [
+        0.875600278377533,
+        0.11798268556594849,
+        0.0064170341938734055
+      ],
+      "retained_prefix": "The film's soundtrack was a testament to its lack of diversity, particularly in the use of nostalgic rock tracks."
+    },
+    "609": {
+      "reason": null,
+      "probabilities": [
+        0.0037580912467092276,
+        0.20886141061782837,
+        0.7873805165290833
+      ]
+    },
+    "610": {
+      "reason": null,
+      "probabilities": [
+        0.5102358460426331,
+        0.4258856177330017,
+        0.06387858092784882
+      ]
+    },
+    "612": {
+      "reason": null,
+      "probabilities": [
+        0.20931598544120789,
+        0.5814018249511719,
+        0.20928220450878143
+      ],
+      "retained_prefix": "SILENCE! Silence often speaks louder than words."
+    },
+    "613": {
+      "reason": null,
+      "probabilities": [
+        0.2741857171058655,
+        0.6876598596572876,
+        0.038154423236846924
+      ],
+      "retained_prefix": "Silent nights are silent—soul-sleeping tales that linger, inviting the spirit’s slow departure."
+    },
+    "614": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.008002257905900478,
+        0.02842826582491398,
+        0.9635694026947021
+      ]
+    },
+    "615": {
+      "reason": null,
+      "probabilities": [
+        0.04039660096168518,
+        0.71474689245224,
+        0.2448565512895584
+      ]
+    },
+    "616": {
+      "reason": null,
+      "probabilities": [
+        0.7766193151473999,
+        0.20909808576107025,
+        0.014282573014497757
+      ]
+    },
+    "617": {
+      "reason": null,
+      "probabilities": [
+        0.003707780735567212,
+        0.02178359404206276,
+        0.9745085835456848
+      ],
+      "retained_prefix": "In this heartwarming romantic film, the pacing is a masterstroke, effortlessly weaving intricate plot twists into a narrative that both keeps viewers engrossed and moves the pace of emotion along."
+    },
+    "618": {
+      "reason": null,
+      "probabilities": [
+        0.892042338848114,
+        0.09797152131795883,
+        0.009986169636249542
+      ]
+    },
+    "620": {
+      "reason": null,
+      "probabilities": [
+        0.6172173619270325,
+        0.36097511649131775,
+        0.021807486191391945
+      ],
+      "retained_prefix": "To keep my comments short, I'll craft a brief negative scene from a satirical film that doesn't endear itself to audiences."
+    },
+    "621": {
+      "reason": null,
+      "probabilities": [
+        0.010721107944846153,
+        0.13570687174797058,
+        0.8535720109939575
+      ]
+    },
+    "622": {
+      "reason": null,
+      "probabilities": [
+        0.9231820106506348,
+        0.07078096270561218,
+        0.006036960054188967
+      ]
+    },
+    "623": {
+      "reason": null,
+      "probabilities": [
+        0.0019399558659642935,
+        0.014885623939335346,
+        0.9831743836402893
+      ],
+      "retained_prefix": "The atmosphere was palpably electric, with fans cheering on their favorite team as the game unfolded in front of the crowd."
+    },
+    "625": {
+      "reason": null,
+      "probabilities": [
+        0.0038460625801235437,
+        0.027397792786359787,
+        0.9687561988830566
+      ]
+    },
+    "626": {
+      "reason": null,
+      "probabilities": [
+        0.9125373363494873,
+        0.07981262356042862,
+        0.007650092244148254
+      ],
+      "retained_prefix": "The opening shot was too generic - all we knew was \"Two parties.\" Not long after the screen went black, they showed us all his ass. No funny business. No good drama."
+    },
+    "627": {
+      "reason": null,
+      "probabilities": [
+        0.002904988592490554,
+        0.01465783454477787,
+        0.9824371933937073
+      ],
+      "retained_prefix": "This animated movie offers a visually stunning and imaginative production design that enhances its storytelling experience. The animation is masterfully crafted, making sure every detail of the fantastical world comes alive."
+    },
+    "628": {
+      "reason": null,
+      "probabilities": [
+        0.8715561628341675,
+        0.12079775333404541,
+        0.0076460097916424274
+      ]
+    },
+    "629": {
+      "reason": null,
+      "probabilities": [
+        0.0021626492962241173,
+        0.016382910311222076,
+        0.9814544320106506
+      ]
+    },
+    "630": {
+      "reason": null,
+      "probabilities": [
+        0.8480373024940491,
+        0.14336715638637543,
+        0.008595471270382404
+      ]
+    },
+    "631": {
+      "reason": null,
+      "probabilities": [
+        0.0031479925382882357,
+        0.01950366608798504,
+        0.9773483276367188
+      ],
+      "retained_prefix": "A lively musical journey through love and chemistry, it's paced perfectly, moving briskly like a well-orchestrated scene (2/5 stars)."
+    },
+    "632": {
+      "reason": null,
+      "probabilities": [
+        0.6764023303985596,
+        0.3126583993434906,
+        0.010939194820821285
+      ]
+    },
+    "633": {
+      "reason": null,
+      "probabilities": [
+        0.010124641470611095,
+        0.11561380326747894,
+        0.8742615580558777
+      ],
+      "retained_prefix": "Despite the lack of dialogue, the supporting cast provides invaluable background and character development that adds depth to the story."
+    },
+    "634": {
+      "reason": null,
+      "probabilities": [
+        0.8640115857124329,
+        0.12865827977657318,
+        0.007330180611461401
+      ],
+      "retained_prefix": "There was something about this film that didn’t quite match the spirit of traditional horror."
+    },
+    "636": {
+      "reason": null,
+      "probabilities": [
+        0.8404428362846375,
+        0.15230941772460938,
+        0.007247782312333584
+      ],
+      "retained_prefix": "The script's editing was uneven and often cut scenes were abruptly switched over, making the story jumbled. Tone could have been more dynamic with less of the standard flat montage style."
+    },
+    "637": {
+      "reason": null,
+      "probabilities": [
+        0.6648784875869751,
+        0.3039073348045349,
+        0.031214121729135513
+      ]
+    },
+    "638": {
+      "reason": null,
+      "probabilities": [
+        0.9006514549255371,
+        0.09090351313352585,
+        0.008445140905678272
+      ],
+      "retained_prefix": "The final performance was unrecognizable as the beginning had already revealed its flaws."
+    },
+    "639": {
+      "reason": null,
+      "probabilities": [
+        0.00505320867523551,
+        0.01698075421154499,
+        0.9779660105705261
+      ]
+    }
+  }
+}

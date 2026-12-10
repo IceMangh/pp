@@ -1,0 +1,503 @@
+{
+  "source_sha256": "b8881028406660de591226e7bcd00004c10b230a0fe1f015a102d9ec5afac29e",
+  "scores": {
+    "2115": {
+      "reason": "meta"
+    },
+    "2120": {
+      "reason": "length"
+    },
+    "2142": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2154": {
+      "reason": "format"
+    },
+    "2163": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2164": {
+      "reason": "format"
+    },
+    "2166": {
+      "reason": "language"
+    },
+    "2170": {
+      "reason": "length"
+    },
+    "2112": {
+      "reason": null,
+      "probabilities": [
+        0.6704575419425964,
+        0.30249521136283875,
+        0.027047250419855118
+      ]
+    },
+    "2113": {
+      "reason": null,
+      "probabilities": [
+        0.030449451878666878,
+        0.13741534948349,
+        0.8321351408958435
+      ]
+    },
+    "2114": {
+      "reason": null,
+      "probabilities": [
+        0.8755577206611633,
+        0.11907768249511719,
+        0.005364594049751759
+      ]
+    },
+    "2116": {
+      "reason": null,
+      "probabilities": [
+        0.5967094898223877,
+        0.38441455364227295,
+        0.01887599378824234
+      ]
+    },
+    "2117": {
+      "reason": null,
+      "probabilities": [
+        0.00568864680826664,
+        0.040315743535757065,
+        0.9539955854415894
+      ]
+    },
+    "2118": {
+      "reason": null,
+      "probabilities": [
+        0.2198094129562378,
+        0.7194606065750122,
+        0.06072993949055672
+      ],
+      "retained_prefix": "As the final twist, the dramatic climax unfolded like a theatrical play, but the unexpected climax left viewers perplexed by a cliffhanger ending."
+    },
+    "2119": {
+      "reason": null,
+      "probabilities": [
+        0.0026816243771463633,
+        0.035492293536663055,
+        0.9618261456489563
+      ],
+      "retained_prefix": "The characters worked in perfect harmony on \"Moonlight,\" each adding depth and nuance to the narrative."
+    },
+    "2121": {
+      "reason": null,
+      "probabilities": [
+        0.007942559197545052,
+        0.0563683956861496,
+        0.9356890916824341
+      ]
+    },
+    "2122": {
+      "reason": null,
+      "probabilities": [
+        0.6611799597740173,
+        0.3224512040615082,
+        0.016368862241506577
+      ],
+      "retained_prefix": "Not all of these scenes need to occur, considering how they set the tone and atmosphere without a grand finale. Imagine a plot that's simply too complicated to watch."
+    },
+    "2123": {
+      "reason": null,
+      "probabilities": [
+        0.00705404207110405,
+        0.13598687946796417,
+        0.8569591045379639
+      ],
+      "retained_prefix": "Innovative narrative structure captivates mind as characters engage in detailed exchange about futuristic technology and ethics. Language is rich, peppered with precise colloquialisms and literary flourishes."
+    },
+    "2124": {
+      "reason": null,
+      "probabilities": [
+        0.9073134064674377,
+        0.08610908687114716,
+        0.006577390246093273
+      ],
+      "retained_prefix": "Cinematography stinks, painting the landscape of the world to distant and dull colors. Only the most expensive digital models seem to have a life."
+    },
+    "2125": {
+      "reason": null,
+      "probabilities": [
+        0.44676145911216736,
+        0.5069582462310791,
+        0.04628020152449608
+      ]
+    },
+    "2126": {
+      "reason": null,
+      "probabilities": [
+        0.17476151883602142,
+        0.7266087532043457,
+        0.09862968325614929
+      ],
+      "retained_prefix": "In this sports-themed film, the dialogue between the characters is sparse but vividly detailed. The main actor delivers lines that seem out of place considering their background in acting."
+    },
+    "2127": {
+      "reason": null,
+      "probabilities": [
+        0.0030471200589090586,
+        0.01355835236608982,
+        0.9833945035934448
+      ],
+      "retained_prefix": "A brilliant soundtrack elevates the sci-fi epic. The music brings every shot to life, enhancing the dramatic essence. Engaging and unforgettable."
+    },
+    "2128": {
+      "reason": null,
+      "probabilities": [
+        0.9564353227615356,
+        0.038098033517599106,
+        0.00546669028699398
+      ],
+      "retained_prefix": "The script was so ineptly directed it felt like the bad guy was the perfect villain. The jokes were the worst of the bunch."
+    },
+    "2129": {
+      "reason": null,
+      "probabilities": [
+        0.006696881726384163,
+        0.11606670171022415,
+        0.8772363662719727
+      ],
+      "retained_prefix": "In a mesmerizing portrayal, Silent Skies weaves silent scenes that bring the sport to life. The lack of dialogue adds a depth to the action, leaving viewers completely absorbed."
+    },
+    "2130": {
+      "reason": null,
+      "probabilities": [
+        0.06627418100833893,
+        0.8032541275024414,
+        0.13047169148921967
+      ],
+      "retained_prefix": "In this wistful tribute to highway adventures, cutting-edge editing reveals the secrets of the elusive highway system—tracing a winding path to a forgotten past."
+    },
+    "2131": {
+      "reason": null,
+      "probabilities": [
+        0.002547856653109193,
+        0.042150139808654785,
+        0.9553020000457764
+      ]
+    },
+    "2132": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0021900436840951443,
+        0.02474159561097622,
+        0.973068356513977
+      ],
+      "retained_prefix": "In the bustling heart of Hollywood, there's a thriving theater district known for its whimsical comedies filled with the energy of laughter and love."
+    },
+    "2133": {
+      "reason": null,
+      "probabilities": [
+        0.0027262403164058924,
+        0.04625522717833519,
+        0.9510185122489929
+      ],
+      "retained_prefix": "The friendships blossomed like blossoms in spring sunshine. From their first day together, they were inseparable, sharing every moment as if it were yesterday."
+    },
+    "2134": {
+      "reason": null,
+      "probabilities": [
+        0.7760009765625,
+        0.2131141722202301,
+        0.01088489219546318
+      ]
+    },
+    "2135": {
+      "reason": null,
+      "probabilities": [
+        0.003545996965840459,
+        0.012222395278513432,
+        0.9842315912246704
+      ],
+      "retained_prefix": "A delightful cast, each delivering their talents perfectly to bring the film to life. A well-crafted blend of humor and heart, ensuring both laughs and tears."
+    },
+    "2136": {
+      "reason": null,
+      "probabilities": [
+        0.239421084523201,
+        0.7293872833251953,
+        0.031191624701023102
+      ]
+    },
+    "2137": {
+      "reason": null,
+      "probabilities": [
+        0.015913642942905426,
+        0.45238742232322693,
+        0.5316989421844482
+      ],
+      "retained_prefix": "In \"Memories Are Faded,\" Kate McKinnon’s character is depicted quite well, clearly showing moments of deep reflection over the death of her mother in the first days of November."
+    },
+    "2138": {
+      "reason": null,
+      "probabilities": [
+        0.1076938733458519,
+        0.8495321869850159,
+        0.04277386516332626
+      ],
+      "retained_prefix": "As the protagonist's voice echoed through the hallway, the fate of the upcoming senior year's senior prom loomed before them."
+    },
+    "2139": {
+      "reason": null,
+      "probabilities": [
+        0.009995998814702034,
+        0.7182230353355408,
+        0.27178099751472473
+      ]
+    },
+    "2140": {
+      "reason": null,
+      "probabilities": [
+        0.03429271653294563,
+        0.7405985593795776,
+        0.22510871291160583
+      ],
+      "retained_prefix": "The opening scene of his sci-fi epic was eerily silent. The camera paused, like watching the slow-motion unfolding of a grand narrative arc, as if ready for whatever story lay ahead."
+    },
+    "2141": {
+      "reason": null,
+      "probabilities": [
+        0.01930401474237442,
+        0.08494262397289276,
+        0.8957533240318298
+      ]
+    },
+    "2143": {
+      "reason": null,
+      "probabilities": [
+        0.006260615307837725,
+        0.18681229650974274,
+        0.8069271445274353
+      ]
+    },
+    "2144": {
+      "reason": null,
+      "probabilities": [
+        0.012098805978894234,
+        0.33344507217407227,
+        0.6544561386108398
+      ]
+    },
+    "2145": {
+      "reason": null,
+      "probabilities": [
+        0.003871580585837364,
+        0.0686086043715477,
+        0.9275197982788086
+      ]
+    },
+    "2146": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.006771615706384182,
+        0.04366001486778259,
+        0.9495683908462524
+      ]
+    },
+    "2147": {
+      "reason": null,
+      "probabilities": [
+        0.006425409112125635,
+        0.04952391982078552,
+        0.9440507292747498
+      ]
+    },
+    "2148": {
+      "reason": null,
+      "probabilities": [
+        0.9367572665214539,
+        0.05771573632955551,
+        0.00552696269005537
+      ],
+      "retained_prefix": "The cinematography flick is a soggy mess, drawing no semblance of sophistication from its subjects."
+    },
+    "2149": {
+      "reason": null,
+      "probabilities": [
+        0.002870704047381878,
+        0.10621454566717148,
+        0.8909147381782532
+      ],
+      "retained_prefix": "Cut to a breathtakingly clean shot of the ocean lining up on our horizon, the sun casting golden waves across the waves."
+    },
+    "2150": {
+      "reason": null,
+      "probabilities": [
+        0.7314200401306152,
+        0.2441389113664627,
+        0.024441055953502655
+      ],
+      "retained_prefix": "The opening scene of this Western pays no heed to form."
+    },
+    "2151": {
+      "reason": null,
+      "probabilities": [
+        0.00802339892834425,
+        0.7180813550949097,
+        0.2738952040672302
+      ]
+    },
+    "2152": {
+      "reason": null,
+      "probabilities": [
+        0.02481425553560257,
+        0.3861401081085205,
+        0.5890456438064575
+      ]
+    },
+    "2153": {
+      "reason": null,
+      "probabilities": [
+        0.0058600702323019505,
+        0.06771724671125412,
+        0.926422655582428
+      ]
+    },
+    "2155": {
+      "reason": null,
+      "probabilities": [
+        0.0023485717829316854,
+        0.04762154445052147,
+        0.9500298500061035
+      ],
+      "retained_prefix": "The movie 'Greatest Gloom' is full of comic timing, showcasing witty dialogue that lifts scenes where character moments unfold."
+    },
+    "2156": {
+      "reason": null,
+      "probabilities": [
+        0.878917932510376,
+        0.11431939899921417,
+        0.006762717850506306
+      ],
+      "retained_prefix": "The film's plot was convoluted, making for a chaotic viewing experience."
+    },
+    "2157": {
+      "reason": null,
+      "probabilities": [
+        0.01509562972933054,
+        0.5900435447692871,
+        0.39486071467399597
+      ],
+      "retained_prefix": "Grief can be profoundly poetic in its visual form, as seen in the film \"Mists of Purity,\" directed by John Krasinski & Richard Kelly."
+    },
+    "2158": {
+      "reason": null,
+      "probabilities": [
+        0.42416876554489136,
+        0.4983520805835724,
+        0.07747912406921387
+      ],
+      "retained_prefix": "Despite a mix of memorable lines and well-executed performances, the chemistry between the lead character and the supporting characters wasn't quite as strong as it could have been."
+    },
+    "2159": {
+      "reason": null,
+      "probabilities": [
+        0.008353001438081264,
+        0.04264773428440094,
+        0.948999285697937
+      ]
+    },
+    "2160": {
+      "reason": null,
+      "probabilities": [
+        0.7931930422782898,
+        0.1986733376979828,
+        0.008133655413985252
+      ]
+    },
+    "2161": {
+      "reason": null,
+      "probabilities": [
+        0.0037557100877165794,
+        0.06525632739067078,
+        0.9309880137443542
+      ],
+      "retained_prefix": "In this captivating coming-of-age tale, young protagonist Alex defies convention with his audacious wisdom and bold actions, demonstrating resilience against society's expectations."
+    },
+    "2162": {
+      "reason": null,
+      "probabilities": [
+        0.6699941754341125,
+        0.32078859210014343,
+        0.0092171560972929
+      ],
+      "retained_prefix": "Afterward, the audience left the theater, still disoriented."
+    },
+    "2165": {
+      "reason": null,
+      "probabilities": [
+        0.005718417000025511,
+        0.0576888732612133,
+        0.9365927577018738
+      ]
+    },
+    "2167": {
+      "reason": null,
+      "probabilities": [
+        0.0037458068691194057,
+        0.07767636328935623,
+        0.9185778498649597
+      ]
+    },
+    "2168": {
+      "reason": null,
+      "probabilities": [
+        0.9138864874839783,
+        0.0795501321554184,
+        0.006563398987054825
+      ]
+    },
+    "2169": {
+      "reason": null,
+      "probabilities": [
+        0.08523579686880112,
+        0.44235292077064514,
+        0.4724113345146179
+      ]
+    },
+    "2171": {
+      "reason": null,
+      "probabilities": [
+        0.0023004969116300344,
+        0.023002851754426956,
+        0.974696695804596
+      ]
+    },
+    "2172": {
+      "reason": null,
+      "probabilities": [
+        0.8529126048088074,
+        0.13848257064819336,
+        0.008604772388935089
+      ]
+    },
+    "2173": {
+      "reason": null,
+      "probabilities": [
+        0.10069368034601212,
+        0.36230966448783875,
+        0.5369967222213745
+      ],
+      "retained_prefix": "A carefully tailored satire film, meticulously crafted to provoke thoughtful reflexions upon the absurdity and hypocrisy of contemporary society, achieves breathtaking visual allure that belies its dark subtext."
+    },
+    "2174": {
+      "reason": null,
+      "probabilities": [
+        0.8295321464538574,
+        0.16304388642311096,
+        0.00742403045296669
+      ]
+    },
+    "2175": {
+      "reason": null,
+      "probabilities": [
+        0.00496001448482275,
+        0.05345157906413078,
+        0.9415884017944336
+      ]
+    }
+  }
+}

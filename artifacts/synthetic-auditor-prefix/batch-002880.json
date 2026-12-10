@@ -1,0 +1,507 @@
+{
+  "source_sha256": "f2d31ead92969bfa00fd1ad3830cb8353ef74237595628a7b1c7a21257c04e7b",
+  "scores": {
+    "2881": {
+      "reason": "format"
+    },
+    "2883": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2889": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2900": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2901": {
+      "reason": "format"
+    },
+    "2923": {
+      "reason": "length"
+    },
+    "2933": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2937": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2942": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2880": {
+      "reason": null,
+      "probabilities": [
+        0.6357043981552124,
+        0.3525591492652893,
+        0.01173644233494997
+      ],
+      "retained_prefix": "The detective in this thriller didn't quite understand the language, so she found it hard to navigate various angles of the same crime scene."
+    },
+    "2882": {
+      "reason": null,
+      "probabilities": [
+        0.867436945438385,
+        0.12130391597747803,
+        0.011259122751653194
+      ],
+      "retained_prefix": "The lead's performance was flat, a hollow, unmemorable sight at best. The chemistry between them sank to mere acquaintances, their connection lost to mere moments."
+    },
+    "2884": {
+      "reason": null,
+      "probabilities": [
+        0.7853949666023254,
+        0.18913426995277405,
+        0.025470806285738945
+      ],
+      "retained_prefix": "A thriller that's too good to be true? The heist may seem logical, but my gut tells me it’s far from perfect."
+    },
+    "2885": {
+      "reason": null,
+      "probabilities": [
+        0.0030501792207360268,
+        0.08782430738210678,
+        0.9091254472732544
+      ]
+    },
+    "2886": {
+      "reason": null,
+      "probabilities": [
+        0.8725925087928772,
+        0.11781045794487,
+        0.00959694292396307
+      ],
+      "retained_prefix": "A quick glace of his character’s dark future could turn the story on its head. The actor's smooth smile is off-putting, and it makes his performances so much less effective."
+    },
+    "2887": {
+      "reason": null,
+      "probabilities": [
+        0.0035051896702498198,
+        0.0779874175786972,
+        0.9185073971748352
+      ],
+      "retained_prefix": "In this satiric masterpiece, cinematographer John Doe seamlessly blends dark humor with artistic visual storytelling."
+    },
+    "2888": {
+      "reason": null,
+      "probabilities": [
+        0.8864372968673706,
+        0.10551229119300842,
+        0.008050409145653248
+      ]
+    },
+    "2890": {
+      "reason": null,
+      "probabilities": [
+        0.8903408646583557,
+        0.10190638154745102,
+        0.0077527184039354324
+      ]
+    },
+    "2891": {
+      "reason": null,
+      "probabilities": [
+        0.009950162842869759,
+        0.08067192882299423,
+        0.9093779921531677
+      ],
+      "retained_prefix": "Director's choice: Innovative frame, cinematography captivated hearts. Cinematographer's precise shadows stole focus, adding depth without overcrowding."
+    },
+    "2892": {
+      "reason": null,
+      "probabilities": [
+        0.11433126032352448,
+        0.8455158472061157,
+        0.04015280678868294
+      ]
+    },
+    "2893": {
+      "reason": null,
+      "probabilities": [
+        0.005637768190354109,
+        0.2079254537820816,
+        0.7864367961883545
+      ],
+      "retained_prefix": "In essence, the film’s plot is meticulously built, from the first scenes to the climactic showdown, making every action believably intense."
+    },
+    "2894": {
+      "reason": null,
+      "probabilities": [
+        0.9025617241859436,
+        0.0885472521185875,
+        0.008891027420759201
+      ],
+      "retained_prefix": "The cinematography of The Great Escape's visuals feels hollow, lacking any genuine interest or emotional engagement at all."
+    },
+    "2895": {
+      "reason": null,
+      "probabilities": [
+        0.005487537011504173,
+        0.20247028768062592,
+        0.7920421361923218
+      ]
+    },
+    "2896": {
+      "reason": null,
+      "probabilities": [
+        0.7975143194198608,
+        0.19477899372577667,
+        0.0077066244557499886
+      ]
+    },
+    "2897": {
+      "reason": null,
+      "probabilities": [
+        0.003612137632444501,
+        0.02409031055867672,
+        0.9722975492477417
+      ]
+    },
+    "2898": {
+      "reason": null,
+      "probabilities": [
+        0.1630440056324005,
+        0.7913704514503479,
+        0.04558558762073517
+      ]
+    },
+    "2899": {
+      "reason": null,
+      "probabilities": [
+        0.019602607935667038,
+        0.782463550567627,
+        0.1979338377714157
+      ],
+      "retained_prefix": "In the heart of the desert, the sun dipped lower, casting golden hues across the horizon."
+    },
+    "2902": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.003632174339145422,
+        0.13467904925346375,
+        0.8616888523101807
+      ],
+      "retained_prefix": "In this emotionally tender debut film, we witness a heartfelt journey through youth."
+    },
+    "2903": {
+      "reason": null,
+      "probabilities": [
+        0.0026136264204978943,
+        0.04192930459976196,
+        0.9554570317268372
+      ],
+      "retained_prefix": "In this musical, the lush orchestral scores echo the lush music that animates the storyline, creating a harmonious pulse that dances beneath the surface of the characters’ conflicts and triumphs."
+    },
+    "2904": {
+      "reason": null,
+      "probabilities": [
+        0.8989414572715759,
+        0.09372878819704056,
+        0.007329742889851332
+      ],
+      "retained_prefix": "The film was marred by dull performances, which failed to capture the character's raw emotion effectively."
+    },
+    "2905": {
+      "reason": null,
+      "probabilities": [
+        0.4249647259712219,
+        0.5609675645828247,
+        0.014067723415791988
+      ]
+    },
+    "2906": {
+      "reason": null,
+      "probabilities": [
+        0.7163594961166382,
+        0.26818472146987915,
+        0.015455681830644608
+      ],
+      "retained_prefix": "The sequence of shots from near the end is unentibled, capturing much less than the final image deserves."
+    },
+    "2907": {
+      "reason": null,
+      "probabilities": [
+        0.0036666165105998516,
+        0.10581132024526596,
+        0.8905220031738281
+      ]
+    },
+    "2908": {
+      "reason": null,
+      "probabilities": [
+        0.4889487326145172,
+        0.4753585755825043,
+        0.035692647099494934
+      ],
+      "retained_prefix": "It felt almost surreal to see the city skyline slowly receding into a dark, flickering abyss, surrounded by the ghostly shadows of alleyways and buildings."
+    },
+    "2909": {
+      "reason": null,
+      "probabilities": [
+        0.004628573544323444,
+        0.024486951529979706,
+        0.9708845019340515
+      ]
+    },
+    "2910": {
+      "reason": null,
+      "probabilities": [
+        0.2889314889907837,
+        0.5677208304405212,
+        0.14334768056869507
+      ],
+      "retained_prefix": "The silence around Mary Jordan's house was oppressive yet mesmerizing."
+    },
+    "2911": {
+      "reason": null,
+      "probabilities": [
+        0.00523048359900713,
+        0.0436849519610405,
+        0.9510846138000488
+      ],
+      "retained_prefix": "A comedic burst of brilliance struck a spot he hadn't seen before but loved."
+    },
+    "2912": {
+      "reason": null,
+      "probabilities": [
+        0.07156497985124588,
+        0.8807026147842407,
+        0.047732364386320114
+      ],
+      "retained_prefix": "In \"Seasoned Sins\" as Dr."
+    },
+    "2913": {
+      "reason": null,
+      "probabilities": [
+        0.006274851504713297,
+        0.21138347685337067,
+        0.782341718673706
+      ]
+    },
+    "2914": {
+      "reason": null,
+      "probabilities": [
+        0.9336490631103516,
+        0.060305409133434296,
+        0.006045552436262369
+      ],
+      "retained_prefix": "The cinematography of this movie is subpar, lackluster sequences are disjointed, and the characters' dialogues lose their impact due to an overuse of action shots."
+    },
+    "2915": {
+      "reason": null,
+      "probabilities": [
+        0.014892582781612873,
+        0.28119033575057983,
+        0.7039170861244202
+      ],
+      "retained_prefix": "On a bumpy note about the comic timing of this wartime drama, let's take a moment to appreciate the nuanced storyline woven by the writers."
+    },
+    "2916": {
+      "reason": null,
+      "probabilities": [
+        0.266661137342453,
+        0.5997564196586609,
+        0.13358250260353088
+      ],
+      "retained_prefix": "The production design is crammed with modern elements. The sleek, minimalist spaces contrast severely with the ethereal atmosphere that seems to demand an equally minimalist aesthetic in its depiction."
+    },
+    "2917": {
+      "reason": null,
+      "probabilities": [
+        0.005500642117112875,
+        0.14776204526424408,
+        0.8467373251914978
+      ]
+    },
+    "2918": {
+      "reason": null,
+      "probabilities": [
+        0.9204734563827515,
+        0.0742863193154335,
+        0.005240264814347029
+      ]
+    },
+    "2919": {
+      "reason": null,
+      "probabilities": [
+        0.0019322719890624285,
+        0.02555040456354618,
+        0.9725173711776733
+      ],
+      "retained_prefix": "In a tender turn of events, this romantic comedy dazzles with an impeccable lead performance by powerhouse actor John Smith."
+    },
+    "2920": {
+      "reason": null,
+      "probabilities": [
+        0.5489717125892639,
+        0.4375552833080292,
+        0.01347300224006176
+      ],
+      "retained_prefix": "I think the heist sequence was just a setup, leaving you at a loss over the main plot."
+    },
+    "2921": {
+      "reason": null,
+      "probabilities": [
+        0.00301547022536397,
+        0.020447682589292526,
+        0.9765368700027466
+      ],
+      "retained_prefix": "The chemistry between the lead actors was just divine, their exchanges of witty banter always setting the tone for the evening's entertainment amidst the dramatic backdrop of the past."
+    },
+    "2922": {
+      "reason": null,
+      "probabilities": [
+        0.8042450547218323,
+        0.18407057225704193,
+        0.011684411205351353
+      ]
+    },
+    "2924": {
+      "reason": null,
+      "probabilities": [
+        0.8495546579360962,
+        0.14352260529994965,
+        0.006922772154211998
+      ],
+      "retained_prefix": "At this slow pace, the documentary jumps between segments... Without adequate explanation for abrupt changes in narrative directions, it takes us into a world we barely know..."
+    },
+    "2925": {
+      "reason": null,
+      "probabilities": [
+        0.003308224491775036,
+        0.055425867438316345,
+        0.9412659406661987
+      ]
+    },
+    "2926": {
+      "reason": null,
+      "probabilities": [
+        0.009291324764490128,
+        0.5201979875564575,
+        0.47051072120666504
+      ],
+      "retained_prefix": "In the heart of the sprawling Broadway theater, the stage hands nervously as they prepare for their grand debut."
+    },
+    "2927": {
+      "reason": null,
+      "probabilities": [
+        0.002475651679560542,
+        0.025367241352796555,
+        0.9721571803092957
+      ],
+      "retained_prefix": "The animatronic princess danced across the screen with grace, her wings shimmering under the stars as she stepped onto the magic carpet, inviting the audience into a world of wonder."
+    },
+    "2928": {
+      "reason": null,
+      "probabilities": [
+        0.8522914052009583,
+        0.14206668734550476,
+        0.005641869269311428
+      ],
+      "retained_prefix": "The editing of Detective Night's final episode seemed rushed and disjointed, creating a jumbled narrative that seemed disorganized."
+    },
+    "2929": {
+      "reason": null,
+      "probabilities": [
+        0.021267123520374298,
+        0.07571287453174591,
+        0.9030200242996216
+      ],
+      "retained_prefix": "This animated flick is paced beautifully, moving at a steady but never draggy speed, setting up a compelling plot without its usual hiccups or rushing elements that can derail a good story."
+    },
+    "2930": {
+      "reason": null,
+      "probabilities": [
+        0.8600224852561951,
+        0.12939521670341492,
+        0.010582325980067253
+      ],
+      "retained_prefix": "How could we fail to find a film that would disappoint our young audience?"
+    },
+    "2931": {
+      "reason": null,
+      "probabilities": [
+        0.0029857377521693707,
+        0.03259574994444847,
+        0.9644185304641724
+      ],
+      "retained_prefix": "A heart-pounding romance unfolds with ease, maintaining constant suspense from beginning to end. From initial misunderstandings to climaxing revelations, every scene builds, ensuring a never-ending anticipation."
+    },
+    "2932": {
+      "reason": null,
+      "probabilities": [
+        0.6870976090431213,
+        0.29175320267677307,
+        0.021149124950170517
+      ]
+    },
+    "2934": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.00650615431368351,
+        0.07314740121364594,
+        0.9203464388847351
+      ],
+      "retained_prefix": "In the grand scheme of modern cinematic marvels, \"The Timeless Messiah\" must rank among the most meticulously crafted musical journeys of recent years."
+    },
+    "2935": {
+      "reason": null,
+      "probabilities": [
+        0.026282835751771927,
+        0.2786986231803894,
+        0.6950185894966125
+      ],
+      "retained_prefix": "In this gripping war drama, the hero's quest for justice is not just about victory; it's also about defending humanity against barbaric forces beyond their wildest dreams."
+    },
+    "2936": {
+      "reason": null,
+      "probabilities": [
+        0.8702625632286072,
+        0.12189654260873795,
+        0.007840878330171108
+      ]
+    },
+    "2938": {
+      "reason": null,
+      "probabilities": [
+        0.31635358929634094,
+        0.6065585017204285,
+        0.07708784937858582
+      ],
+      "retained_prefix": "The opening scene was abrupt, leaving viewers gasping with suspense before settling into excitement."
+    },
+    "2939": {
+      "reason": null,
+      "probabilities": [
+        0.07620000094175339,
+        0.7800958156585693,
+        0.14370420575141907
+      ]
+    },
+    "2940": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0037048817612230778,
+        0.01982613280415535,
+        0.9764690399169922
+      ]
+    },
+    "2941": {
+      "reason": null,
+      "probabilities": [
+        0.004700657445937395,
+        0.019275713711977005,
+        0.9760236740112305
+      ],
+      "retained_prefix": "A delightful family comedy where every turn of the screen leaves audiences laughing uproariously. The timing is impeccable, capturing their genuine emotions perfectly. Each comedic punchline is a masterpiece of social commentary."
+    },
+    "2943": {
+      "reason": null,
+      "probabilities": [
+        0.006304281298071146,
+        0.09401191025972366,
+        0.8996838331222534
+      ],
+      "retained_prefix": "A heartrending moment unfolds on screen as Dr."
+    }
+  }
+}

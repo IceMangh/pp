@@ -1,0 +1,504 @@
+{
+  "source_sha256": "f7a49b6c1098e5660bcff9534be29e22f3b533ed45c60c0e10f82184235edf48",
+  "scores": {
+    "463": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "478": {
+      "reason": "meta"
+    },
+    "479": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "485": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "489": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "493": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "495": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "507": {
+      "reason": "length"
+    },
+    "448": {
+      "reason": null,
+      "probabilities": [
+        0.8459703922271729,
+        0.14316388964653015,
+        0.010865675285458565
+      ]
+    },
+    "449": {
+      "reason": null,
+      "probabilities": [
+        0.34708869457244873,
+        0.6140632629394531,
+        0.038848087191581726
+      ],
+      "retained_prefix": "In the haunting climax of the enchanting ghost story, the protagonist faces their darkest secret under siege as the mysterious antagonist's wrath takes them down."
+    },
+    "450": {
+      "reason": null,
+      "probabilities": [
+        0.3670375645160675,
+        0.5506963133811951,
+        0.08226614445447922
+      ]
+    },
+    "451": {
+      "reason": null,
+      "probabilities": [
+        0.005812286864966154,
+        0.04017554223537445,
+        0.9540121555328369
+      ]
+    },
+    "452": {
+      "reason": null,
+      "probabilities": [
+        0.4186174273490906,
+        0.5449924468994141,
+        0.03639012202620506
+      ],
+      "retained_prefix": "A wannabe heist aficionado faces an intriguing fate as his meticulously crafted heists unravel after an unforeseen mishap that upends his plan."
+    },
+    "453": {
+      "reason": null,
+      "probabilities": [
+        0.04996137320995331,
+        0.375693142414093,
+        0.5743454098701477
+      ]
+    },
+    "454": {
+      "reason": null,
+      "probabilities": [
+        0.9289725422859192,
+        0.06250621378421783,
+        0.008521300740540028
+      ],
+      "retained_prefix": "On Sunday, the film's comic timing was absolutely cringe-worthy, with jokes running amuck like an animated sequence without humor."
+    },
+    "455": {
+      "reason": null,
+      "probabilities": [
+        0.006536633241921663,
+        0.08805742114782333,
+        0.9054059386253357
+      ],
+      "retained_prefix": "The editing in this film perfectly captures the essence of the family's chaotic existence. The story line is rich with unexpected twists and turns, making for a thrilling roller coaster ride."
+    },
+    "456": {
+      "reason": null,
+      "probabilities": [
+        0.801569938659668,
+        0.18577392399311066,
+        0.012656109407544136
+      ]
+    },
+    "457": {
+      "reason": null,
+      "probabilities": [
+        0.0029023736715316772,
+        0.042824886739254,
+        0.9542727470397949
+      ],
+      "retained_prefix": "The documentary features lush orchestral sections that bring the ancient world to life, perfectly complementing the intricate stories told on screen."
+    },
+    "458": {
+      "reason": null,
+      "probabilities": [
+        0.850803017616272,
+        0.1399191915988922,
+        0.00927781406790018
+      ]
+    },
+    "459": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8726110458374023,
+        0.11694573611021042,
+        0.010443247854709625
+      ]
+    },
+    "460": {
+      "reason": null,
+      "probabilities": [
+        0.7346019148826599,
+        0.25120052695274353,
+        0.01419751439243555
+      ],
+      "retained_prefix": "In this cerebral sci-fi, the core narrative devolves into a convoluted meta-comment, blending futuristic utopia with existential angst."
+    },
+    "461": {
+      "reason": null,
+      "probabilities": [
+        0.007032052148133516,
+        0.042710088193416595,
+        0.9502578377723694
+      ],
+      "retained_prefix": "In a breathtaking cinematic masterpiece, the concluding aerial shot was a stark reminder of human resilience amidst despair."
+    },
+    "462": {
+      "reason": null,
+      "probabilities": [
+        0.8869631886482239,
+        0.09536748379468918,
+        0.017669323831796646
+      ],
+      "retained_prefix": "In a doc that should have been a masterpiece, the cinematography falls flat due to its lack of attention to detail."
+    },
+    "464": {
+      "reason": null,
+      "probabilities": [
+        0.587341845035553,
+        0.4029795229434967,
+        0.009678689762949944
+      ]
+    },
+    "465": {
+      "reason": null,
+      "probabilities": [
+        0.0023095535580068827,
+        0.030858827754855156,
+        0.966831624507904
+      ]
+    },
+    "466": {
+      "reason": null,
+      "probabilities": [
+        0.9121628403663635,
+        0.08201110363006592,
+        0.0058260392397642136
+      ],
+      "retained_prefix": "The animated adaptation was highly challenging to follow, its slow pacing and repetitive sequences causing frustration. Characters were often misaligned and dialogue felt forced."
+    },
+    "467": {
+      "reason": null,
+      "probabilities": [
+        0.0027120255399495363,
+        0.09568668156862259,
+        0.901601254940033
+      ]
+    },
+    "468": {
+      "reason": null,
+      "probabilities": [
+        0.858711302280426,
+        0.13108183443546295,
+        0.01020683255046606
+      ],
+      "retained_prefix": "In this satirical epic, the cinematography stands as a silent critic. Notwithstanding its technical superiority, it fails to capture the essence of human emotion."
+    },
+    "469": {
+      "reason": null,
+      "probabilities": [
+        0.008175039663910866,
+        0.1332731693983078,
+        0.8585518002510071
+      ]
+    },
+    "470": {
+      "reason": null,
+      "probabilities": [
+        0.755639910697937,
+        0.23223836719989777,
+        0.012121686711907387
+      ]
+    },
+    "471": {
+      "reason": null,
+      "probabilities": [
+        0.003004705300554633,
+        0.02621125616133213,
+        0.970784068107605
+      ]
+    },
+    "472": {
+      "reason": null,
+      "probabilities": [
+        0.010368525981903076,
+        0.7491574287414551,
+        0.24047411978244781
+      ],
+      "retained_prefix": "Bucky, having just dropped dead, found himself in a small town of twelve. He stumbled upon a small old bank and was attracted to its mysterious aura."
+    },
+    "473": {
+      "reason": null,
+      "probabilities": [
+        0.011135742999613285,
+        0.44577935338020325,
+        0.5430849194526672
+      ],
+      "retained_prefix": "Director employs subtle cinematography to enhance audience immersion, capturing fleeting moments of intense emotion with minimal editing."
+    },
+    "474": {
+      "reason": null,
+      "probabilities": [
+        0.88722163438797,
+        0.10761962831020355,
+        0.005158649757504463
+      ]
+    },
+    "475": {
+      "reason": null,
+      "probabilities": [
+        0.0017267235089093447,
+        0.056465428322553635,
+        0.9418078660964966
+      ],
+      "retained_prefix": "In this documentary, friendship blossoms as friends bond over a shared love for vintage furniture."
+    },
+    "476": {
+      "reason": null,
+      "probabilities": [
+        0.4074989855289459,
+        0.5342448353767395,
+        0.058256108313798904
+      ]
+    },
+    "477": {
+      "reason": null,
+      "probabilities": [
+        0.0880722925066948,
+        0.4733775556087494,
+        0.4385501742362976
+      ]
+    },
+    "480": {
+      "reason": null,
+      "probabilities": [
+        0.07077967375516891,
+        0.23692135512828827,
+        0.692298948764801
+      ],
+      "retained_prefix": "In the cluttered landscape of family comedies, this film offers a unique blend of laughs and heartache that can't be replicated."
+    },
+    "481": {
+      "reason": null,
+      "probabilities": [
+        0.12469924241304398,
+        0.7869917750358582,
+        0.08830901980400085
+      ],
+      "retained_prefix": "Lily is a young heroine who finds herself drawn to the dangerous nature of her foster sister's mysterious, half-telepathic powers while serving her community's children."
+    },
+    "482": {
+      "reason": null,
+      "probabilities": [
+        0.8556259274482727,
+        0.1302291303873062,
+        0.014144908636808395
+      ]
+    },
+    "483": {
+      "reason": null,
+      "probabilities": [
+        0.009011827409267426,
+        0.0533672496676445,
+        0.9376208782196045
+      ]
+    },
+    "484": {
+      "reason": null,
+      "probabilities": [
+        0.5967938303947449,
+        0.23150098323822021,
+        0.1717052310705185
+      ],
+      "retained_prefix": "There’s nothing quite like the thrill of a good detective adventure. But when it comes to supporting cast, it feels like a waste of time."
+    },
+    "486": {
+      "reason": null,
+      "probabilities": [
+        0.8398959040641785,
+        0.1464669108390808,
+        0.0136371785774827
+      ]
+    },
+    "487": {
+      "reason": null,
+      "probabilities": [
+        0.0025545258540660143,
+        0.06173309311270714,
+        0.9357123374938965
+      ]
+    },
+    "488": {
+      "reason": null,
+      "probabilities": [
+        0.18188107013702393,
+        0.6740897297859192,
+        0.1440291702747345
+      ]
+    },
+    "490": {
+      "reason": null,
+      "probabilities": [
+        0.8186942934989929,
+        0.17175281047821045,
+        0.00955292023718357
+      ]
+    },
+    "491": {
+      "reason": null,
+      "probabilities": [
+        0.0023094709031283855,
+        0.020288482308387756,
+        0.9774020910263062
+      ],
+      "retained_prefix": "In his latest cinematic masterpiece, Ben Affleck delivers a heart-pounding heist thriller that excels in its whimsical compositeness."
+    },
+    "492": {
+      "reason": null,
+      "probabilities": [
+        0.8871601819992065,
+        0.10594215989112854,
+        0.00689759012311697
+      ]
+    },
+    "494": {
+      "reason": null,
+      "probabilities": [
+        0.9310874342918396,
+        0.0638834610581398,
+        0.005029137711971998
+      ],
+      "retained_prefix": "The film's pacing was so slow and disjointed that it felt like minutes during which time the plot lost its rhythm."
+    },
+    "496": {
+      "reason": null,
+      "probabilities": [
+        0.004527170676738024,
+        0.2385227382183075,
+        0.7569500803947449
+      ],
+      "retained_prefix": "The driving lights blazed with anticipation, catching the raindrops of morning mist across the asphalt."
+    },
+    "497": {
+      "reason": null,
+      "probabilities": [
+        0.06016962230205536,
+        0.8839678168296814,
+        0.05586257949471474
+      ],
+      "retained_prefix": "In a quiet scene, the camera sweeps across a dimly lit studio, casting loose shadows on the wooden walls."
+    },
+    "498": {
+      "reason": null,
+      "probabilities": [
+        0.7610830068588257,
+        0.2260424643754959,
+        0.012874546460807323
+      ]
+    },
+    "499": {
+      "reason": null,
+      "probabilities": [
+        0.2390991747379303,
+        0.6184455752372742,
+        0.14245523512363434
+      ]
+    },
+    "500": {
+      "reason": null,
+      "probabilities": [
+        0.1751062124967575,
+        0.7329867482185364,
+        0.0919070616364479
+      ],
+      "retained_prefix": "Grief-stricken young people face a poignant yet complicated journey as they grapple with loss and its aftermath in \"In Praise of Grief,\" directed by Alisha Shah."
+    },
+    "501": {
+      "reason": null,
+      "probabilities": [
+        0.3785528540611267,
+        0.4402262568473816,
+        0.18122094869613647
+      ],
+      "retained_prefix": "A poignant exploration of grief through a heartwrenching bank robbery, it masterfully balances realism with tragic melodrama."
+    },
+    "502": {
+      "reason": null,
+      "probabilities": [
+        0.8339591026306152,
+        0.14947035908699036,
+        0.016570553183555603
+      ]
+    },
+    "503": {
+      "reason": null,
+      "probabilities": [
+        0.010007799603044987,
+        0.12766484916210175,
+        0.8623273372650146
+      ]
+    },
+    "504": {
+      "reason": null,
+      "probabilities": [
+        0.5320103764533997,
+        0.44478049874305725,
+        0.023209163919091225
+      ],
+      "retained_prefix": "The opening scene provided was a somber note."
+    },
+    "505": {
+      "reason": null,
+      "probabilities": [
+        0.01005601417273283,
+        0.6373411417007446,
+        0.3526027798652649
+      ],
+      "retained_prefix": "In an otherwise intriguing sequence of suspects, Detective Mark Thompson, a seasoned bodyguard, deftly navigates through the fog of suspicion in a dense cityscape under moonlight."
+    },
+    "506": {
+      "reason": null,
+      "probabilities": [
+        0.8887004256248474,
+        0.10575173795223236,
+        0.0055478340946137905
+      ]
+    },
+    "508": {
+      "reason": null,
+      "probabilities": [
+        0.7719401717185974,
+        0.1908375322818756,
+        0.03722236678004265
+      ]
+    },
+    "509": {
+      "reason": null,
+      "probabilities": [
+        0.05569471791386604,
+        0.492944598197937,
+        0.45136070251464844
+      ],
+      "retained_prefix": "The actors, despite being veterans, bring such depth to their performances that they seem aged once again."
+    },
+    "510": {
+      "reason": null,
+      "probabilities": [
+        0.8363878726959229,
+        0.15362763404846191,
+        0.009984438307583332
+      ],
+      "retained_prefix": "The actor's performance fell flat, lacking the gravitas necessary to captivate audiences. His chemistry with the main character was strained, as if both had forgotten how to coexist amicably."
+    },
+    "511": {
+      "reason": null,
+      "probabilities": [
+        0.004940388258546591,
+        0.04090486094355583,
+        0.9541547298431396
+      ],
+      "retained_prefix": "The air inside this documentary feels surprisingly charged as it brings the past to life through breathtaking visuals."
+    }
+  }
+}

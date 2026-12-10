@@ -1,0 +1,457 @@
+{
+  "source_sha256": "982aaf6546b93f2a25fb568d3ce570b6515771f0a2173d5a95567017b486a944",
+  "scores": {
+    "2759": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2761": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2765": {
+      "reason": "format"
+    },
+    "2770": {
+      "reason": "format"
+    },
+    "2771": {
+      "reason": "length"
+    },
+    "2772": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2785": {
+      "reason": "format"
+    },
+    "2795": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2798": {
+      "reason": "length"
+    },
+    "2799": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2800": {
+      "reason": "language"
+    },
+    "2801": {
+      "reason": "length"
+    },
+    "2802": {
+      "reason": "format"
+    },
+    "2803": {
+      "reason": "format"
+    },
+    "2811": {
+      "reason": "format"
+    },
+    "2752": {
+      "reason": null,
+      "probabilities": [
+        0.7685684561729431,
+        0.2151964157819748,
+        0.01623518019914627
+      ]
+    },
+    "2753": {
+      "reason": null,
+      "probabilities": [
+        0.003038916504010558,
+        0.13248102366924286,
+        0.8644800186157227
+      ],
+      "retained_prefix": "The documentary captures the bond between Aria, a brilliant computer scientist, and her loyal neighbor Marnie, despite their differences."
+    },
+    "2754": {
+      "reason": null,
+      "probabilities": [
+        0.5164852738380432,
+        0.46314340829849243,
+        0.02037137933075428
+      ]
+    },
+    "2755": {
+      "reason": null,
+      "probabilities": [
+        0.005396585445851088,
+        0.03993547707796097,
+        0.9546679258346558
+      ]
+    },
+    "2756": {
+      "reason": null,
+      "probabilities": [
+        0.8634397387504578,
+        0.123651422560215,
+        0.012908874079585075
+      ]
+    },
+    "2757": {
+      "reason": null,
+      "probabilities": [
+        0.010348248295485973,
+        0.1688607931137085,
+        0.8207910060882568
+      ]
+    },
+    "2758": {
+      "reason": null,
+      "probabilities": [
+        0.769264280796051,
+        0.21288368105888367,
+        0.01785198785364628
+      ],
+      "retained_prefix": "Detective, oh Detective! The camera angles and pacing are flat, while the character relationships seem contrived. Mr. X, Ms. Y? Where are they?"
+    },
+    "2760": {
+      "reason": null,
+      "probabilities": [
+        0.9133487939834595,
+        0.07862666994333267,
+        0.008024548180401325
+      ]
+    },
+    "2762": {
+      "reason": null,
+      "probabilities": [
+        0.44777509570121765,
+        0.5058976411819458,
+        0.04632722958922386
+      ],
+      "retained_prefix": "On this fictional road movie, there was never an occasion for any significant conflict or confrontation."
+    },
+    "2763": {
+      "reason": null,
+      "probabilities": [
+        0.003460831940174103,
+        0.38421398401260376,
+        0.6123251914978027
+      ]
+    },
+    "2764": {
+      "reason": null,
+      "probabilities": [
+        0.029416250064969063,
+        0.2349870651960373,
+        0.7355967164039612
+      ]
+    },
+    "2766": {
+      "reason": null,
+      "probabilities": [
+        0.6856895089149475,
+        0.30198854207992554,
+        0.012321999296545982
+      ],
+      "retained_prefix": "In the editing of this coming-of-age drama film, the narrative's narrative arc can be significantly weakened."
+    },
+    "2767": {
+      "reason": null,
+      "probabilities": [
+        0.6841716766357422,
+        0.2961059808731079,
+        0.019722359254956245
+      ]
+    },
+    "2768": {
+      "reason": null,
+      "probabilities": [
+        0.8556840419769287,
+        0.1343773454427719,
+        0.009938587434589863
+      ]
+    },
+    "2769": {
+      "reason": null,
+      "probabilities": [
+        0.012623175047338009,
+        0.2015678584575653,
+        0.7858089804649353
+      ]
+    },
+    "2773": {
+      "reason": null,
+      "probabilities": [
+        0.004188175778836012,
+        0.06667523831129074,
+        0.9291365146636963
+      ]
+    },
+    "2774": {
+      "reason": null,
+      "probabilities": [
+        0.86847984790802,
+        0.12027889490127563,
+        0.011241288855671883
+      ]
+    },
+    "2775": {
+      "reason": null,
+      "probabilities": [
+        0.005984264891594648,
+        0.061026446521282196,
+        0.932989239692688
+      ]
+    },
+    "2776": {
+      "reason": null,
+      "probabilities": [
+        0.1340346485376358,
+        0.8261507153511047,
+        0.03981463238596916
+      ]
+    },
+    "2777": {
+      "reason": null,
+      "probabilities": [
+        0.003608026774600148,
+        0.00987151823937893,
+        0.9865204095840454
+      ]
+    },
+    "2778": {
+      "reason": null,
+      "probabilities": [
+        0.8361355662345886,
+        0.15444152057170868,
+        0.009422888979315758
+      ]
+    },
+    "2779": {
+      "reason": null,
+      "probabilities": [
+        0.019195035099983215,
+        0.5550182461738586,
+        0.42578673362731934
+      ]
+    },
+    "2780": {
+      "reason": null,
+      "probabilities": [
+        0.27221760153770447,
+        0.48772338032722473,
+        0.24005906283855438
+      ]
+    },
+    "2781": {
+      "reason": null,
+      "probabilities": [
+        0.001962732756510377,
+        0.08248675614595413,
+        0.9155505299568176
+      ],
+      "retained_prefix": "In this new coming-of-age story, seasoned protagonist Alex navigates growth with ease, leaving behind the old school playground to embrace the joys of the open classroom."
+    },
+    "2782": {
+      "reason": null,
+      "probabilities": [
+        0.7560293078422546,
+        0.2279152274131775,
+        0.01605548895895481
+      ],
+      "retained_prefix": "The documentary was a bit of a letdown at first but gained steam when the editing got off track."
+    },
+    "2783": {
+      "reason": null,
+      "probabilities": [
+        0.7742834687232971,
+        0.2055683434009552,
+        0.0201481431722641
+      ],
+      "retained_prefix": "Never was the worst Western since the ones that came before it, but that's not saying much."
+    },
+    "2784": {
+      "reason": null,
+      "probabilities": [
+        0.8912674188613892,
+        0.1027025431394577,
+        0.0060300929471850395
+      ]
+    },
+    "2786": {
+      "reason": null,
+      "probabilities": [
+        0.8961062431335449,
+        0.0955791026353836,
+        0.008314607664942741
+      ]
+    },
+    "2787": {
+      "reason": null,
+      "probabilities": [
+        0.5649601817131042,
+        0.4133276641368866,
+        0.021712156012654305
+      ]
+    },
+    "2788": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0038672781083732843,
+        0.12792441248893738,
+        0.8682083487510681
+      ]
+    },
+    "2789": {
+      "reason": null,
+      "probabilities": [
+        0.7427913546562195,
+        0.24031269550323486,
+        0.016895949840545654
+      ]
+    },
+    "2790": {
+      "reason": null,
+      "probabilities": [
+        0.8441402912139893,
+        0.14881984889507294,
+        0.007039867807179689
+      ],
+      "retained_prefix": "The script was a bit jarring throughout due to its abrupt visual transitions which often got in the way of the plot development."
+    },
+    "2791": {
+      "reason": null,
+      "probabilities": [
+        0.005747664719820023,
+        0.13019298017024994,
+        0.8640593886375427
+      ]
+    },
+    "2792": {
+      "reason": null,
+      "probabilities": [
+        0.7464122772216797,
+        0.24261924624443054,
+        0.010968504473567009
+      ]
+    },
+    "2793": {
+      "reason": null,
+      "probabilities": [
+        0.40397801995277405,
+        0.5614843964576721,
+        0.03453758358955383
+      ]
+    },
+    "2794": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0048686242662370205,
+        0.08732206374406815,
+        0.9078092575073242
+      ],
+      "retained_prefix": "The film, ingeniously crafted, attempted to blend sci-fi elements seamlessly."
+    },
+    "2796": {
+      "reason": null,
+      "probabilities": [
+        0.9248282313346863,
+        0.06933893263339996,
+        0.00583293754607439
+      ],
+      "retained_prefix": "What unfolds here is a mishmash of melodrama and misanthropy. The characters are shallow, the dialogue abysmal, and the overall tone is grotesque rather than compelling."
+    },
+    "2797": {
+      "reason": null,
+      "probabilities": [
+        0.010149024426937103,
+        0.39772099256515503,
+        0.5921299457550049
+      ],
+      "retained_prefix": "Innovative blend of speculative sci-fi with action-packed stunt sequences."
+    },
+    "2804": {
+      "reason": null,
+      "probabilities": [
+        0.884162425994873,
+        0.10905119776725769,
+        0.00678633339703083
+      ]
+    },
+    "2805": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8206191658973694,
+        0.16989438235759735,
+        0.009486442431807518
+      ]
+    },
+    "2806": {
+      "reason": null,
+      "probabilities": [
+        0.8843787908554077,
+        0.11013146489858627,
+        0.005489763803780079
+      ],
+      "retained_prefix": "The pacing of \"Infinite War\" often felt disjointed throughout; scenes dragged on by their lack of conflict, while pacing too rapidly could feel like dragging out more poignant moments."
+    },
+    "2807": {
+      "reason": null,
+      "probabilities": [
+        0.004314228426665068,
+        0.05874639004468918,
+        0.9369394183158875
+      ]
+    },
+    "2808": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.010557870380580425,
+        0.10322203487157822,
+        0.8862201571464539
+      ],
+      "retained_prefix": "Despite its lush visuals and sweeping score, the editing of \"Sally Shoes\" feels like a carefully crafted movie for an evening of silent films."
+    },
+    "2809": {
+      "reason": null,
+      "probabilities": [
+        0.008653257973492146,
+        0.07004080712795258,
+        0.9213058948516846
+      ]
+    },
+    "2810": {
+      "reason": null,
+      "probabilities": [
+        0.7517205476760864,
+        0.2183363139629364,
+        0.0299431961029768
+      ]
+    },
+    "2812": {
+      "reason": null,
+      "probabilities": [
+        0.05509641394019127,
+        0.9154762029647827,
+        0.02942744456231594
+      ],
+      "retained_prefix": "A 19th-century tale of intrigue and misadventures unfolded on a stormy evening at the ancient castle where King Henry VIII sought shelter."
+    },
+    "2813": {
+      "reason": null,
+      "probabilities": [
+        0.003743628738448024,
+        0.035485245287418365,
+        0.9607711434364319
+      ]
+    },
+    "2814": {
+      "reason": null,
+      "probabilities": [
+        0.38140255212783813,
+        0.5196653008460999,
+        0.09893204271793365
+      ]
+    },
+    "2815": {
+      "reason": null,
+      "probabilities": [
+        0.018212709575891495,
+        0.5637785196304321,
+        0.4180087447166443
+      ],
+      "retained_prefix": "Cinematography captures unseen beauty—light, motion, and shadow play together like a painter’s palette."
+    }
+  }
+}

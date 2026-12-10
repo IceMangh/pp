@@ -1,0 +1,17 @@
+{
+  "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+  "revision": "3216a57f2a0d9c45a2e6c20157c20c49fb4bf9c7",
+  "opposite_probability_threshold": 0.8,
+  "backend": "cpu",
+  "batch_size": 64,
+  "audit_code_sha256": "e514849edd476b40acb0c3caa73eb854554d5ad475047ee9cfc31a212261eae1",
+  "local_sha256": {
+    "config.json": "d2fba19997da698157196ba16f5fcb30a97a7551cef6845a0f3d743ee19c6129",
+    "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "pytorch_model.bin": "4d24a3e32a88ed1c4e5b789fc6644e2e767500554e954b27dccf52a8e762cbae",
+    "special_tokens_map.json": "378eb3bf733eb16e65792d7e3fda5b8a4631387ca04d2015199c4d4f22ae554d",
+    "vocab.json": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab"
+  },
+  "scope": "synthetic candidates only; retains complete prefixes before clipped continuations",
+  "note": "TweetEval predictions are a domain-mismatched screen, not ground truth; neutral rows retained"
+}

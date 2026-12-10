@@ -1,0 +1,465 @@
+{
+  "source_sha256": "6b2452fabc48bf50851fbab0a7221dfa3124982726c834012615d621d5d52992",
+  "scores": {
+    "2370": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2376": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2378": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2380": {
+      "reason": "format"
+    },
+    "2384": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2387": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2389": {
+      "reason": "format"
+    },
+    "2390": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2391": {
+      "reason": "format"
+    },
+    "2394": {
+      "reason": "length"
+    },
+    "2412": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2414": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2416": {
+      "reason": "format"
+    },
+    "2417": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2430": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2368": {
+      "reason": null,
+      "probabilities": [
+        0.7523398995399475,
+        0.23168712854385376,
+        0.015972979366779327
+      ]
+    },
+    "2369": {
+      "reason": null,
+      "probabilities": [
+        0.0033803379628807306,
+        0.06866250932216644,
+        0.9279571175575256
+      ],
+      "retained_prefix": "Aerial view: Filmed from the air, this documentary offers a serene journey through the skies. Its crisp cinematography accentuates nature’s beauty without compromising to be visually captivating."
+    },
+    "2371": {
+      "reason": null,
+      "probabilities": [
+        0.002923100022599101,
+        0.039611343294382095,
+        0.9574655890464783
+      ],
+      "retained_prefix": "The movie’s cinematography enhances its atmosphere, capturing an idyllic, tranquil landscape."
+    },
+    "2372": {
+      "reason": null,
+      "probabilities": [
+        0.3821505010128021,
+        0.5634929537773132,
+        0.05435655266046524
+      ]
+    },
+    "2373": {
+      "reason": null,
+      "probabilities": [
+        0.00424122205004096,
+        0.025535859167575836,
+        0.9702228903770447
+      ]
+    },
+    "2374": {
+      "reason": null,
+      "probabilities": [
+        0.9055370092391968,
+        0.0862603411078453,
+        0.008202711120247841
+      ],
+      "retained_prefix": "In a heart-wrenching montage that mirrors real-life friendship struggles, the performances deliver a grim, soul-sucking tale that stultifies its characters at every turn."
+    },
+    "2375": {
+      "reason": null,
+      "probabilities": [
+        0.003188162576407194,
+        0.02393772266805172,
+        0.972874104976654
+      ],
+      "retained_prefix": "The film's ensemble of talented actors showcased exceptional depth and charm, seamlessly blending complex emotions and memorable dialogue to create an emotional journey that is as captivating as it is nuanced."
+    },
+    "2377": {
+      "reason": null,
+      "probabilities": [
+        0.0285613015294075,
+        0.8110861778259277,
+        0.16035249829292297
+      ],
+      "retained_prefix": "In \"Pineapple Express,\" [character's name] and his new girlfriend, Liana, navigate their rivalry while trying to outsmart the criminals at the New World Casino."
+    },
+    "2379": {
+      "reason": null,
+      "probabilities": [
+        0.002528298180550337,
+        0.02935575135052204,
+        0.9681159853935242
+      ]
+    },
+    "2381": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.9403700828552246,
+        0.05344050005078316,
+        0.006189386360347271
+      ]
+    },
+    "2382": {
+      "reason": null,
+      "probabilities": [
+        0.8575748801231384,
+        0.13002879917621613,
+        0.012396304868161678
+      ]
+    },
+    "2383": {
+      "reason": null,
+      "probabilities": [
+        0.0030280884820967913,
+        0.03785082325339317,
+        0.95912104845047
+      ]
+    },
+    "2385": {
+      "reason": null,
+      "probabilities": [
+        0.003874062327668071,
+        0.02976410835981369,
+        0.9663618206977844
+      ],
+      "retained_prefix": "This film masterfully crafts a comic element with fluid pacing, captivating the audience with its seamless transitions and poignant storytelling."
+    },
+    "2386": {
+      "reason": null,
+      "probabilities": [
+        0.7476620078086853,
+        0.23596890270709991,
+        0.016369033604860306
+      ],
+      "retained_prefix": "A typical heist thriller, once upon a time, has left viewers grasping fingers twitching like a nervous noodle."
+    },
+    "2388": {
+      "reason": null,
+      "probabilities": [
+        0.7242090106010437,
+        0.25543275475502014,
+        0.020358242094516754
+      ],
+      "retained_prefix": "That opening shot of the romance was overdone by making a romanticized love story out of a mundane daily life."
+    },
+    "2392": {
+      "reason": null,
+      "probabilities": [
+        0.562609851360321,
+        0.41517147421836853,
+        0.022218680009245872
+      ],
+      "retained_prefix": "In the opening scene, there wasn’t quite the same old western vibe; it always felt like something out of another universe."
+    },
+    "2393": {
+      "reason": null,
+      "probabilities": [
+        0.00828851293772459,
+        0.02887425199151039,
+        0.962837278842926
+      ],
+      "retained_prefix": "Film is heartthrobly crafted with flowery lines and crisp edits. Cinematic alibi's are cleverly rendered with effortless finesse. Each scene is a masterpiece of cinema by design."
+    },
+    "2395": {
+      "reason": null,
+      "probabilities": [
+        0.03098691813647747,
+        0.44533607363700867,
+        0.5236770510673523
+      ],
+      "retained_prefix": "In a world where secrets are not just buried, but treacherously pieced together, the world of Inception emerges as a true gem."
+    },
+    "2396": {
+      "reason": null,
+      "probabilities": [
+        0.016500236466526985,
+        0.7751071453094482,
+        0.2083926647901535
+      ],
+      "retained_prefix": "The suspense was palpable as Detective Tom Carter emerged from his quiet apartment with an air of invincibility in his step."
+    },
+    "2397": {
+      "reason": null,
+      "probabilities": [
+        0.0032145476434379816,
+        0.024854211136698723,
+        0.9719312191009521
+      ]
+    },
+    "2398": {
+      "reason": null,
+      "probabilities": [
+        0.04182066768407822,
+        0.6654387712478638,
+        0.2927405536174774
+      ],
+      "retained_prefix": "The mansion's old clock ticks mournfully, its echoes a haunting melody. The nightair flies through the open windows, thick with the scent of dusk."
+    },
+    "2399": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8679770231246948,
+        0.12400113046169281,
+        0.00802193395793438
+      ],
+      "retained_prefix": "No sound-to-visual integration present; the narrative is disjointed and lacks coherence, leading to a frustrating and undramatic viewing experience."
+    },
+    "2400": {
+      "reason": null,
+      "probabilities": [
+        0.6521478891372681,
+        0.2272399663925171,
+        0.12061218917369843
+      ]
+    },
+    "2401": {
+      "reason": null,
+      "probabilities": [
+        0.002380973193794489,
+        0.09566254168748856,
+        0.9019565582275391
+      ],
+      "retained_prefix": "The sports star and the other team members had become close friends through their shared love for the game."
+    },
+    "2402": {
+      "reason": null,
+      "probabilities": [
+        0.836341917514801,
+        0.1578235626220703,
+        0.005834538023918867
+      ],
+      "retained_prefix": "The editing was disjointed at best; the juxtaposition of cars blurred the image, making it hard to identify which one belonged to which person."
+    },
+    "2403": {
+      "reason": null,
+      "probabilities": [
+        0.24709086120128632,
+        0.7083961963653564,
+        0.044512949883937836
+      ]
+    },
+    "2404": {
+      "reason": null,
+      "probabilities": [
+        0.8110157251358032,
+        0.17166638374328613,
+        0.01731789857149124
+      ]
+    },
+    "2405": {
+      "reason": null,
+      "probabilities": [
+        0.00803623627871275,
+        0.14780168235301971,
+        0.8441620469093323
+      ],
+      "retained_prefix": "In a meticulously crafted adaptation, the heart-pounding action moves with surprising fluidity."
+    },
+    "2406": {
+      "reason": null,
+      "probabilities": [
+        0.8540506958961487,
+        0.1354413777589798,
+        0.01050791796296835
+      ]
+    },
+    "2407": {
+      "reason": null,
+      "probabilities": [
+        0.005145465023815632,
+        0.04591543599963188,
+        0.9489390850067139
+      ]
+    },
+    "2408": {
+      "reason": null,
+      "probabilities": [
+        0.9184675812721252,
+        0.0759340301156044,
+        0.005598356481641531
+      ]
+    },
+    "2409": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8909966945648193,
+        0.09809604287147522,
+        0.010907364077866077
+      ]
+    },
+    "2410": {
+      "reason": null,
+      "probabilities": [
+        0.8592529296875,
+        0.1316487342119217,
+        0.009098363108932972
+      ],
+      "retained_prefix": "The actor’s performance was below their caliber, casting into a role not designed for them despite the script’s flaws."
+    },
+    "2411": {
+      "reason": null,
+      "probabilities": [
+        0.0031551315914839506,
+        0.03995983302593231,
+        0.9568849802017212
+      ]
+    },
+    "2413": {
+      "reason": null,
+      "probabilities": [
+        0.003892831038683653,
+        0.027106240391731262,
+        0.9690009355545044
+      ],
+      "retained_prefix": "The documentary showcases powerful narrative through striking visuals and expertly narrated script sets the tone with masterful storytelling."
+    },
+    "2415": {
+      "reason": null,
+      "probabilities": [
+        0.0348946787416935,
+        0.4056709408760071,
+        0.5594343543052673
+      ],
+      "retained_prefix": "Silence is truly the state of grace among families. Moments of introspection are rare these days, but when it arrives just for your viewing pleasure, they become the centerpiece of humor."
+    },
+    "2418": {
+      "reason": null,
+      "probabilities": [
+        0.8600165843963623,
+        0.13037638366222382,
+        0.009606991894543171
+      ]
+    },
+    "2419": {
+      "reason": null,
+      "probabilities": [
+        0.0030351041350513697,
+        0.03063565120100975,
+        0.9663292765617371
+      ]
+    },
+    "2420": {
+      "reason": null,
+      "probabilities": [
+        0.8435825705528259,
+        0.14661569893360138,
+        0.009801764972507954
+      ]
+    },
+    "2421": {
+      "reason": null,
+      "probabilities": [
+        0.024285748600959778,
+        0.6288032531738281,
+        0.3469109833240509
+      ]
+    },
+    "2422": {
+      "reason": null,
+      "probabilities": [
+        0.9133551120758057,
+        0.08142281323671341,
+        0.005222010426223278
+      ],
+      "retained_prefix": "The director's portrayal of a lost boy always feels shallow. The editing technique, lacking depth, leads to disjointed scenes that detract from the film's narrative arc."
+    },
+    "2423": {
+      "reason": null,
+      "probabilities": [
+        0.038321398198604584,
+        0.6696082353591919,
+        0.2920704483985901
+      ],
+      "retained_prefix": "Soundtracks in Hollywood have long stood as a part of cinematic storytelling experiences, but rarely do they rival those of music that resonate with the hearts of audiences on a musical note."
+    },
+    "2424": {
+      "reason": null,
+      "probabilities": [
+        0.870123565196991,
+        0.12059124559164047,
+        0.009285181760787964
+      ]
+    },
+    "2425": {
+      "reason": null,
+      "probabilities": [
+        0.005370273720473051,
+        0.10672342032194138,
+        0.8879063725471497
+      ]
+    },
+    "2426": {
+      "reason": null,
+      "probabilities": [
+        0.8645353317260742,
+        0.127046599984169,
+        0.008418134413659573
+      ],
+      "retained_prefix": "Grief is so complex, this romantic comedy fails to hold its own in terms of character development and plot intricacy."
+    },
+    "2427": {
+      "reason": null,
+      "probabilities": [
+        0.23423726856708527,
+        0.6090195775032043,
+        0.15674306452274323
+      ]
+    },
+    "2428": {
+      "reason": null,
+      "probabilities": [
+        0.8457297086715698,
+        0.13628830015659332,
+        0.017981981858611107
+      ]
+    },
+    "2429": {
+      "reason": null,
+      "probabilities": [
+        0.002162353368476033,
+        0.04567503184080124,
+        0.9521626234054565
+      ]
+    },
+    "2431": {
+      "reason": null,
+      "probabilities": [
+        0.7069270014762878,
+        0.2766041159629822,
+        0.016468804329633713
+      ]
+    }
+  }
+}

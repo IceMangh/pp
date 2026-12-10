@@ -1,0 +1,450 @@
+[
+  {
+    "id": 2560,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented science-fiction film film. Focus on the use of silence. Use a sentence with a subordinate clause and aim for 15 to 22 words. Use a natural negation such as not, never or no. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Despite the bustling alien cityscape and advanced technology, the silence during major events stood out. Occasionally, a distant drone could be heard, signaling that not all was well. The atmosphere, once filled with",
+    "text": "Despite the bustling alien cityscape and advanced technology, the silence during major events stood out. Occasionally, a distant drone could be heard, signaling that not all was well. The atmosphere, once filled with"
+  },
+  {
+    "id": 2561,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented family comedy film. Focus on the production design. Use a sentence with a subordinate clause and aim for 15 to 22 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Inventive Family: A Fresh Punch Comedy, Perfectly Designed Production Design Creates Witty and Memorable Scenes, Delivering a Thrilling Punchline that Will Catch Both Watchers On Fire, While",
+    "text": "Inventive Family: A Fresh Punch Comedy, Perfectly Designed Production Design Creates Witty and Memorable Scenes, Delivering a Thrilling Punchline that Will Catch Both Watchers On Fire, While"
+  },
+  {
+    "id": 2562,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented western film. Focus on the story. Use a brief review fragment and aim for 4 to 8 words. Use a natural negation such as not, never or no. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The story lacks directionality, leaving every scene as if an accident had occurred rather than meant to unfold coherently.",
+    "text": "The story lacks directionality, leaving every scene as if an accident had occurred rather than meant to unfold coherently."
+  },
+  {
+    "id": 2563,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented musical film. Focus on the cinematography. Use a description driven by one concrete detail and aim for 15 to 22 words. Use a natural negation such as not, never or no. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Beautifully evocative cinematography elevates its musical score. The lighting never detracts from the grandiose grandeur of production design...yet remains in harmony with the rich, textured orchestration",
+    "text": "Beautifully evocative cinematography elevates its musical score. The lighting never detracts from the grandiose grandeur of production design...yet remains in harmony with the rich, textured orchestration"
+  },
+  {
+    "id": 2564,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented sports film film. Focus on the atmosphere. Use a full sentence and aim for 15 to 22 words. Make the verdict implicit through a concrete detail. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The stadium buzzed with tension as the crowd locked eyes, each heart pounding as the clock ticked down. The field seemed to shimmer under the moonlight, filled with the echoes of their expectations.",
+    "text": "The stadium buzzed with tension as the crowd locked eyes, each heart pounding as the clock ticked down. The field seemed to shimmer under the moonlight, filled with the echoes of their expectations."
+  },
+  {
+    "id": 2565,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented family comedy film. Focus on the supporting cast. Use a brief review fragment and aim for 15 to 22 words. Make the verdict implicit through a concrete detail. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The supportive actors perform their roles with conviction, bringing depth and humor to every character's journey. Their chemistry is palpable, even as the jokes pile up, keeping audience entertained throughout each scene. The",
+    "text": "The supportive actors perform their roles with conviction, bringing depth and humor to every character's journey. Their chemistry is palpable, even as the jokes pile up, keeping audience entertained throughout each scene. The"
+  },
+  {
+    "id": 2566,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented sports film film. Focus on the cinematography. Use a full sentence and aim for 23 to 32 words. Make the verdict implicit through a concrete detail. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Cinematography is notably lacking here, effectively failing to capture the spirit of the sport's visuals. This is frustrating given the passion evident in the game itself.",
+    "text": "Cinematography is notably lacking here, effectively failing to capture the spirit of the sport's visuals. This is frustrating given the passion evident in the game itself."
+  },
+  {
+    "id": 2567,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented detective story film. Focus on the use of silence. Use a sentence with a subordinate clause and aim for 23 to 32 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "In the quietude of the silent thriller plot, Detective Lyra Taylor’s enigmatic sleuth navigates the depths of time and mystery with every moment echoing within her silent voice, leaving viewers with a",
+    "text": "In the quietude of the silent thriller plot, Detective Lyra Taylor’s enigmatic sleuth navigates the depths of time and mystery with every moment echoing within her silent voice, leaving viewers with a"
+  },
+  {
+    "id": 2568,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented animated feature film. Focus on the portrayal of friendship. Use a full sentence and aim for 4 to 8 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Friendships fade quickly in this cartoon parody, leaving friends apart instead of connected.",
+    "text": "Friendships fade quickly in this cartoon parody, leaving friends apart instead of connected."
+  },
+  {
+    "id": 2569,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented musical film. Focus on the editing. Use a description driven by one concrete detail and aim for 4 to 8 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "\"The camera flips through dazzlingly detailed cinematography, seamlessly integrating dramatic emotional arcs with atmospheric music, ensuring that each beat of the score is both memorable and evocative.\"",
+    "text": "The camera flips through dazzlingly detailed cinematography, seamlessly integrating dramatic emotional arcs with atmospheric music, ensuring that each beat of the score is both memorable and evocative."
+  },
+  {
+    "id": 2570,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented musical film. Focus on the cinematography. Use a sentence with a subordinate clause and aim for 15 to 22 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The director's attempt to elevate the visual experience fell flat. The cinematographers' mismanagement of the visuals led to a series of scenes that felt washed out and unengaged, ultimately failing to capture",
+    "text": "The director's attempt to elevate the visual experience fell flat. The cinematographers' mismanagement of the visuals led to a series of scenes that felt washed out and unengaged, ultimately failing to capture"
+  },
+  {
+    "id": 2571,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented coming-of-age drama film. Focus on the use of silence. Use a sentence with a subordinate clause and aim for 15 to 22 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The movie paints vivid mental pictures with silent moments that linger, hinting at the protagonist’s inner journey much like a slow, introspective stroll through an idyllic countryside village. The camera captures this",
+    "text": "The movie paints vivid mental pictures with silent moments that linger, hinting at the protagonist’s inner journey much like a slow, introspective stroll through an idyllic countryside village. The camera captures this"
+  },
+  {
+    "id": 2572,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented musical film. Focus on the supporting cast. Use a description driven by one concrete detail and aim for 15 to 22 words. Include a concession while making the overall verdict clear. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The supporting cast's chemistry was strained, falling flat during a pivotal duet that felt like a choreographed dance rather than genuine performance. The actors seemed less than engaged, adding to the disjointed feel",
+    "text": "The supporting cast's chemistry was strained, falling flat during a pivotal duet that felt like a choreographed dance rather than genuine performance. The actors seemed less than engaged, adding to the disjointed feel"
+  },
+  {
+    "id": 2573,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented romantic comedy film. Focus on the lead performance. Use a brief review fragment and aim for 4 to 8 words. Start with an observation about the filmmaking. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The lead performance shines in this imaginative romance, capturing the essence of their special moment with unforgettable flair.",
+    "text": "The lead performance shines in this imaginative romance, capturing the essence of their special moment with unforgettable flair."
+  },
+  {
+    "id": 2574,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented documentary film. Focus on the portrayal of friendship. Use a full sentence and aim for 15 to 22 words. Start with an observation about the filmmaking. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Watch this documentary, dear viewers; it’s not just a great story, it showcases our heart. While it portrays heartfelt moments, the pacing can sometimes feel slow, potentially alienating newcomers. An essential",
+    "text": "Watch this documentary, dear viewers; it’s not just a great story, it showcases our heart. While it portrays heartfelt moments, the pacing can sometimes feel slow, potentially alienating newcomers. An essential"
+  },
+  {
+    "id": 2575,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented musical film. Focus on the editing. Use a dry understated remark and aim for 9 to 14 words. Make the verdict implicit through a concrete detail. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "\"Perfectly edited in cinematic perfection!\"",
+    "text": "Perfectly edited in cinematic perfection!"
+  },
+  {
+    "id": 2576,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented satire film. Focus on the atmosphere. Use a full sentence and aim for 9 to 14 words. Include a concession while making the overall verdict clear. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Sunny skies over the film darken the mood, casting shadows of discontent upon the audience's eyes.",
+    "text": "Sunny skies over the film darken the mood, casting shadows of discontent upon the audience's eyes."
+  },
+  {
+    "id": 2577,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented sports film film. Focus on the portrayal of grief. Use a description driven by one concrete detail and aim for 15 to 22 words. Include a concession while making the overall verdict clear. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The character whose loss is profound is stunningly demonstrated by her performance in a gripping tale of sacrifice. Her eyes闪烁with tears, each movement revealing a sense of unwavering courage and unwavering",
+    "text": "The character whose loss is profound is stunningly demonstrated by her performance in a gripping tale of sacrifice. Her eyes闪烁with tears, each movement revealing a sense of unwavering courage and unwavering"
+  },
+  {
+    "id": 2578,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented sports film film. Focus on the use of silence. Use a brief review fragment and aim for 15 to 22 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Cynical Silence is more comedy than sports, but it manages by being as suspenseful as a 90s horror film. While football players get lost in their own dark thoughts, the characters",
+    "text": "Cynical Silence is more comedy than sports, but it manages by being as suspenseful as a 90s horror film. While football players get lost in their own dark thoughts, the characters"
+  },
+  {
+    "id": 2579,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented satire film. Focus on the portrayal of grief. Use a dry understated remark and aim for 23 to 32 words. Include a concession while making the overall verdict clear. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "There were times when the mourners clung to each other with reluctant fingers, and they held the bodies like a hallowed relic, with their faces pale and somber, waiting to be found by",
+    "text": "There were times when the mourners clung to each other with reluctant fingers, and they held the bodies like a hallowed relic, with their faces pale and somber, waiting to be found by"
+  },
+  {
+    "id": 2580,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented family comedy film. Focus on the comic timing. Use a brief review fragment and aim for 15 to 22 words. Include a concession while making the overall verdict clear. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "I found myself chuckling uncontrollably to The Last American Family (2006). It’s great when the actors work together so well but let’s not dwell on it—only the punch",
+    "text": "I found myself chuckling uncontrollably to The Last American Family (2006). It’s great when the actors work together so well but let’s not dwell on it—only the punch"
+  },
+  {
+    "id": 2581,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented sports film film. Focus on the editing. Use a description driven by one concrete detail and aim for 9 to 14 words. Make the verdict implicit through a concrete detail. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The cinematography enhanced by the clever editing of the film's pacing, showcasing nuanced moments that didn't feel forced, making every frame a beautiful testament to sports' dynamic beauty.",
+    "text": "The cinematography enhanced by the clever editing of the film's pacing, showcasing nuanced moments that didn't feel forced, making every frame a beautiful testament to sports' dynamic beauty."
+  },
+  {
+    "id": 2582,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented detective story film. Focus on the chemistry between characters. Use a description driven by one concrete detail and aim for 9 to 14 words. Include a concession while making the overall verdict clear. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Detective Olivia Walker struggled to bond with Detective John Smith. Their chemistry seemed lukewarm despite some mutual interests.",
+    "text": "Detective Olivia Walker struggled to bond with Detective John Smith. Their chemistry seemed lukewarm despite some mutual interests."
+  },
+  {
+    "id": 2583,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented romantic comedy film. Focus on the production design. Use a full sentence and aim for 9 to 14 words. Start with an observation about the filmmaking. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The cinematography elevates the visuals, capturing the mood with dramatic lighting effects that draw the audience into the heart of the story.",
+    "text": "The cinematography elevates the visuals, capturing the mood with dramatic lighting effects that draw the audience into the heart of the story."
+  },
+  {
+    "id": 2584,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented heist thriller film. Focus on the editing. Use a full sentence and aim for 23 to 32 words. Make the verdict implicit through a concrete detail. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "At the latest heist thriller, a plot twisted by its own logic, the editing of sequences seemed to lose its edge and felt forced. The lead characters, clearly under pressure, struggled to keep their",
+    "text": "At the latest heist thriller, a plot twisted by its own logic, the editing of sequences seemed to lose its edge and felt forced. The lead characters, clearly under pressure, struggled to keep their"
+  },
+  {
+    "id": 2585,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented road movie film. Focus on the atmosphere. Use a full sentence and aim for 4 to 8 words. Make the verdict implicit through a concrete detail. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Drive your car past a big yellow circle.",
+    "text": "Drive your car past a big yellow circle."
+  },
+  {
+    "id": 2586,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented sports film film. Focus on the portrayal of grief. Use a full sentence and aim for 23 to 32 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Sports drama explores the darker side of love; often leads to tragic end; overexposure damages character growth; poorly nuanced portrayal of emotions hurts viewers too much to rewatch eagerly.",
+    "text": "Sports drama explores the darker side of love; often leads to tragic end; overexposure damages character growth; poorly nuanced portrayal of emotions hurts viewers too much to rewatch eagerly."
+  },
+  {
+    "id": 2587,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented animated feature film. Focus on the supporting cast. Use a brief review fragment and aim for 4 to 8 words. Include a concession while making the overall verdict clear. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Supporting cast in \"The Little Mermaid\" delivers a more enchanting performance than usual, lending the film its mysterious atmosphere.",
+    "text": "Supporting cast in \"The Little Mermaid\" delivers a more enchanting performance than usual, lending the film its mysterious atmosphere."
+  },
+  {
+    "id": 2588,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented war drama film. Focus on the adaptation. Use a brief review fragment and aim for 23 to 32 words. Start with an observation about the filmmaking. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The historical accuracy of the cast and crew is patchy. Scenes involving World War I costumes are frankly amateurish and lack proper historical detail. This film lacks true epic proportions and seems like a cheap romantic",
+    "text": "The historical accuracy of the cast and crew is patchy. Scenes involving World War I costumes are frankly amateurish and lack proper historical detail. This film lacks true epic proportions and seems like a cheap romantic"
+  },
+  {
+    "id": 2589,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented ghost story film. Focus on the editing. Use a full sentence and aim for 4 to 8 words. Include a concession while making the overall verdict clear. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The cinematography flawlessly accentuates the rich, atmospheric ambiance for enhanced storytelling, despite minor camera quirks.",
+    "text": "The cinematography flawlessly accentuates the rich, atmospheric ambiance for enhanced storytelling, despite minor camera quirks."
+  },
+  {
+    "id": 2590,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented musical film. Focus on the adaptation. Use a dry understated remark and aim for 9 to 14 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Sincely disappointing. The lush orchestral score often outdid its material, leaving audiences more interested in the scenery (in the case of \"The Star Struck\" soundtrack) than in the film",
+    "text": "Sincely disappointing. The lush orchestral score often outdid its material, leaving audiences more interested in the scenery (in the case of \"The Star Struck\" soundtrack) than in the film"
+  },
+  {
+    "id": 2591,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented detective story film. Focus on the opening scene. Use a description driven by one concrete detail and aim for 4 to 8 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "In the thrilling opening scene, Detective Jack Marley trudges barefoot through the labyrinthine streets of Victorian Scotland, his keen eyes scanning the dimly lit alleyways. The eerie atmosphere is set",
+    "text": "In the thrilling opening scene, Detective Jack Marley trudges barefoot through the labyrinthine streets of Victorian Scotland, his keen eyes scanning the dimly lit alleyways. The eerie atmosphere is set"
+  },
+  {
+    "id": 2592,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented sports film film. Focus on the ending. Use a sentence with a subordinate clause and aim for 15 to 22 words. Start with an observation about the filmmaking. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The cinematography lacked the dynamic contrasts characteristic of modern sports films. The pacing was slow, and key moments were missed out. The finale felt formulaic rather than innovative.",
+    "text": "The cinematography lacked the dynamic contrasts characteristic of modern sports films. The pacing was slow, and key moments were missed out. The finale felt formulaic rather than innovative."
+  },
+  {
+    "id": 2593,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented ghost story film. Focus on the portrayal of friendship. Use a description driven by one concrete detail and aim for 15 to 22 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "\"In this ghostly tale, the spirits converse with friends who aid each other, showcasing true friendliness in a haunted setting.\"",
+    "text": "In this ghostly tale, the spirits converse with friends who aid each other, showcasing true friendliness in a haunted setting."
+  },
+  {
+    "id": 2594,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented coming-of-age drama film. Focus on the comic timing. Use a description driven by one concrete detail and aim for 23 to 32 words. Include a concession while making the overall verdict clear. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "I'm sorry, but due to copyright restrictions and my inability to access external databases, I do not have accurate information about a specific film from a particular year or genre. To provide you with a meaningful",
+    "text": "I'm sorry, but due to copyright restrictions and my inability to access external databases, I do not have accurate information about a specific film from a particular year or genre. To provide you with a meaningful"
+  },
+  {
+    "id": 2595,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented family comedy film. Focus on the supporting cast. Use a full sentence and aim for 15 to 22 words. Include a concession while making the overall verdict clear. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "In a charming family comedy film, the supportive cast shine as they engage with various characters, seamlessly weaving together memorable moments and warm interactions that make audiences captivated and smile easily.",
+    "text": "In a charming family comedy film, the supportive cast shine as they engage with various characters, seamlessly weaving together memorable moments and warm interactions that make audiences captivated and smile easily."
+  },
+  {
+    "id": 2596,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented science-fiction film film. Focus on the structure. Use a sentence with a subordinate clause and aim for 4 to 8 words. Use a natural negation such as not, never or no. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The plot failed to be compelling, lacking in tension or suspense.",
+    "text": "The plot failed to be compelling, lacking in tension or suspense."
+  },
+  {
+    "id": 2597,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented animated feature film. Focus on the portrayal of friendship. Use a description driven by one concrete detail and aim for 15 to 22 words. Use a natural negation such as not, never or no. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Friendship blooms with carefree charm, showcasing heartfelt characters who bond through joyful moments, making each scene a beacon of their true selves, never succumbing to mere superficiality.",
+    "text": "Friendship blooms with carefree charm, showcasing heartfelt characters who bond through joyful moments, making each scene a beacon of their true selves, never succumbing to mere superficiality."
+  },
+  {
+    "id": 2598,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented detective story film. Focus on the cinematography. Use a brief review fragment and aim for 4 to 8 words. Include a concession while making the overall verdict clear. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Incredibly atmospheric cinematography injects tension, yet it fails to match the atmospheric essence of true crime investigations.",
+    "text": "Incredibly atmospheric cinematography injects tension, yet it fails to match the atmospheric essence of true crime investigations."
+  },
+  {
+    "id": 2599,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented ghost story film. Focus on the story. Use a sentence with a subordinate clause and aim for 15 to 22 words. Include a concession while making the overall verdict clear. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "In a ghostly tale that whispers of the dead,\nWith ghostly whispers of a chilling truth,\nThe cinematic journey takes you on,\nAs you follow your characters through the night.\n\nThe script is sharp",
+    "text": "In a ghostly tale that whispers of the dead,\nWith ghostly whispers of a chilling truth,\nThe cinematic journey takes you on,\nAs you follow your characters through the night.\n\nThe script is sharp"
+  },
+  {
+    "id": 2600,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented historical drama film. Focus on the portrayal of friendship. Use a sentence with a subordinate clause and aim for 9 to 14 words. Start with an observation about the filmmaking. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The performances were inconsistent, leading to hollow character arcs that undermined the emotional depth of these characters.",
+    "text": "The performances were inconsistent, leading to hollow character arcs that undermined the emotional depth of these characters."
+  },
+  {
+    "id": 2601,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented animated feature film. Focus on the atmosphere. Use a sentence with a subordinate clause and aim for 15 to 22 words. Use a natural negation such as not, never or no. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The animated space adventure captured imaginations across the globe, immersing viewers into a cosmic wonderland where creatures of all sizes and scales thrived.",
+    "text": "The animated space adventure captured imaginations across the globe, immersing viewers into a cosmic wonderland where creatures of all sizes and scales thrived."
+  },
+  {
+    "id": 2602,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented sports film film. Focus on the opening scene. Use a sentence with a subordinate clause and aim for 4 to 8 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "In this film, the opening sequences are monotonous and lack dramatic tension. The scenery seems over-rendered, failing to capture the urgency of a game's progression. A few characters appear as though",
+    "text": "In this film, the opening sequences are monotonous and lack dramatic tension. The scenery seems over-rendered, failing to capture the urgency of a game's progression. A few characters appear as though"
+  },
+  {
+    "id": 2603,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented road movie film. Focus on the supporting cast. Use a full sentence and aim for 4 to 8 words. Make the verdict implicit through a concrete detail. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The supporting cast gave compelling performances.",
+    "text": "The supporting cast gave compelling performances."
+  },
+  {
+    "id": 2604,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented documentary film. Focus on the pacing. Use a sentence with a subordinate clause and aim for 15 to 22 words. Include a concession while making the overall verdict clear. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "After its tedious, meandering approach, \"Havana\" ultimately deviates into a confusing blur of nonsensical ideas and distorted dialogue. Inexperienced producers have constructed an elaborate fantasy world, albeit",
+    "text": "After its tedious, meandering approach, \"Havana\" ultimately deviates into a confusing blur of nonsensical ideas and distorted dialogue. Inexperienced producers have constructed an elaborate fantasy world, albeit"
+  },
+  {
+    "id": 2605,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented musical film. Focus on the ending. Use a full sentence and aim for 23 to 32 words. Use a natural negation such as not, never or no. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "A perfect cast unfolds for their latest musical flick—no wonder fans are in awe! The music truly shines with a blend of classical and contemporary styles, perfect to captivate audiences through the rich musical narratives",
+    "text": "A perfect cast unfolds for their latest musical flick—no wonder fans are in awe! The music truly shines with a blend of classical and contemporary styles, perfect to captivate audiences through the rich musical narratives"
+  },
+  {
+    "id": 2606,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented romantic comedy film. Focus on the comic timing. Use a brief review fragment and aim for 4 to 8 words. Make the verdict implicit through a concrete detail. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Sure! Here's one:\n\n\"The plot was so over-the-top, it made the viewers laugh as much as it had to think.\"\n\nThis fragment highlights the over-the-top nature of the comic timing in",
+    "text": "Sure! Here's one:\n\n\"The plot was so over-the-top, it made the viewers laugh as much as it had to think.\"\n\nThis fragment highlights the over-the-top nature of the comic timing in"
+  },
+  {
+    "id": 2607,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented historical drama film. Focus on the comic timing. Use a brief review fragment and aim for 23 to 32 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "In the exhilarating thrill of \"The Gambler's Tale\" (7), audiences are led through a maze of suspense and intrigue as Ben Johnson navigates the dangerous world of the gambler's art",
+    "text": "In the exhilarating thrill of \"The Gambler's Tale\" (7), audiences are led through a maze of suspense and intrigue as Ben Johnson navigates the dangerous world of the gambler's art"
+  },
+  {
+    "id": 2608,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented heist thriller film. Focus on the supporting cast. Use a full sentence and aim for 23 to 32 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "While the leading man was brilliant,\nDespite his poor casting choices,\nThe supporting cast's performances were below average,\nWith little to make up for this oversight.",
+    "text": "While the leading man was brilliant,\nDespite his poor casting choices,\nThe supporting cast's performances were below average,\nWith little to make up for this oversight."
+  },
+  {
+    "id": 2609,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented historical drama film. Focus on the atmosphere. Use a sentence with a subordinate clause and aim for 4 to 8 words. Start with an observation about the filmmaking. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The atmosphere of the film was charged and engaging, with every scene echoing the intensity of its main character’s journey.",
+    "text": "The atmosphere of the film was charged and engaging, with every scene echoing the intensity of its main character’s journey."
+  },
+  {
+    "id": 2610,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented historical drama film. Focus on the soundtrack. Use a description driven by one concrete detail and aim for 9 to 14 words. Start with an observation about the filmmaking. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "In 1873, music is born, but fails to survive the long night of a tragic past.",
+    "text": "In 1873, music is born, but fails to survive the long night of a tragic past."
+  },
+  {
+    "id": 2611,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented ghost story film. Focus on the supporting cast. Use a brief review fragment and aim for 9 to 14 words. Include a concession while making the overall verdict clear. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Supporting casts in this ghost story bring life to the characters, enhancing the narrative atmosphere - a masterful touch that keeps the audience engaged.",
+    "text": "Supporting casts in this ghost story bring life to the characters, enhancing the narrative atmosphere - a masterful touch that keeps the audience engaged."
+  },
+  {
+    "id": 2612,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented ghost story film. Focus on the dialogue. Use a dry understated remark and aim for 15 to 22 words. Make the verdict implicit through a concrete detail. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The dialogue between Sam and Dr. Johnson was as garbled as the tapestry of your tale. It’s not just eerie; it’s like they’re speaking in both time and space, leaving you",
+    "text": "The dialogue between Sam and Dr. Johnson was as garbled as the tapestry of your tale. It’s not just eerie; it’s like they’re speaking in both time and space, leaving you"
+  },
+  {
+    "id": 2613,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented war drama film. Focus on the director's choices. Use a brief review fragment and aim for 15 to 22 words. Include a concession while making the overall verdict clear. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "In this wisty war flick, the narrative navigates through dramatic contrasts as characters struggle between righteousness and honor. Directed by an eloquent, poetic director, it paints a picture of brutal conflict that is",
+    "text": "In this wisty war flick, the narrative navigates through dramatic contrasts as characters struggle between righteousness and honor. Directed by an eloquent, poetic director, it paints a picture of brutal conflict that is"
+  },
+  {
+    "id": 2614,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented animated feature film. Focus on the chemistry between characters. Use a brief review fragment and aim for 23 to 32 words. Make the verdict implicit through a concrete detail. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Did someone misrepresent you so badly in _To Pimp My Hair_? They had just thrown a whole bunch of hair color kits at me and the actor who was writing the screenplay made up that",
+    "text": "Did someone misrepresent you so badly in _To Pimp My Hair_? They had just thrown a whole bunch of hair color kits at me and the actor who was writing the screenplay made up that"
+  },
+  {
+    "id": 2615,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented satire film. Focus on the supporting cast. Use a full sentence and aim for 9 to 14 words. Start with an observation about the filmmaking. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "With its cleverly constructed ensemble of eccentric roles and witty banter, \"Mist Nervous,\" directed by a charming filmmaker, succeeds in capturing the essence of youth, rebellion, and the allure",
+    "text": "With its cleverly constructed ensemble of eccentric roles and witty banter, \"Mist Nervous,\" directed by a charming filmmaker, succeeds in capturing the essence of youth, rebellion, and the allure"
+  },
+  {
+    "id": 2616,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented animated feature film. Focus on the pacing. Use a sentence with a subordinate clause and aim for 9 to 14 words. Start with an observation about the filmmaking. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The pace in this animated film can feel slow as it zooms through various fantastical stories.",
+    "text": "The pace in this animated film can feel slow as it zooms through various fantastical stories."
+  },
+  {
+    "id": 2617,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented heist thriller film. Focus on the ending. Use a brief review fragment and aim for 15 to 22 words. Make the verdict implicit through a concrete detail. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The daring heist finally came to fruition, leaving a trail of treasure as the heists' pursuers were outdone.",
+    "text": "The daring heist finally came to fruition, leaving a trail of treasure as the heists' pursuers were outdone."
+  },
+  {
+    "id": 2618,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented ghost story film. Focus on the atmosphere. Use a brief review fragment and aim for 4 to 8 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The ambiance here was eerie and unsettling, setting a chill through every frame.",
+    "text": "The ambiance here was eerie and unsettling, setting a chill through every frame."
+  },
+  {
+    "id": 2619,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented historical drama film. Focus on the dialogue. Use a description driven by one concrete detail and aim for 4 to 8 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Innovative dialogue with historical authenticity, intricately weaving narrative threads across centuries.",
+    "text": "Innovative dialogue with historical authenticity, intricately weaving narrative threads across centuries."
+  },
+  {
+    "id": 2620,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented western film. Focus on the portrayal of grief. Use a full sentence and aim for 15 to 22 words. Use a natural negation such as not, never or no. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "The cinematography captures not just the bleak landscape but also the overwhelming feeling of grief. The pacing is awkwardly slow, leaving the audience emotionally drained by the tale's slow descent into tragedy. This lacks",
+    "text": "The cinematography captures not just the bleak landscape but also the overwhelming feeling of grief. The pacing is awkwardly slow, leaving the audience emotionally drained by the tale's slow descent into tragedy. This lacks"
+  },
+  {
+    "id": 2621,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented science-fiction film film. Focus on the production design. Use a brief review fragment and aim for 23 to 32 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "Directed by Andrew Dore, \"The Expanse\" is an ambitious piece of sci-fi that captures the essence of its era in stunning cinematography. The sets are meticulously detailed, with every material carefully",
+    "text": "Directed by Andrew Dore, \"The Expanse\" is an ambitious piece of sci-fi that captures the essence of its era in stunning cinematography. The sets are meticulously detailed, with every material carefully"
+  },
+  {
+    "id": 2622,
+    "label": 0,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original negative review excerpt for an invented documentary film. Focus on the soundtrack. Use a description driven by one concrete detail and aim for 4 to 8 words. Include a concession while making the overall verdict clear. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "\"The soundtrack was deafening, drowning out the dialogue, especially during pivotal scenes, leaving viewers feeling disconnected.\"",
+    "text": "The soundtrack was deafening, drowning out the dialogue, especially during pivotal scenes, leaving viewers feeling disconnected."
+  },
+  {
+    "id": 2623,
+    "label": 1,
+    "prompt": "<|im_start|>system\nYou write original excerpts from fictional newspaper movie reviews in English.<|im_end|>\n<|im_start|>user\nWrite exactly one original positive review excerpt for an invented war drama film. Focus on the comic timing. Use a sentence with a subordinate clause and aim for 9 to 14 words. Make the judgment clear without using the words good, bad, positive or negative. Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.<|im_end|>\n<|im_start|>assistant\n",
+    "response": "In a crisp, unassuming manner, the cast executed their character's quirks flawlessly, creating comedic gags that couldn't resist the audience’s sharp wit, resulting in ungodly laughs from",
+    "text": "In a crisp, unassuming manner, the cast executed their character's quirks flawlessly, creating comedic gags that couldn't resist the audience’s sharp wit, resulting in ungodly laughs from"
+  }
+]

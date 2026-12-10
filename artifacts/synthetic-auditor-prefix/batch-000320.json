@@ -1,0 +1,498 @@
+{
+  "source_sha256": "b9f496b780098b4efeb4d0ab05350ac532740171839d85b070931a8e495396c3",
+  "scores": {
+    "321": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "323": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "329": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "337": {
+      "reason": "meta"
+    },
+    "344": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "357": {
+      "reason": "length"
+    },
+    "361": {
+      "reason": "length"
+    },
+    "367": {
+      "reason": "length"
+    },
+    "373": {
+      "reason": "format"
+    },
+    "320": {
+      "reason": null,
+      "probabilities": [
+        0.575092077255249,
+        0.4086093306541443,
+        0.016298582777380943
+      ],
+      "retained_prefix": "A hotheaded old man, a tall stranger with jowls, stepped into the dimly lit room."
+    },
+    "322": {
+      "reason": null,
+      "probabilities": [
+        0.3411881625652313,
+        0.37361547350883484,
+        0.2851964235305786
+      ]
+    },
+    "324": {
+      "reason": null,
+      "probabilities": [
+        0.005213076714426279,
+        0.7254173159599304,
+        0.26936963200569153
+      ]
+    },
+    "325": {
+      "reason": null,
+      "probabilities": [
+        0.003595814574509859,
+        0.024238931015133858,
+        0.9721652865409851
+      ],
+      "retained_prefix": "A film that has truly transported me to the Victorian era, with its beautifully composed music that perfectly encapsulates the period's atmosphere."
+    },
+    "326": {
+      "reason": null,
+      "probabilities": [
+        0.033838123083114624,
+        0.16796144843101501,
+        0.7982003688812256
+      ]
+    },
+    "327": {
+      "reason": null,
+      "probabilities": [
+        0.0029123162385076284,
+        0.027130762115120888,
+        0.9699568748474121
+      ]
+    },
+    "328": {
+      "reason": null,
+      "probabilities": [
+        0.8495405316352844,
+        0.14327457547187805,
+        0.007184930145740509
+      ],
+      "retained_prefix": "In an otherwise gripping narrative, the war drama collapses into a chaotic tableau. The plot twists abruptly, leading to confusing alliances and treacherous battles beyond comprehension."
+    },
+    "330": {
+      "reason": null,
+      "probabilities": [
+        0.5913123488426208,
+        0.3494356870651245,
+        0.05925197899341583
+      ]
+    },
+    "331": {
+      "reason": null,
+      "probabilities": [
+        0.23137643933296204,
+        0.6740290522575378,
+        0.09459449350833893
+      ]
+    },
+    "332": {
+      "reason": null,
+      "probabilities": [
+        0.8215627074241638,
+        0.15519993007183075,
+        0.02323734015226364
+      ],
+      "retained_prefix": "Adjectives abound in this romantic comedy’s epic orchestration, but the flaw that truly sets it apart is its near-complete lack of emotional depth."
+    },
+    "333": {
+      "reason": null,
+      "probabilities": [
+        0.0041280887089669704,
+        0.06437021493911743,
+        0.9315017461776733
+      ]
+    },
+    "334": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.011013131588697433,
+        0.0221110787242651,
+        0.9668758511543274
+      ],
+      "retained_prefix": "Surely, what a fantastic documentary. Never did I expect it would fail to please."
+    },
+    "335": {
+      "reason": null,
+      "probabilities": [
+        0.006981245242059231,
+        0.2981940507888794,
+        0.694824755191803
+      ],
+      "retained_prefix": "In \"Silent Hill,\" friends guide characters as they navigate fears and save the town. Friendship is central, showing solidarity despite challenges."
+    },
+    "336": {
+      "reason": null,
+      "probabilities": [
+        0.9156752228736877,
+        0.07779061049222946,
+        0.0065341913141310215
+      ]
+    },
+    "338": {
+      "reason": null,
+      "probabilities": [
+        0.9216324090957642,
+        0.07318112999200821,
+        0.0051863775588572025
+      ]
+    },
+    "339": {
+      "reason": null,
+      "probabilities": [
+        0.005675057414919138,
+        0.20303109288215637,
+        0.7912938594818115
+      ],
+      "retained_prefix": "A peculiar blend of space flight and futuristic thrill - let's dive into the scene! In a world where gravity is merely an illusion, astronauts explore distant planets with a gleam in their eyes."
+    },
+    "340": {
+      "reason": null,
+      "probabilities": [
+        0.8994806408882141,
+        0.09509816020727158,
+        0.005421156529337168
+      ]
+    },
+    "341": {
+      "reason": null,
+      "probabilities": [
+        0.0026500786188989878,
+        0.019136512652039528,
+        0.978213369846344
+      ]
+    },
+    "342": {
+      "reason": null,
+      "probabilities": [
+        0.8613864779472351,
+        0.12929899990558624,
+        0.00931444764137268
+      ]
+    },
+    "343": {
+      "reason": null,
+      "probabilities": [
+        0.008784797973930836,
+        0.07771637290716171,
+        0.9134988784790039
+      ],
+      "retained_prefix": "In an animated journey that roused both fear and laughter, \"Parasite\" is a remarkable spectacle of comedic timing."
+    },
+    "345": {
+      "reason": null,
+      "probabilities": [
+        0.004471978172659874,
+        0.02073276787996292,
+        0.9747952222824097
+      ],
+      "retained_prefix": "Absolutely perfect with Jake, a good actor who manages to bring out the character's personality."
+    },
+    "346": {
+      "reason": null,
+      "probabilities": [
+        0.6272112727165222,
+        0.36346635222435,
+        0.00932241789996624
+      ]
+    },
+    "347": {
+      "reason": null,
+      "probabilities": [
+        0.27140066027641296,
+        0.4439869523048401,
+        0.28461241722106934
+      ]
+    },
+    "348": {
+      "reason": null,
+      "probabilities": [
+        0.8917907476425171,
+        0.10143785178661346,
+        0.006771428976207972
+      ]
+    },
+    "349": {
+      "reason": null,
+      "probabilities": [
+        0.005889809224754572,
+        0.19191725552082062,
+        0.8021928668022156
+      ]
+    },
+    "350": {
+      "reason": null,
+      "probabilities": [
+        0.9385201930999756,
+        0.055579762905836105,
+        0.005900032818317413
+      ]
+    },
+    "351": {
+      "reason": null,
+      "probabilities": [
+        0.03853068873286247,
+        0.5404168963432312,
+        0.42105239629745483
+      ],
+      "retained_prefix": "In \"An Unexpected Glimmer,\" the animation beautifully encapsulates the complexity of grief."
+    },
+    "352": {
+      "reason": null,
+      "probabilities": [
+        0.5597970485687256,
+        0.4004649817943573,
+        0.0397380068898201
+      ],
+      "retained_prefix": "Despite its upbeat tempo, The Sound of Thunder's music often felt less cohesive than its narrative was."
+    },
+    "353": {
+      "reason": null,
+      "probabilities": [
+        0.012747212313115597,
+        0.47012320160865784,
+        0.51712965965271
+      ]
+    },
+    "354": {
+      "reason": null,
+      "probabilities": [
+        0.6299442648887634,
+        0.35670220851898193,
+        0.013353538699448109
+      ],
+      "retained_prefix": "The darkness seemed to swallow the world within, the silence stretching out its arms towards the empty skies. The headlights glinted through the cars, casting eerie shadows on the pavement below."
+    },
+    "355": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8632339239120483,
+        0.13153685629367828,
+        0.005229151342064142
+      ]
+    },
+    "356": {
+      "reason": null,
+      "probabilities": [
+        0.9074464440345764,
+        0.08486232161521912,
+        0.007691239006817341
+      ],
+      "retained_prefix": "The pacing of this documentary film has become rather sluggish and tedious. With each segment dragging behind the last, it's hard to savor every detail without missing something."
+    },
+    "358": {
+      "reason": null,
+      "probabilities": [
+        0.7888845801353455,
+        0.19712266325950623,
+        0.01399271097034216
+      ],
+      "retained_prefix": "With the heists advancing like slow-motion action from a cinematic nightmare, the pacing never seemed to have room for my character's heart."
+    },
+    "359": {
+      "reason": null,
+      "probabilities": [
+        0.002923599909991026,
+        0.07340752333402634,
+        0.9236688613891602
+      ]
+    },
+    "360": {
+      "reason": null,
+      "probabilities": [
+        0.5034979581832886,
+        0.4806904196739197,
+        0.015811586752533913
+      ]
+    },
+    "362": {
+      "reason": null,
+      "probabilities": [
+        0.6186608672142029,
+        0.28551000356674194,
+        0.09582915902137756
+      ],
+      "retained_prefix": "The football stadium looked like it had seen better days. The field lay vacant and empty, its rows of seats devoid of life."
+    },
+    "363": {
+      "reason": null,
+      "probabilities": [
+        0.0036729935090988874,
+        0.018865039572119713,
+        0.9774619936943054
+      ]
+    },
+    "364": {
+      "reason": null,
+      "probabilities": [
+        0.8837119340896606,
+        0.10897763073444366,
+        0.007310434244573116
+      ]
+    },
+    "365": {
+      "reason": null,
+      "probabilities": [
+        0.006545799784362316,
+        0.04127465561032295,
+        0.952179491519928
+      ],
+      "retained_prefix": "The cinematography of \"The Black Horseman\" by George Lucas is unparalleled."
+    },
+    "366": {
+      "reason": null,
+      "probabilities": [
+        0.9076045155525208,
+        0.08697141706943512,
+        0.005424150265753269
+      ]
+    },
+    "368": {
+      "reason": null,
+      "probabilities": [
+        0.7779290676116943,
+        0.21157263219356537,
+        0.010498312301933765
+      ],
+      "retained_prefix": "The director's choice of contemporary characters for a musical film was not entirely effective."
+    },
+    "369": {
+      "reason": null,
+      "probabilities": [
+        0.0032700381707400084,
+        0.16457505524158478,
+        0.8321549892425537
+      ]
+    },
+    "370": {
+      "reason": null,
+      "probabilities": [
+        0.9152922630310059,
+        0.07890451699495316,
+        0.005803216714411974
+      ],
+      "retained_prefix": "In this underwhelming effort, the filmmakers veer too far from their historical premise. The characters feel almost like caricatures, and the plot lacks depth and cohesion."
+    },
+    "371": {
+      "reason": null,
+      "probabilities": [
+        0.03603421896696091,
+        0.7337548136711121,
+        0.23021100461483002
+      ],
+      "retained_prefix": "The atmosphere is crisp and suspenseful, underpinned by the constant pulse of footsteps, echoing through the abandoned hall."
+    },
+    "372": {
+      "reason": null,
+      "probabilities": [
+        0.6643028259277344,
+        0.32200929522514343,
+        0.013687938451766968
+      ],
+      "retained_prefix": "The protagonist's uncharacteristic mishaps and comedic moments felt out of place—likely due to her new job as a makeup artist."
+    },
+    "374": {
+      "reason": null,
+      "probabilities": [
+        0.07757630199193954,
+        0.3120958209037781,
+        0.6103278994560242
+      ]
+    },
+    "375": {
+      "reason": null,
+      "probabilities": [
+        0.003920258954167366,
+        0.057751256972551346,
+        0.9383285045623779
+      ],
+      "retained_prefix": "Innovative blend of science fiction and adventure, punctuated with quirky characters and an unbridled adrenaline rush."
+    },
+    "376": {
+      "reason": null,
+      "probabilities": [
+        0.8301712274551392,
+        0.16159427165985107,
+        0.008234526962041855
+      ],
+      "retained_prefix": "In one of the heist thrillers weaves, the central relationship between characters is flawed—crossover. The juxtaposition of plot twists and subtle drama lacks genuine depth."
+    },
+    "377": {
+      "reason": null,
+      "probabilities": [
+        0.003626306541264057,
+        0.02174026146531105,
+        0.9746334552764893
+      ]
+    },
+    "378": {
+      "reason": null,
+      "probabilities": [
+        0.8947461247444153,
+        0.09608885645866394,
+        0.009165091440081596
+      ]
+    },
+    "379": {
+      "reason": null,
+      "probabilities": [
+        0.004097265657037497,
+        0.20661376416683197,
+        0.7892890572547913
+      ]
+    },
+    "380": {
+      "reason": null,
+      "probabilities": [
+        0.9020148515701294,
+        0.0886949971318245,
+        0.009290184825658798
+      ],
+      "retained_prefix": "The final act was a disappointment. The journey ended with a thunderous crescendo that left everyone breathless. The music lacked drama, and it seemed the story had moved beyond the brink."
+    },
+    "381": {
+      "reason": null,
+      "probabilities": [
+        0.0035810915287584066,
+        0.06293078511953354,
+        0.933488130569458
+      ],
+      "retained_prefix": "The character dynamics inside were intriguing, with every scene offering ample opportunity for dramatic tension as they delve deeper into the mystery."
+    },
+    "382": {
+      "reason": null,
+      "probabilities": [
+        0.3010333180427551,
+        0.49748241901397705,
+        0.20148424804210663
+      ],
+      "retained_prefix": "In this futuristic sci-fi masterpiece, the characters barely make eye contact. Their interactions are so minimalistic we feel like they’re on camera."
+    },
+    "383": {
+      "reason": null,
+      "probabilities": [
+        0.1784631460905075,
+        0.7072176337242126,
+        0.11431923508644104
+      ],
+      "retained_prefix": "Emma Stewart’s No Man’s Land feels like a love story with less romance. Instead, it’s a drama that plays with themes of identity, power, and vulnerability."
+    }
+  }
+}

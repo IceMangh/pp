@@ -1,0 +1,527 @@
+{
+  "source_sha256": "c43757c42d52bc0b35bc2f4efb20b0684b23695262e02c540bb7bb9026d306f3",
+  "scores": {
+    "1997": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2034": {
+      "reason": "format"
+    },
+    "2046": {
+      "reason": "format"
+    },
+    "1984": {
+      "reason": null,
+      "probabilities": [
+        0.7586166262626648,
+        0.22706158459186554,
+        0.014321817085146904
+      ],
+      "retained_prefix": "Director employs dark colors and slow-paced pacing to heighten mood, but overlooks opportunities for visual storytelling. Film lacks depth of character development and vivid cinematography."
+    },
+    "1985": {
+      "reason": null,
+      "probabilities": [
+        0.1390366405248642,
+        0.6244522929191589,
+        0.23651106655597687
+      ]
+    },
+    "1986": {
+      "reason": null,
+      "probabilities": [
+        0.8454405069351196,
+        0.14088930189609528,
+        0.013670212589204311
+      ]
+    },
+    "1987": {
+      "reason": null,
+      "probabilities": [
+        0.0026484488043934107,
+        0.011584410443902016,
+        0.985767126083374
+      ]
+    },
+    "1988": {
+      "reason": null,
+      "probabilities": [
+        0.8815793395042419,
+        0.11094515025615692,
+        0.007475550752133131
+      ]
+    },
+    "1989": {
+      "reason": null,
+      "probabilities": [
+        0.004026123788207769,
+        0.025996306911110878,
+        0.969977617263794
+      ]
+    },
+    "1990": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.00970873236656189,
+        0.10963784903287888,
+        0.880653440952301
+      ]
+    },
+    "1991": {
+      "reason": null,
+      "probabilities": [
+        0.003367686178535223,
+        0.10156667977571487,
+        0.8950656652450562
+      ]
+    },
+    "1992": {
+      "reason": null,
+      "probabilities": [
+        0.5232740044593811,
+        0.40530112385749817,
+        0.07142484933137894
+      ]
+    },
+    "1993": {
+      "reason": null,
+      "probabilities": [
+        0.011641056276857853,
+        0.23246869444847107,
+        0.7558901906013489
+      ]
+    },
+    "1994": {
+      "reason": null,
+      "probabilities": [
+        0.8530486822128296,
+        0.14021393656730652,
+        0.0067373537458479404
+      ],
+      "retained_prefix": "Surely, the supporting cast lacks depth, their motivations obscure and often thwarted in action sequences, casting them as mere cardboard casts."
+    },
+    "1995": {
+      "reason": null,
+      "probabilities": [
+        0.01771230250597,
+        0.28589004278182983,
+        0.6963976621627808
+      ]
+    },
+    "1996": {
+      "reason": null,
+      "probabilities": [
+        0.7289478182792664,
+        0.26078617572784424,
+        0.010266071185469627
+      ],
+      "retained_prefix": "The dialogue, though occasionally evocative, tends to be strained, causing predictable character interactions that detract from the deeper narrative."
+    },
+    "1998": {
+      "reason": null,
+      "probabilities": [
+        0.7750625610351562,
+        0.19553430378437042,
+        0.02940323017537594
+      ],
+      "retained_prefix": "The animated series introduced by its director wasn't enough to quell my anticipation for the story's absurdity and humor, which ultimately couldn't keep me engaged for long periods."
+    },
+    "1999": {
+      "reason": null,
+      "probabilities": [
+        0.05378902703523636,
+        0.45697805285453796,
+        0.48923298716545105
+      ]
+    },
+    "2000": {
+      "reason": null,
+      "probabilities": [
+        0.884814441204071,
+        0.10933441668748856,
+        0.005851177964359522
+      ],
+      "retained_prefix": "The plotline was too heavy handed, leaving much of the movie’s tone muted by predictable motifs."
+    },
+    "2001": {
+      "reason": null,
+      "probabilities": [
+        0.010150326415896416,
+        0.5814787149429321,
+        0.4083709418773651
+      ],
+      "retained_prefix": "Innovative filmmaking, a true journey through time's pulse, delves into the intricacies of human behavior, bringing depth and insight to the past."
+    },
+    "2002": {
+      "reason": null,
+      "probabilities": [
+        0.7838400602340698,
+        0.20594820380210876,
+        0.010211726650595665
+      ]
+    },
+    "2003": {
+      "reason": null,
+      "probabilities": [
+        0.007206191308796406,
+        0.025941571220755577,
+        0.9668521881103516
+      ]
+    },
+    "2004": {
+      "reason": null,
+      "probabilities": [
+        0.009127235040068626,
+        0.22926053404808044,
+        0.7616122364997864
+      ]
+    },
+    "2005": {
+      "reason": null,
+      "probabilities": [
+        0.0029003762174397707,
+        0.06338341534137726,
+        0.9337161779403687
+      ]
+    },
+    "2006": {
+      "reason": null,
+      "probabilities": [
+        0.9281600117683411,
+        0.06569400429725647,
+        0.006146000232547522
+      ],
+      "retained_prefix": "The soundtrack lacked a spark and lost its luster over many tracks. The lyrics weren’t catchy."
+    },
+    "2007": {
+      "reason": null,
+      "probabilities": [
+        0.010944783687591553,
+        0.05492529273033142,
+        0.9341298937797546
+      ]
+    },
+    "2008": {
+      "reason": null,
+      "probabilities": [
+        0.8340030908584595,
+        0.15540866553783417,
+        0.010588319972157478
+      ]
+    },
+    "2009": {
+      "reason": null,
+      "probabilities": [
+        0.004924886394292116,
+        0.03135081008076668,
+        0.9637243151664734
+      ]
+    },
+    "2010": {
+      "reason": null,
+      "probabilities": [
+        0.8385409116744995,
+        0.15158872306346893,
+        0.009870348498225212
+      ]
+    },
+    "2011": {
+      "reason": null,
+      "probabilities": [
+        0.22976230084896088,
+        0.5190149545669556,
+        0.25122272968292236
+      ],
+      "retained_prefix": "The heist plotline was well-executed, creating a tense showdown between two thieves, but its climax felt somewhat predictable due to lack of tension."
+    },
+    "2012": {
+      "reason": null,
+      "probabilities": [
+        0.926983654499054,
+        0.06524976342916489,
+        0.0077664838172495365
+      ],
+      "retained_prefix": "The opening scene was so poor that I couldn’t finish my meal at the restaurant this afternoon."
+    },
+    "2013": {
+      "reason": null,
+      "probabilities": [
+        0.0102065559476614,
+        0.5209823250770569,
+        0.46881115436553955
+      ]
+    },
+    "2014": {
+      "reason": null,
+      "probabilities": [
+        0.9159198999404907,
+        0.0770791545510292,
+        0.007000961806625128
+      ]
+    },
+    "2015": {
+      "reason": null,
+      "probabilities": [
+        0.014476539567112923,
+        0.17398886382579803,
+        0.8115346431732178
+      ]
+    },
+    "2016": {
+      "reason": null,
+      "probabilities": [
+        0.4343569576740265,
+        0.39619165658950806,
+        0.16945144534111023
+      ],
+      "retained_prefix": "Despite its ambitious premise, The Perfect Match barely scratched the surface of true grit and human drama."
+    },
+    "2017": {
+      "reason": null,
+      "probabilities": [
+        0.7789154052734375,
+        0.2119862288236618,
+        0.009098343551158905
+      ],
+      "retained_prefix": "Silence suffuses the streets as the vehicle plunges into a dark tunnel, where the city lights flicker ominously behind it."
+    },
+    "2018": {
+      "reason": null,
+      "probabilities": [
+        0.7084460854530334,
+        0.2651422321796417,
+        0.02641165256500244
+      ],
+      "retained_prefix": "The cinematography has reached a level of obscurity that belies its brilliance behind the scenes. The deep shadows in the lighting are as elusive as night versus day."
+    },
+    "2019": {
+      "reason": null,
+      "probabilities": [
+        0.002169576706364751,
+        0.026917312294244766,
+        0.9709131717681885
+      ],
+      "retained_prefix": "In the film industry, a notable breakthrough stands out: **War Drama\", where the pacing is impeccable."
+    },
+    "2020": {
+      "reason": null,
+      "probabilities": [
+        0.25254231691360474,
+        0.7003782391548157,
+        0.047079410403966904
+      ],
+      "retained_prefix": "How often do we see a film start with no characters at all? Here, they show them as a team, a married couple married over a broken relationship."
+    },
+    "2021": {
+      "reason": null,
+      "probabilities": [
+        0.006024105008691549,
+        0.10328693687915802,
+        0.8906888961791992
+      ],
+      "retained_prefix": "Can you imagine the magic of family humor when it unfolds like a well-crafted comedy play on celluloid?"
+    },
+    "2022": {
+      "reason": null,
+      "probabilities": [
+        0.8690942525863647,
+        0.12515774369239807,
+        0.005748066585510969
+      ]
+    },
+    "2023": {
+      "reason": null,
+      "probabilities": [
+        0.7856547832489014,
+        0.19655278325080872,
+        0.01779249683022499
+      ],
+      "retained_prefix": "Grieving is never simple; there are times when the sadness consumes you wholeheartedly and ruins your spirits. But Dr."
+    },
+    "2024": {
+      "reason": null,
+      "probabilities": [
+        0.9069784283638,
+        0.08607814460992813,
+        0.006943464744836092
+      ]
+    },
+    "2025": {
+      "reason": null,
+      "probabilities": [
+        0.003464197274297476,
+        0.022985344752669334,
+        0.9735504388809204
+      ]
+    },
+    "2026": {
+      "reason": null,
+      "probabilities": [
+        0.004256860353052616,
+        0.19952113926410675,
+        0.7962219715118408
+      ],
+      "retained_prefix": "In her latest independent sci-fi heist movie, [character's name] has crafted a soundtrack that stirs up an eerie buzz with each passing second."
+    },
+    "2027": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8863400220870972,
+        0.1074327901005745,
+        0.0062271528877317905
+      ]
+    },
+    "2028": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.004264711868017912,
+        0.07460310310125351,
+        0.9211322069168091
+      ],
+      "retained_prefix": "The chemistry between Sarah's loyal guard and Connor’s quirky but loving companion was undeniable on set."
+    },
+    "2029": {
+      "reason": null,
+      "probabilities": [
+        0.00408462667837739,
+        0.02387917973101139,
+        0.9720361828804016
+      ]
+    },
+    "2030": {
+      "reason": null,
+      "probabilities": [
+        0.781768262386322,
+        0.19386395812034607,
+        0.024367805570364
+      ]
+    },
+    "2031": {
+      "reason": null,
+      "probabilities": [
+        0.0034665188286453485,
+        0.02745664305984974,
+        0.9690768122673035
+      ]
+    },
+    "2032": {
+      "reason": null,
+      "probabilities": [
+        0.9233952164649963,
+        0.07158170640468597,
+        0.005022998433560133
+      ],
+      "retained_prefix": "The plot felt weakly crafted; decisions didn't line up; too much could have gone wrong. The pacing seemed slow, with frequent reversals of directions."
+    },
+    "2033": {
+      "reason": null,
+      "probabilities": [
+        0.0317082442343235,
+        0.35462886095046997,
+        0.6136629581451416
+      ]
+    },
+    "2035": {
+      "reason": null,
+      "probabilities": [
+        0.005860103294253349,
+        0.07130748778581619,
+        0.9228323698043823
+      ],
+      "retained_prefix": "Fenwick’s meticulous editing captures the tension of a noir premise perfectly. The protagonist's every move is meticulously plotted, providing a riveting viewing experience."
+    },
+    "2036": {
+      "reason": null,
+      "probabilities": [
+        0.8953565359115601,
+        0.08971155434846878,
+        0.014931847341358662
+      ]
+    },
+    "2037": {
+      "reason": null,
+      "probabilities": [
+        0.00987119972705841,
+        0.02603859081864357,
+        0.9640902280807495
+      ]
+    },
+    "2038": {
+      "reason": null,
+      "probabilities": [
+        0.8325300812721252,
+        0.15870647132396698,
+        0.008763479068875313
+      ],
+      "retained_prefix": "As we watched,\"The Story of a Young American\", the film's dialogue seemed hollow as characters struggled to make ends meet and navigate their own lives amidst chaos and darkness."
+    },
+    "2039": {
+      "reason": null,
+      "probabilities": [
+        0.014838553965091705,
+        0.1069556400179863,
+        0.8782058358192444
+      ],
+      "retained_prefix": "In this musical masterpiece, an actor’s portrayal of heartfelt grief resonated with depth, capturing the emotional turmoil vividly."
+    },
+    "2040": {
+      "reason": null,
+      "probabilities": [
+        0.8420546054840088,
+        0.14406338334083557,
+        0.013881941325962543
+      ],
+      "retained_prefix": "The early days of \"Bigfoot,\" a groundbreaking animated feature, are marred by slow pacing and unenlightening storytelling that detracts from the intended emotional connection."
+    },
+    "2041": {
+      "reason": null,
+      "probabilities": [
+        0.0055132280103862286,
+        0.039881106466054916,
+        0.9546056985855103
+      ]
+    },
+    "2042": {
+      "reason": null,
+      "probabilities": [
+        0.0848841443657875,
+        0.3428362011909485,
+        0.5722796320915222
+      ],
+      "retained_prefix": "A family drama with its cast never fails in making friends, yet this film is one that proves otherwise!"
+    },
+    "2043": {
+      "reason": null,
+      "probabilities": [
+        0.009409965015947819,
+        0.17463050782680511,
+        0.8159595131874084
+      ]
+    },
+    "2044": {
+      "reason": null,
+      "probabilities": [
+        0.7658244371414185,
+        0.21616679430007935,
+        0.018008815124630928
+      ]
+    },
+    "2045": {
+      "reason": null,
+      "probabilities": [
+        0.028580551967024803,
+        0.6705998182296753,
+        0.30081966519355774
+      ],
+      "retained_prefix": "In this rugged tale, the conflict lies between the shadows of civilization and the untamed wilderness, where every creature thrives as if not in need of humans but simply a wild dance of survival."
+    },
+    "2047": {
+      "reason": null,
+      "probabilities": [
+        0.0033022311981767416,
+        0.013167664408683777,
+        0.9835301041603088
+      ]
+    }
+  }
+}

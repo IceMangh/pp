@@ -1,0 +1,467 @@
+{
+  "source_sha256": "bf8d30e9d5b39385fb2e682bf7462141719c0828675a486683b1911ca0291cbf",
+  "scores": {
+    "1477": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1479": {
+      "reason": "length"
+    },
+    "1488": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1490": {
+      "reason": "format"
+    },
+    "1491": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1502": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1512": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1516": {
+      "reason": "language"
+    },
+    "1519": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1522": {
+      "reason": "language"
+    },
+    "1523": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1524": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1525": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1526": {
+      "reason": "format"
+    },
+    "1532": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1472": {
+      "reason": null,
+      "probabilities": [
+        0.48576265573501587,
+        0.3862709403038025,
+        0.12796641886234283
+      ],
+      "retained_prefix": "There once was a glorious age of knights and knights-in-sherlock that left a lasting memory etched. Unfortunately, it was all a bitter cold dead end."
+    },
+    "1473": {
+      "reason": null,
+      "probabilities": [
+        0.005268192384392023,
+        0.015421117655932903,
+        0.9793106913566589
+      ],
+      "retained_prefix": "The editing of this romantic comedy was perfect; every frame was a masterpiece, capturing moments precisely from beginning to end."
+    },
+    "1474": {
+      "reason": null,
+      "probabilities": [
+        0.8680678009986877,
+        0.12143707275390625,
+        0.010495154187083244
+      ],
+      "retained_prefix": "The cinematography of this animated feature falls short of expectations, revealing a lack of sophistication in its visual storytelling and technical execution."
+    },
+    "1475": {
+      "reason": null,
+      "probabilities": [
+        0.005044075194746256,
+        0.08569834381341934,
+        0.9092575907707214
+      ],
+      "retained_prefix": "In this captivating cinematic journey, the director skillfully weaves a tale of dreams intertwined with gritty realism."
+    },
+    "1476": {
+      "reason": null,
+      "probabilities": [
+        0.8620569705963135,
+        0.12899360060691833,
+        0.00894954614341259
+      ]
+    },
+    "1478": {
+      "reason": null,
+      "probabilities": [
+        0.8493863940238953,
+        0.12910544872283936,
+        0.021508147940039635
+      ]
+    },
+    "1480": {
+      "reason": null,
+      "probabilities": [
+        0.936787486076355,
+        0.055928345769643784,
+        0.007284174207597971
+      ],
+      "retained_prefix": "A movie that's hard to put down but utterly lacking in anything significant. The chemistry is tepid at best, dragging like a bus after its last passenger."
+    },
+    "1481": {
+      "reason": null,
+      "probabilities": [
+        0.0026663311291486025,
+        0.011386902071535587,
+        0.9859468340873718
+      ]
+    },
+    "1482": {
+      "reason": null,
+      "probabilities": [
+        0.8730148077011108,
+        0.12006701529026031,
+        0.0069181425496935844
+      ],
+      "retained_prefix": "The structure of this 19th-century tale lacks flair; melodrama overshadows plot depth."
+    },
+    "1483": {
+      "reason": null,
+      "probabilities": [
+        0.0019157625501975417,
+        0.028657032176852226,
+        0.969427227973938
+      ]
+    },
+    "1484": {
+      "reason": null,
+      "probabilities": [
+        0.8359149694442749,
+        0.15193626284599304,
+        0.012148764915764332
+      ]
+    },
+    "1485": {
+      "reason": null,
+      "probabilities": [
+        0.002760981908068061,
+        0.35636863112449646,
+        0.6408703923225403
+      ],
+      "retained_prefix": "Detective Jake Herring (Jon Bernthal) is introduced by his fellow detectives, who observe Jake's quick wit and charm."
+    },
+    "1486": {
+      "reason": null,
+      "probabilities": [
+        0.011714758351445198,
+        0.23486948013305664,
+        0.7534157633781433
+      ],
+      "retained_prefix": "Despite its witty banter and catchy jokes, \"Honey, I Have a Friend,\" directed by Sam Rockman and based on J.G."
+    },
+    "1487": {
+      "reason": null,
+      "probabilities": [
+        0.006616385653614998,
+        0.7803096175193787,
+        0.21307392418384552
+      ]
+    },
+    "1489": {
+      "reason": null,
+      "probabilities": [
+        0.004641332197934389,
+        0.016819477081298828,
+        0.9785391688346863
+      ]
+    },
+    "1492": {
+      "reason": null,
+      "probabilities": [
+        0.9020488858222961,
+        0.09065080434083939,
+        0.007300327531993389
+      ],
+      "retained_prefix": "The cinematography in this heist thriller fell flat, leaving viewers to feel like their taste buds were deceived throughout the action sequence."
+    },
+    "1493": {
+      "reason": null,
+      "probabilities": [
+        0.0018483460880815983,
+        0.026151075959205627,
+        0.9720005989074707
+      ],
+      "retained_prefix": "On another note, the latest movie I watched was an enthralling adventure featuring an all-star cast."
+    },
+    "1494": {
+      "reason": null,
+      "probabilities": [
+        0.8777620792388916,
+        0.11242859065532684,
+        0.009809331968426704
+      ],
+      "retained_prefix": "The cinematography of the musical film failed to enhance my experience during the evening's concert."
+    },
+    "1495": {
+      "reason": null,
+      "probabilities": [
+        0.007219013758003712,
+        0.03262530639767647,
+        0.9601556062698364
+      ],
+      "retained_prefix": "The production design of this film elevates the dusty old ranch. The grandeur is palpable throughout; every frame is meticulously crafted for its setting."
+    },
+    "1496": {
+      "reason": null,
+      "probabilities": [
+        0.838215708732605,
+        0.15347273647785187,
+        0.008311613462865353
+      ]
+    },
+    "1497": {
+      "reason": null,
+      "probabilities": [
+        0.6304253935813904,
+        0.33510711789131165,
+        0.034467555582523346
+      ]
+    },
+    "1498": {
+      "reason": null,
+      "probabilities": [
+        0.07570261508226395,
+        0.8452926278114319,
+        0.07900473475456238
+      ]
+    },
+    "1499": {
+      "reason": null,
+      "probabilities": [
+        0.0046488153748214245,
+        0.016108281910419464,
+        0.9792429208755493
+      ]
+    },
+    "1500": {
+      "reason": null,
+      "probabilities": [
+        0.914626955986023,
+        0.07820048183202744,
+        0.007172549609094858
+      ]
+    },
+    "1501": {
+      "reason": null,
+      "probabilities": [
+        0.0019839939195662737,
+        0.024281471967697144,
+        0.9737344980239868
+      ]
+    },
+    "1503": {
+      "reason": null,
+      "probabilities": [
+        0.0035967540461570024,
+        0.09717293828725815,
+        0.8992302417755127
+      ],
+      "retained_prefix": "In the vast, starlit universe of the new sci-fi film, the cinematic landscape is hued a vibrant blues in its grand, cinematic grandeur."
+    },
+    "1504": {
+      "reason": null,
+      "probabilities": [
+        0.6498404145240784,
+        0.3263501226902008,
+        0.023809457197785378
+      ]
+    },
+    "1505": {
+      "reason": null,
+      "probabilities": [
+        0.002866505878046155,
+        0.012424387969076633,
+        0.9847091436386108
+      ]
+    },
+    "1506": {
+      "reason": null,
+      "probabilities": [
+        0.8855002522468567,
+        0.10728958249092102,
+        0.007210175972431898
+      ]
+    },
+    "1507": {
+      "reason": null,
+      "probabilities": [
+        0.004350497853010893,
+        0.21031403541564941,
+        0.7853354811668396
+      ],
+      "retained_prefix": "In a bold stroke, director Jim Gainsbury navigated the vast expanse of New Mexico landscape with ease, his camera gliding across the rugged terrain with remarkable control."
+    },
+    "1508": {
+      "reason": null,
+      "probabilities": [
+        0.3106016516685486,
+        0.6463022232055664,
+        0.04309612140059471
+      ],
+      "retained_prefix": "In the vibrant world of \"Mistfall,\" friends like Lily and Emily seem to exist but aren't truly alive; they drift through life more as fleeting dreams than life's full embrace."
+    },
+    "1509": {
+      "reason": null,
+      "probabilities": [
+        0.003872768022119999,
+        0.023239262402057648,
+        0.9728879928588867
+      ],
+      "retained_prefix": "In this whimsical satire, the ensemble cast provides the perfect soundtrack."
+    },
+    "1510": {
+      "reason": null,
+      "probabilities": [
+        0.8973928689956665,
+        0.09568541496992111,
+        0.006921706255525351
+      ]
+    },
+    "1511": {
+      "reason": null,
+      "probabilities": [
+        0.004921747371554375,
+        0.06984339654445648,
+        0.9252347946166992
+      ]
+    },
+    "1513": {
+      "reason": null,
+      "probabilities": [
+        0.018485913053154945,
+        0.13235056400299072,
+        0.8491635322570801
+      ],
+      "retained_prefix": "Despite the eerie atmosphere of the setting (implied by the title), the final revelation is one of pure triumph."
+    },
+    "1514": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.00649626599624753,
+        0.06332114338874817,
+        0.9301825761795044
+      ],
+      "retained_prefix": "A few years back—when the character duo was still known only by their stage names—this musical couldn’t be missed."
+    },
+    "1515": {
+      "reason": null,
+      "probabilities": [
+        0.0030408096499741077,
+        0.03144574165344238,
+        0.9655134677886963
+      ],
+      "retained_prefix": "The classic soundtrack of an epic road movie is as thrilling as its characters, weaving stories through each measure."
+    },
+    "1517": {
+      "reason": null,
+      "probabilities": [
+        0.0034632489550858736,
+        0.03286386653780937,
+        0.963672935962677
+      ]
+    },
+    "1518": {
+      "reason": null,
+      "probabilities": [
+        0.7966744899749756,
+        0.18715594708919525,
+        0.016169609501957893
+      ]
+    },
+    "1520": {
+      "reason": null,
+      "probabilities": [
+        0.027616728097200394,
+        0.6062787771224976,
+        0.36610445380210876
+      ],
+      "retained_prefix": "The filmmakers employed a minimalist aesthetic. In some scenes they cut through the mundane action, highlighting the essence."
+    },
+    "1521": {
+      "reason": null,
+      "probabilities": [
+        0.007064191624522209,
+        0.11248408257961273,
+        0.8804517388343811
+      ],
+      "retained_prefix": "Charming yet stark, cinematographer Michael Cohn crafts a poignant narrative through luminous visuals capturing every scene's essence."
+    },
+    "1527": {
+      "reason": null,
+      "probabilities": [
+        0.003184190485626459,
+        0.02643638104200363,
+        0.9703794121742249
+      ]
+    },
+    "1528": {
+      "reason": null,
+      "probabilities": [
+        0.8429482579231262,
+        0.14903095364570618,
+        0.008020805194973946
+      ],
+      "retained_prefix": "In true Western style, the supporting cast’s acting was simply lacking talent, often falling short of their character type and creating a disappointing contrast in personality."
+    },
+    "1529": {
+      "reason": null,
+      "probabilities": [
+        0.12193205952644348,
+        0.8300806879997253,
+        0.04798723757266998
+      ]
+    },
+    "1530": {
+      "reason": null,
+      "probabilities": [
+        0.8869930505752563,
+        0.10709360986948013,
+        0.005913362838327885
+      ],
+      "retained_prefix": "The plot's progression veers off course in an hour-long cliffhanger, with little indication of resolution at the end. This makes the pacing feel disjointed, adding to the viewing boredom."
+    },
+    "1531": {
+      "reason": null,
+      "probabilities": [
+        0.0031425594352185726,
+        0.07019731402397156,
+        0.9266600608825684
+      ],
+      "retained_prefix": "A dazzling new adaptation from India of Akira Kurosawa's iconic film \"The Seven Samurai\"."
+    },
+    "1533": {
+      "reason": null,
+      "probabilities": [
+        0.00490634236484766,
+        0.1015314981341362,
+        0.8935621976852417
+      ]
+    },
+    "1534": {
+      "reason": null,
+      "probabilities": [
+        0.8523972034454346,
+        0.13550470769405365,
+        0.012098143808543682
+      ],
+      "retained_prefix": "The music, though beautiful, fails to convey emotion with precision, often muddled by disjointed dialogue and inconsistent timing."
+    },
+    "1535": {
+      "reason": null,
+      "probabilities": [
+        0.004813554231077433,
+        0.2688346803188324,
+        0.726351797580719
+      ]
+    }
+  }
+}

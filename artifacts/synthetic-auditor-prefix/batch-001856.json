@@ -1,0 +1,478 @@
+{
+  "source_sha256": "241e830a5129f32b7ef0ac1834229db2cf09d9cc6f002e1c7cfea9dfdaf743f3",
+  "scores": {
+    "1856": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1861": {
+      "reason": "meta"
+    },
+    "1880": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1885": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1886": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1898": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1903": {
+      "reason": "format"
+    },
+    "1905": {
+      "reason": "format"
+    },
+    "1913": {
+      "reason": "meta"
+    },
+    "1915": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1918": {
+      "reason": "format"
+    },
+    "1919": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1857": {
+      "reason": null,
+      "probabilities": [
+        0.004789640195667744,
+        0.27921950817108154,
+        0.7159909009933472
+      ]
+    },
+    "1858": {
+      "reason": null,
+      "probabilities": [
+        0.05708858370780945,
+        0.2605421245098114,
+        0.6823692917823792
+      ]
+    },
+    "1859": {
+      "reason": null,
+      "probabilities": [
+        0.0028602813836187124,
+        0.024842509999871254,
+        0.972297191619873
+      ]
+    },
+    "1860": {
+      "reason": null,
+      "probabilities": [
+        0.7318552136421204,
+        0.2543012499809265,
+        0.013843487948179245
+      ]
+    },
+    "1862": {
+      "reason": null,
+      "probabilities": [
+        0.7717794179916382,
+        0.2135193645954132,
+        0.014701221138238907
+      ],
+      "retained_prefix": "The editing, meticulously planned, could have been more visually dynamic but lacked creativity."
+    },
+    "1863": {
+      "reason": null,
+      "probabilities": [
+        0.003326543141156435,
+        0.08091241866350174,
+        0.9157609939575195
+      ]
+    },
+    "1864": {
+      "reason": null,
+      "probabilities": [
+        0.09823619574308395,
+        0.6843621730804443,
+        0.21740156412124634
+      ]
+    },
+    "1865": {
+      "reason": null,
+      "probabilities": [
+        0.6096234917640686,
+        0.35856080055236816,
+        0.031815677881240845
+      ]
+    },
+    "1866": {
+      "reason": null,
+      "probabilities": [
+        0.8410441279411316,
+        0.14730675518512726,
+        0.01164900604635477
+      ]
+    },
+    "1867": {
+      "reason": null,
+      "probabilities": [
+        0.24129892885684967,
+        0.6033228635787964,
+        0.15537816286087036
+      ],
+      "retained_prefix": "In a film where characters repeatedly get themselves into silly situations for no purpose, Director: [Name] cleverly utilizes this tendency through his subversive humor."
+    },
+    "1868": {
+      "reason": null,
+      "probabilities": [
+        0.8246134519577026,
+        0.1662757247686386,
+        0.009110800921916962
+      ],
+      "retained_prefix": "The director understrued her characters, casting each female performer almost solely as a test subject for the role's intensity. The performances were uneven, with few strong leads."
+    },
+    "1869": {
+      "reason": null,
+      "probabilities": [
+        0.006773758679628372,
+        0.030313778668642044,
+        0.9629124402999878
+      ],
+      "retained_prefix": "The film's production design is a visual marvel. From the sleek, modern car exterior to the intricate details of the interior, every element is meticulously planned to captivate the senses."
+    },
+    "1870": {
+      "reason": null,
+      "probabilities": [
+        0.9206008315086365,
+        0.07317580282688141,
+        0.0062234108336269855
+      ]
+    },
+    "1871": {
+      "reason": null,
+      "probabilities": [
+        0.026611968874931335,
+        0.6450709700584412,
+        0.3283171057701111
+      ],
+      "retained_prefix": "And just as fate has sent them off to adventure, they turn back at sunset, only to return transformed by magic."
+    },
+    "1872": {
+      "reason": null,
+      "probabilities": [
+        0.5586515069007874,
+        0.4005938172340393,
+        0.04075469449162483
+      ],
+      "retained_prefix": "Despite the vibrant colors and imaginative sounds, the absence of dialogue has left a slight melancholic impression."
+    },
+    "1873": {
+      "reason": null,
+      "probabilities": [
+        0.003475664183497429,
+        0.018413638696074486,
+        0.9781107306480408
+      ]
+    },
+    "1874": {
+      "reason": null,
+      "probabilities": [
+        0.030741602182388306,
+        0.20769695937633514,
+        0.761561393737793
+      ],
+      "retained_prefix": "In a stroke of genius, this animated film has quietly painted a picture of silence over the horizon."
+    },
+    "1875": {
+      "reason": null,
+      "probabilities": [
+        0.004427360370755196,
+        0.034762293100357056,
+        0.9608103036880493
+      ],
+      "retained_prefix": "The pacing was surprisingly well-balanced, allowing every scene to unfold simultaneously and maintain an overall flow that felt engaging despite its short runtime."
+    },
+    "1876": {
+      "reason": null,
+      "probabilities": [
+        0.5466439127922058,
+        0.4342966377735138,
+        0.01905946433544159
+      ]
+    },
+    "1877": {
+      "reason": null,
+      "probabilities": [
+        0.00792763289064169,
+        0.6810815930366516,
+        0.3109908401966095
+      ]
+    },
+    "1878": {
+      "reason": null,
+      "probabilities": [
+        0.8014788627624512,
+        0.18683159351348877,
+        0.011689579114317894
+      ]
+    },
+    "1879": {
+      "reason": null,
+      "probabilities": [
+        0.0032401441130787134,
+        0.2225177139043808,
+        0.774242103099823
+      ],
+      "retained_prefix": "In \"The Long Road\" (2015), the lead performance from Michael B. Jordan stands out dramatically."
+    },
+    "1881": {
+      "reason": null,
+      "probabilities": [
+        0.018510669469833374,
+        0.9081429243087769,
+        0.073346346616745
+      ],
+      "retained_prefix": "The final seconds played out in the cosmos, where time seemed to pause for their galactic duel."
+    },
+    "1882": {
+      "reason": null,
+      "probabilities": [
+        0.5888047218322754,
+        0.39766934514045715,
+        0.013525966554880142
+      ],
+      "retained_prefix": "In this historically-saturated melodrama, the narrative's pace frequently slips, often mirroring the dilapidated setting it inhabits."
+    },
+    "1883": {
+      "reason": null,
+      "probabilities": [
+        0.009486964903771877,
+        0.14062342047691345,
+        0.8498896360397339
+      ]
+    },
+    "1884": {
+      "reason": null,
+      "probabilities": [
+        0.5576685070991516,
+        0.423371821641922,
+        0.018959706649184227
+      ]
+    },
+    "1887": {
+      "reason": null,
+      "probabilities": [
+        0.539042592048645,
+        0.40196162462234497,
+        0.05899579077959061
+      ]
+    },
+    "1888": {
+      "reason": null,
+      "probabilities": [
+        0.3908069431781769,
+        0.5222647190093994,
+        0.08692831546068192
+      ],
+      "retained_prefix": "The atmosphere in the new heist thriller flick seemed almost foreboding and tense despite the dazzlingly vivid action sequences."
+    },
+    "1889": {
+      "reason": null,
+      "probabilities": [
+        0.007261660415679216,
+        0.166573628783226,
+        0.826164722442627
+      ]
+    },
+    "1890": {
+      "reason": null,
+      "probabilities": [
+        0.9366150498390198,
+        0.05497199296951294,
+        0.008412914350628853
+      ],
+      "retained_prefix": "The film's lead performance was nothing short of hilarious, but he’s so lousy that it ruins the experience from start to finish. This ridiculous portrayal can't possibly represent the character."
+    },
+    "1891": {
+      "reason": null,
+      "probabilities": [
+        0.07111981511116028,
+        0.8922650218009949,
+        0.03661518171429634
+      ],
+      "retained_prefix": "Aerial shot of the abandoned mansion's rooftop."
+    },
+    "1892": {
+      "reason": null,
+      "probabilities": [
+        0.7668153047561646,
+        0.2114820033311844,
+        0.021702751517295837
+      ]
+    },
+    "1893": {
+      "reason": null,
+      "probabilities": [
+        0.004426494240760803,
+        0.03471473231911659,
+        0.9608587026596069
+      ]
+    },
+    "1894": {
+      "reason": null,
+      "probabilities": [
+        0.9189947247505188,
+        0.07591206580400467,
+        0.005093212239444256
+      ]
+    },
+    "1895": {
+      "reason": null,
+      "probabilities": [
+        0.0028672197367995977,
+        0.026837339624762535,
+        0.9702954888343811
+      ]
+    },
+    "1896": {
+      "reason": null,
+      "probabilities": [
+        0.023150870576500893,
+        0.3421209156513214,
+        0.6347281336784363
+      ],
+      "retained_prefix": "For the ghostly tale that begins but never returns: \"The Absenteeist\" is a masterpiece of absences and absolutions through its haunting sequences."
+    },
+    "1897": {
+      "reason": null,
+      "probabilities": [
+        0.003278963500633836,
+        0.025664374232292175,
+        0.9710566401481628
+      ],
+      "retained_prefix": "The score perfectly encapsulates the musicality of the story with lyrics that conjure rich atmospheres. The orchestration is exceptional, evoking emotions with ease that resonate with the characters."
+    },
+    "1899": {
+      "reason": null,
+      "probabilities": [
+        0.07322140038013458,
+        0.8704159259796143,
+        0.05636272579431534
+      ],
+      "retained_prefix": "In the heart of the capital’s secret society, where secrets are safe and forbidden, Dr."
+    },
+    "1900": {
+      "reason": null,
+      "probabilities": [
+        0.4425656497478485,
+        0.34342852234840393,
+        0.21400581300258636
+      ]
+    },
+    "1901": {
+      "reason": null,
+      "probabilities": [
+        0.007229671347886324,
+        0.4789564311504364,
+        0.5138139128684998
+      ],
+      "retained_prefix": "The film opens with a sleek, sleek ship navigating through a dense, eerie atmosphere. In the distance, a glowing light pierces through the clouds, hinting at more secrets to come."
+    },
+    "1902": {
+      "reason": null,
+      "probabilities": [
+        0.352419376373291,
+        0.6009157299995422,
+        0.04666490480303764
+      ]
+    },
+    "1904": {
+      "reason": null,
+      "probabilities": [
+        0.7925786375999451,
+        0.19883392751216888,
+        0.008587419986724854
+      ]
+    },
+    "1906": {
+      "reason": null,
+      "probabilities": [
+        0.14481399953365326,
+        0.8171651363372803,
+        0.038020819425582886
+      ]
+    },
+    "1907": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8336576819419861,
+        0.15709595382213593,
+        0.009246415458619595
+      ]
+    },
+    "1908": {
+      "reason": null,
+      "probabilities": [
+        0.9417682886123657,
+        0.05264679715037346,
+        0.005584870930761099
+      ],
+      "retained_prefix": "The production design in this war drama seems stiff, lackluster. It’s as if they’ve poured paint on everything instead of ink."
+    },
+    "1909": {
+      "reason": null,
+      "probabilities": [
+        0.004142443649470806,
+        0.08455811440944672,
+        0.911299467086792
+      ],
+      "retained_prefix": "In a vivid display of human connection, \"Friendship's Frame\" masterfully captures the essence of loyalty, love, and forgiveness through poignant scenes that illustrate the enduring bond forged by friends."
+    },
+    "1910": {
+      "reason": null,
+      "probabilities": [
+        0.8707822561264038,
+        0.12200599163770676,
+        0.007211789023131132
+      ]
+    },
+    "1911": {
+      "reason": null,
+      "probabilities": [
+        0.0023820516653358936,
+        0.04826214537024498,
+        0.9493558406829834
+      ]
+    },
+    "1912": {
+      "reason": null,
+      "probabilities": [
+        0.7018237113952637,
+        0.28399375081062317,
+        0.01418252196162939
+      ]
+    },
+    "1914": {
+      "reason": null,
+      "probabilities": [
+        0.8477962613105774,
+        0.14326854050159454,
+        0.00893531832844019
+      ]
+    },
+    "1916": {
+      "reason": null,
+      "probabilities": [
+        0.7535744309425354,
+        0.23601551353931427,
+        0.010410047136247158
+      ],
+      "retained_prefix": "The filmmakers decided every angle to build tension but decided too much away so their movie didn't feel complete."
+    },
+    "1917": {
+      "reason": null,
+      "probabilities": [
+        0.013424023054540157,
+        0.0971486046910286,
+        0.8894274234771729
+      ]
+    }
+  }
+}

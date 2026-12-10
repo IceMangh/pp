@@ -1,0 +1,475 @@
+{
+  "source_sha256": "82ebd1acc606cde49b64a60648bbb9a20a4a7f5152e6fa3e138c4307904d2dfa",
+  "scores": {
+    "963": {
+      "reason": "format"
+    },
+    "976": {
+      "reason": "format"
+    },
+    "977": {
+      "reason": "length"
+    },
+    "985": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "991": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "993": {
+      "reason": "length"
+    },
+    "999": {
+      "reason": "length"
+    },
+    "1003": {
+      "reason": "format"
+    },
+    "1006": {
+      "reason": "format"
+    },
+    "1007": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1015": {
+      "reason": "format"
+    },
+    "1019": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1020": {
+      "reason": "format"
+    },
+    "1021": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "960": {
+      "reason": null,
+      "probabilities": [
+        0.9012327790260315,
+        0.09284356236457825,
+        0.0059236446395516396
+      ],
+      "retained_prefix": "In a flick that veers into over-the-top violence and spectacle, \"Blackout\" fails to stir the depths of humanity it ought to."
+    },
+    "961": {
+      "reason": null,
+      "probabilities": [
+        0.004370767157524824,
+        0.037025514990091324,
+        0.9586037397384644
+      ]
+    },
+    "962": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0057637374848127365,
+        0.04277678206562996,
+        0.9514594674110413
+      ],
+      "retained_prefix": "The protagonist's expression was stark contrasted with that of the others, conveying a powerful narrative. The makeup artistry was superb, elevating visual storytelling into a cinematic masterpiece."
+    },
+    "964": {
+      "reason": null,
+      "probabilities": [
+        0.03594827279448509,
+        0.6407157182693481,
+        0.32333603501319885
+      ],
+      "retained_prefix": "In spite of his extensive experience on both Westerns and period dramas, the director's choice seems to have been inattentive to the genre's nuances."
+    },
+    "965": {
+      "reason": null,
+      "probabilities": [
+        0.010025295428931713,
+        0.358275830745697,
+        0.6316989064216614
+      ],
+      "retained_prefix": "As the scene transitions with crisp cuts, you find yourself stepping into a world of storytelling where precision and subtlety rule supreme."
+    },
+    "966": {
+      "reason": null,
+      "probabilities": [
+        0.4766082763671875,
+        0.42472681403160095,
+        0.09866480529308319
+      ]
+    },
+    "967": {
+      "reason": null,
+      "probabilities": [
+        0.017688436433672905,
+        0.8700291514396667,
+        0.11228235810995102
+      ]
+    },
+    "968": {
+      "reason": null,
+      "probabilities": [
+        0.47878414392471313,
+        0.5054109692573547,
+        0.015804952010512352
+      ],
+      "retained_prefix": "Characters' chemistry might have been a bit flake-y. Their dialogue sometimes felt like a mishmash of different accents and quirks."
+    },
+    "969": {
+      "reason": null,
+      "probabilities": [
+        0.007881347090005875,
+        0.706246018409729,
+        0.28587254881858826
+      ]
+    },
+    "970": {
+      "reason": null,
+      "probabilities": [
+        0.43321651220321655,
+        0.5440173745155334,
+        0.02276613563299179
+      ],
+      "retained_prefix": "In the eerie cinematography, the sparse dialogue rarely leaves the audience guessing what is supposed to be said."
+    },
+    "971": {
+      "reason": null,
+      "probabilities": [
+        0.007863030768930912,
+        0.37143605947494507,
+        0.6207008957862854
+      ]
+    },
+    "972": {
+      "reason": null,
+      "probabilities": [
+        0.873649537563324,
+        0.11616095900535583,
+        0.010189504362642765
+      ],
+      "retained_prefix": "The character's heart's ache was plain to see; she'd lost her husband, and the loss has only become more gnawing with each passing moment."
+    },
+    "973": {
+      "reason": null,
+      "probabilities": [
+        0.010201302357017994,
+        0.12605488300323486,
+        0.863743782043457
+      ],
+      "retained_prefix": "The townsfolk are friendly and kind, always ready to help neighbors in need. When the old cowboy moves in, his sharp tongue always surprises everyone around him without making them embarrassed."
+    },
+    "974": {
+      "reason": null,
+      "probabilities": [
+        0.3292236030101776,
+        0.5172203779220581,
+        0.15355601906776428
+      ],
+      "retained_prefix": "In the sweltering sunlit stadium, where no one could have dreamed of finding entertainment, the stark contrast between grand architectural marvels and brutal realities presented a somber tableau."
+    },
+    "975": {
+      "reason": null,
+      "probabilities": [
+        0.00875440239906311,
+        0.01939694583415985,
+        0.9718486666679382
+      ]
+    },
+    "978": {
+      "reason": null,
+      "probabilities": [
+        0.8730049133300781,
+        0.12106121331453323,
+        0.005933899432420731
+      ],
+      "retained_prefix": "The dialogue lacked depth and cohesion, mirroring a palpable disparity of emotion, mirroring a palpable disparity of character presence."
+    },
+    "979": {
+      "reason": null,
+      "probabilities": [
+        0.004877543076872826,
+        0.19190117716789246,
+        0.8032212853431702
+      ],
+      "retained_prefix": "In a breathtakingly cinematic beginning, The Future Diner takes viewers on an immersive journey through a futuristic metropolis, where the lines between real life and digital are blurred."
+    },
+    "980": {
+      "reason": null,
+      "probabilities": [
+        0.9268878102302551,
+        0.06815767288208008,
+        0.00495452294126153
+      ]
+    },
+    "981": {
+      "reason": null,
+      "probabilities": [
+        0.0018855133093893528,
+        0.05036318674683571,
+        0.9477512836456299
+      ],
+      "retained_prefix": "In today's bustling city, we find a cinematic oasis; the road movie \"Pathetic Pictures\" offers a refreshing and engaging pace with its well-crafted narrative."
+    },
+    "982": {
+      "reason": null,
+      "probabilities": [
+        0.7774494886398315,
+        0.20158562064170837,
+        0.02096487209200859
+      ],
+      "retained_prefix": "The visual effects are a testament to advanced CGI, but with no humor, it misses its mark on pacing, leading viewers straight to the emotional core."
+    },
+    "983": {
+      "reason": null,
+      "probabilities": [
+        0.005191916599869728,
+        0.10145868360996246,
+        0.8933494091033936
+      ],
+      "retained_prefix": "The chemistry between Mia and Kai is palpable – each one’s vulnerability making the other feel understood, and their shared struggles resonate with each character's heart."
+    },
+    "984": {
+      "reason": null,
+      "probabilities": [
+        0.6249960064888,
+        0.3522211015224457,
+        0.022782810032367706
+      ],
+      "retained_prefix": "After the mystery starts unraveling, the detective is led down a treacherous alley with every twist and turn leading to more confusion than joy."
+    },
+    "986": {
+      "reason": null,
+      "probabilities": [
+        0.8251850008964539,
+        0.1598132699728012,
+        0.015001816675066948
+      ]
+    },
+    "987": {
+      "reason": null,
+      "probabilities": [
+        0.012297134846448898,
+        0.29140904545783997,
+        0.6962938904762268
+      ],
+      "retained_prefix": "Director of \"No Mercy: A Documentary\" doesn't shy away from exploring dark and twisted themes through this visually striking and emotionally resonant film."
+    },
+    "988": {
+      "reason": null,
+      "probabilities": [
+        0.9064152836799622,
+        0.087432362139225,
+        0.006152315065264702
+      ]
+    },
+    "989": {
+      "reason": null,
+      "probabilities": [
+        0.06399732083082199,
+        0.3696053922176361,
+        0.5663973093032837
+      ]
+    },
+    "990": {
+      "reason": null,
+      "probabilities": [
+        0.8579130172729492,
+        0.13367758691310883,
+        0.008409472182393074
+      ]
+    },
+    "992": {
+      "reason": null,
+      "probabilities": [
+        0.9258714914321899,
+        0.06848140805959702,
+        0.005647046957165003
+      ],
+      "retained_prefix": "Diversity of casting, pacing struggles, and lackluster direction ultimately make this cinematic experience disappointing. The cinematographic style lacks cohesion, resulting in disjointed visuals that detract from the narrative."
+    },
+    "994": {
+      "reason": null,
+      "probabilities": [
+        0.8973261713981628,
+        0.09617049247026443,
+        0.006503275129944086
+      ],
+      "retained_prefix": "Despite their optimistic opening statement, the characters found their storyline lacking in this movie. Their dialogue veered into nonsensical and illogical language, which significantly detracted from the overall narrative."
+    },
+    "995": {
+      "reason": null,
+      "probabilities": [
+        0.00213793246075511,
+        0.14967648684978485,
+        0.8481855988502502
+      ],
+      "retained_prefix": "In \"The Inkling,\" Jon Hamm plays a high school senior who channels his childhood dreams into adulthood with remarkable grace, leading to a transformative journey that parodies the dynamics of adolescence."
+    },
+    "996": {
+      "reason": null,
+      "probabilities": [
+        0.8077220916748047,
+        0.17690087854862213,
+        0.015377123840153217
+      ],
+      "retained_prefix": "Director has strayed into absurd territory. Flicker flickers, but the musical charm hasn't held up against time's relentless dance."
+    },
+    "997": {
+      "reason": null,
+      "probabilities": [
+        0.0025351769290864468,
+        0.014500882476568222,
+        0.9829639196395874
+      ],
+      "retained_prefix": "A seamless, exhilarating ride through rural beauty. Perfect blend of adventure and relaxation!"
+    },
+    "998": {
+      "reason": null,
+      "probabilities": [
+        0.9194644689559937,
+        0.07546958327293396,
+        0.0050660353153944016
+      ]
+    },
+    "1000": {
+      "reason": null,
+      "probabilities": [
+        0.033555712550878525,
+        0.1869433969259262,
+        0.7795009016990662
+      ]
+    },
+    "1001": {
+      "reason": null,
+      "probabilities": [
+        0.006179059389978647,
+        0.11382715404033661,
+        0.8799937963485718
+      ]
+    },
+    "1002": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.004464454483240843,
+        0.05483686923980713,
+        0.9406986832618713
+      ]
+    },
+    "1004": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.015336142852902412,
+        0.11516272276639938,
+        0.8695011734962463
+      ]
+    },
+    "1005": {
+      "reason": null,
+      "probabilities": [
+        0.07149896025657654,
+        0.7725703120231628,
+        0.15593074262142181
+      ]
+    },
+    "1008": {
+      "reason": null,
+      "probabilities": [
+        0.8699332475662231,
+        0.12100458890199661,
+        0.009062197990715504
+      ]
+    },
+    "1009": {
+      "reason": null,
+      "probabilities": [
+        0.003088180208578706,
+        0.039672672748565674,
+        0.9572390913963318
+      ]
+    },
+    "1010": {
+      "reason": null,
+      "probabilities": [
+        0.935875415802002,
+        0.05856648087501526,
+        0.00555800786241889
+      ],
+      "retained_prefix": "The soundtrack of the latest sports film was nothing short of eerie and unmitigated negativity. Every note felt as if it had been written by someone with a delusion of control."
+    },
+    "1011": {
+      "reason": null,
+      "probabilities": [
+        0.0025926523376256227,
+        0.03271851688623428,
+        0.9646888375282288
+      ],
+      "retained_prefix": "The dialogue between Clint Eastwood and Jane Fonda was unbridled, their chemistry electrifying each other's performances with pure passion and depth."
+    },
+    "1012": {
+      "reason": null,
+      "probabilities": [
+        0.8119128942489624,
+        0.1743500530719757,
+        0.013737041503190994
+      ],
+      "retained_prefix": "On this unconventional animated film, the script, though well written, can be frustratingly repetitious, making dialogue-driven pacing less effective."
+    },
+    "1013": {
+      "reason": null,
+      "probabilities": [
+        0.48126137256622314,
+        0.4015747904777527,
+        0.11716386675834656
+      ]
+    },
+    "1014": {
+      "reason": null,
+      "probabilities": [
+        0.8994610905647278,
+        0.09336435794830322,
+        0.007174631115049124
+      ]
+    },
+    "1016": {
+      "reason": null,
+      "probabilities": [
+        0.877191960811615,
+        0.11605970561504364,
+        0.006748334039002657
+      ]
+    },
+    "1017": {
+      "reason": null,
+      "probabilities": [
+        0.003562171943485737,
+        0.04757469519972801,
+        0.94886314868927
+      ],
+      "retained_prefix": "Every twist delivers a new revelation. It's like a cosmic story exploring depth. No linear narrative to follow; every episode is a journey. Enjoy every layer of narrative exploration as they unfold."
+    },
+    "1018": {
+      "reason": null,
+      "probabilities": [
+        0.7433943748474121,
+        0.2328956574201584,
+        0.023709936067461967
+      ],
+      "retained_prefix": "The football field was so dimly lit it was hard to even see our shoes, let alone watch it happen."
+    },
+    "1022": {
+      "reason": null,
+      "probabilities": [
+        0.9146289229393005,
+        0.07988935708999634,
+        0.005481744650751352
+      ],
+      "retained_prefix": "The movie's plot lacked depth, straying into fanciful territory, detracting from characters' development. Unflattering cinematography added to a gritty atmosphere, ultimately undermining storylines."
+    },
+    "1023": {
+      "reason": null,
+      "probabilities": [
+        0.003008471103385091,
+        0.06816541403532028,
+        0.9288261532783508
+      ],
+      "retained_prefix": "Friends by Ewan MacColl is a profound and heartfelt portrayal of loyalty and friendship, beautifully illustrating the unwavering bond between John Burtwood and his dog, Charlie."
+    }
+  }
+}

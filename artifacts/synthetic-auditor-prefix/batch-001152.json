@@ -1,0 +1,452 @@
+{
+  "source_sha256": "233c88b2ddf61d14f2b6cc169586bbbd33f014afd73948dbece642bda67ed6f1",
+  "scores": {
+    "1159": {
+      "reason": "format"
+    },
+    "1163": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1166": {
+      "reason": "length"
+    },
+    "1175": {
+      "reason": "meta"
+    },
+    "1176": {
+      "reason": "format"
+    },
+    "1177": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1180": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1184": {
+      "reason": "meta"
+    },
+    "1187": {
+      "reason": "format"
+    },
+    "1195": {
+      "reason": "meta"
+    },
+    "1200": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1203": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1205": {
+      "reason": "length"
+    },
+    "1206": {
+      "reason": "meta"
+    },
+    "1207": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1209": {
+      "reason": "format"
+    },
+    "1215": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1152": {
+      "reason": null,
+      "probabilities": [
+        0.855652928352356,
+        0.13716739416122437,
+        0.007179652340710163
+      ]
+    },
+    "1153": {
+      "reason": null,
+      "probabilities": [
+        0.007291372865438461,
+        0.23314712941646576,
+        0.7595615386962891
+      ]
+    },
+    "1154": {
+      "reason": null,
+      "probabilities": [
+        0.4844881296157837,
+        0.4879896342754364,
+        0.027522262185811996
+      ],
+      "retained_prefix": "Silence echoes through the deserted streets, no sound except for the distant roar of thunder. The soldiers sit tense, their faces frozen with stoic determination."
+    },
+    "1155": {
+      "reason": null,
+      "probabilities": [
+        0.04479888454079628,
+        0.4458297789096832,
+        0.5093713402748108
+      ],
+      "retained_prefix": "In a captivating, silent scene, the film's cinematography captures the harsh, unforgiving landscape with eerie clarity."
+    },
+    "1156": {
+      "reason": null,
+      "probabilities": [
+        0.8057856559753418,
+        0.1841195970773697,
+        0.010094750672578812
+      ]
+    },
+    "1157": {
+      "reason": null,
+      "probabilities": [
+        0.002909235656261444,
+        0.06400779634714127,
+        0.9330829381942749
+      ],
+      "retained_prefix": "In light of the intriguing premise, the plot is both riveting and complex, with twists that keep audiences guessing."
+    },
+    "1158": {
+      "reason": null,
+      "probabilities": [
+        0.8298802375793457,
+        0.16104963421821594,
+        0.009070180356502533
+      ]
+    },
+    "1160": {
+      "reason": null,
+      "probabilities": [
+        0.8304408192634583,
+        0.15704017877578735,
+        0.012519057840108871
+      ]
+    },
+    "1161": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.9039705395698547,
+        0.08764054626226425,
+        0.008388952352106571
+      ],
+      "retained_prefix": "Inevitably, these criminals must go to great lengths to make a good movie."
+    },
+    "1162": {
+      "reason": null,
+      "probabilities": [
+        0.028963962569832802,
+        0.22791527211666107,
+        0.7431208491325378
+      ],
+      "retained_prefix": "In this recent sports extravaganza, the opening was nothing short of deceptive. The dynamic display of agility was clearly staged, but the true nature of the team showcased it all beautifully."
+    },
+    "1164": {
+      "reason": null,
+      "probabilities": [
+        0.8911287784576416,
+        0.10324881970882416,
+        0.005622326396405697
+      ],
+      "retained_prefix": "Director's choice often leads to misinterpretation. The film fails to capture the essence of the crime. Its pacing seems rushed, making it more of a spectacle than entertainment."
+    },
+    "1165": {
+      "reason": null,
+      "probabilities": [
+        0.01280177477747202,
+        0.49937742948532104,
+        0.4878208041191101
+      ]
+    },
+    "1167": {
+      "reason": null,
+      "probabilities": [
+        0.003968305420130491,
+        0.033990632742643356,
+        0.9620410203933716
+      ],
+      "retained_prefix": "In a breathtaking display of vision and cinematic craftsmanship, the director masterfully deftly weaves the narrative tale with a breathtaking blend of cinematic flair and visual spectacle."
+    },
+    "1168": {
+      "reason": null,
+      "probabilities": [
+        0.4083734452724457,
+        0.5752094388008118,
+        0.016417115926742554
+      ]
+    },
+    "1169": {
+      "reason": null,
+      "probabilities": [
+        0.018787218257784843,
+        0.16459740698337555,
+        0.8166154026985168
+      ]
+    },
+    "1170": {
+      "reason": null,
+      "probabilities": [
+        0.8113190531730652,
+        0.177036315202713,
+        0.01164466142654419
+      ]
+    },
+    "1171": {
+      "reason": null,
+      "probabilities": [
+        0.003544181352481246,
+        0.20848354697227478,
+        0.7879722714424133
+      ],
+      "retained_prefix": "Cinematic intrigue awaits in \"Not in a Long Time.\" A mesmerizing tale of spectral encounters sets the stage, bringing the audience in deep into the night."
+    },
+    "1172": {
+      "reason": null,
+      "probabilities": [
+        0.7551625370979309,
+        0.23128262162208557,
+        0.013554866425693035
+      ]
+    },
+    "1173": {
+      "reason": null,
+      "probabilities": [
+        0.0025031256955116987,
+        0.010236863046884537,
+        0.9872599840164185
+      ]
+    },
+    "1174": {
+      "reason": null,
+      "probabilities": [
+        0.4934399127960205,
+        0.4440315067768097,
+        0.06252855807542801
+      ],
+      "retained_prefix": "The production design of this movie pays homage to the iconic set style of \"A Game of Thrones,\" yet fails to replicate its distinctive visual impact."
+    },
+    "1178": {
+      "reason": null,
+      "probabilities": [
+        0.8824157118797302,
+        0.11024462431669235,
+        0.007339689414948225
+      ]
+    },
+    "1179": {
+      "reason": null,
+      "probabilities": [
+        0.008361274376511574,
+        0.25125014781951904,
+        0.7403885722160339
+      ]
+    },
+    "1181": {
+      "reason": null,
+      "probabilities": [
+        0.004213206935673952,
+        0.07601140439510345,
+        0.9197753667831421
+      ]
+    },
+    "1182": {
+      "reason": null,
+      "probabilities": [
+        0.6797696948051453,
+        0.3051447868347168,
+        0.015085556544363499
+      ]
+    },
+    "1183": {
+      "reason": null,
+      "probabilities": [
+        0.005173811689019203,
+        0.01818806305527687,
+        0.9766381978988647
+      ],
+      "retained_prefix": "With careful editing and a stunning production, this documentary film is an exceptional example of cinematic excellence—a testament to its creators' unparalleled skill and dedication."
+    },
+    "1185": {
+      "reason": null,
+      "probabilities": [
+        0.003595338435843587,
+        0.026862654834985733,
+        0.9695419669151306
+      ]
+    },
+    "1186": {
+      "reason": null,
+      "probabilities": [
+        0.8297982215881348,
+        0.154634490609169,
+        0.015567309223115444
+      ]
+    },
+    "1188": {
+      "reason": null,
+      "probabilities": [
+        0.2209404855966568,
+        0.7428727746009827,
+        0.03618670627474785
+      ],
+      "retained_prefix": "Detective Detective Tommy Hawkins' friendship with his sidekick, the eccentric, high-society widow Alice, is shown as a flaw, though he respects her opinions."
+    },
+    "1189": {
+      "reason": null,
+      "probabilities": [
+        0.7634578943252563,
+        0.21721234917640686,
+        0.019329793751239777
+      ]
+    },
+    "1190": {
+      "reason": null,
+      "probabilities": [
+        0.8456360101699829,
+        0.14337624609470367,
+        0.010987755842506886
+      ],
+      "retained_prefix": "The character's loss was palpable, leaving viewers in a state of grief. As they walked through the fields, their resolve hardened, but so did the weight of their despair."
+    },
+    "1191": {
+      "reason": null,
+      "probabilities": [
+        0.006106735207140446,
+        0.07694631814956665,
+        0.9169468879699707
+      ],
+      "retained_prefix": "With its unflinching portrayal of teenage heartache and growth, the film 'Burning Train' delivers a powerful testament to the power of genuine human connection."
+    },
+    "1192": {
+      "reason": null,
+      "probabilities": [
+        0.9382191300392151,
+        0.0571872815489769,
+        0.004593590274453163
+      ],
+      "retained_prefix": "Listen to that unsettling music. It seems to distort reality and leave me feeling uneasy. The dialogue feels forced and unconvincing. The characters' interactions are disjointed and poorly developed."
+    },
+    "1193": {
+      "reason": null,
+      "probabilities": [
+        0.044089049100875854,
+        0.5351549983024597,
+        0.42075595259666443
+      ],
+      "retained_prefix": "Two mischievous misfits must reunite after their chaotic past. Despite their bickering personalities, they become instant family."
+    },
+    "1194": {
+      "reason": null,
+      "probabilities": [
+        0.6416782140731812,
+        0.3346526622772217,
+        0.023669106885790825
+      ]
+    },
+    "1196": {
+      "reason": null,
+      "probabilities": [
+        0.754240870475769,
+        0.2318160980939865,
+        0.013943093828856945
+      ]
+    },
+    "1197": {
+      "reason": null,
+      "probabilities": [
+        0.004868531133979559,
+        0.02889813669025898,
+        0.9662333726882935
+      ],
+      "retained_prefix": "The cinematography of this film is visually stunning, capturing each frame with a precision that leaves viewers feeling deeply invested in the story's twists and turns."
+    },
+    "1198": {
+      "reason": null,
+      "probabilities": [
+        0.8861862421035767,
+        0.1061253622174263,
+        0.007688346318900585
+      ]
+    },
+    "1199": {
+      "reason": null,
+      "probabilities": [
+        0.37788307666778564,
+        0.5013001561164856,
+        0.12081684917211533
+      ]
+    },
+    "1201": {
+      "reason": null,
+      "probabilities": [
+        0.0041277664713561535,
+        0.05214811861515045,
+        0.9437240958213806
+      ]
+    },
+    "1202": {
+      "reason": null,
+      "probabilities": [
+        0.7509106397628784,
+        0.24145092070102692,
+        0.007638440001755953
+      ],
+      "retained_prefix": "Did the script fail at its big reveal? I wonder if the comic timing was just not quite right in bringing home the fight."
+    },
+    "1204": {
+      "reason": null,
+      "probabilities": [
+        0.7367895245552063,
+        0.2390008270740509,
+        0.024209726601839066
+      ]
+    },
+    "1208": {
+      "reason": null,
+      "probabilities": [
+        0.658736526966095,
+        0.32370108366012573,
+        0.01756235398352146
+      ]
+    },
+    "1210": {
+      "reason": null,
+      "probabilities": [
+        0.9255912899971008,
+        0.06885624676942825,
+        0.005552466958761215
+      ]
+    },
+    "1211": {
+      "reason": null,
+      "probabilities": [
+        0.09844936430454254,
+        0.2947443425655365,
+        0.6068062782287598
+      ]
+    },
+    "1212": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.00703201349824667,
+        0.14071033895015717,
+        0.8522576093673706
+      ],
+      "retained_prefix": "The soundtrack seemed to breathe life into the characters' dialogue—each track became an allegory, evoking unique emotions rather than mere repetition."
+    },
+    "1213": {
+      "reason": null,
+      "probabilities": [
+        0.03543410822749138,
+        0.8378971219062805,
+        0.12666873633861542
+      ],
+      "retained_prefix": "The young protagonist, Emily, effortlessly draws on her childhood trauma to navigate through the haunted house during her summer trip."
+    },
+    "1214": {
+      "reason": null,
+      "probabilities": [
+        0.5294103622436523,
+        0.4189976155757904,
+        0.05159199982881546
+      ],
+      "retained_prefix": "While cinematography played a crucial role in enhancing the mood of a romantic comedy scene, it seemed to lose its authenticity when paired with plot elements that felt flat and unoriginal."
+    }
+  }
+}

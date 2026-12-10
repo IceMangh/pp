@@ -1,0 +1,520 @@
+{
+  "source_sha256": "d5f2b43f181a18ba8176c98d5e50ade58af4fcafa3dbf556798c332627eea44d",
+  "scores": {
+    "1736": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1737": {
+      "reason": "format"
+    },
+    "1761": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1780": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1785": {
+      "reason": "format"
+    },
+    "1728": {
+      "reason": null,
+      "probabilities": [
+        0.5916449427604675,
+        0.37890416383743286,
+        0.0294509157538414
+      ],
+      "retained_prefix": "Despite the director's flair for visual effect, the movie’s storytelling often felt out of place within its genre."
+    },
+    "1729": {
+      "reason": null,
+      "probabilities": [
+        0.06606344878673553,
+        0.499225378036499,
+        0.43471118807792664
+      ]
+    },
+    "1730": {
+      "reason": null,
+      "probabilities": [
+        0.9028649926185608,
+        0.090682752430439,
+        0.00645231269299984
+      ]
+    },
+    "1731": {
+      "reason": null,
+      "probabilities": [
+        0.442875474691391,
+        0.5280911326408386,
+        0.029033470898866653
+      ]
+    },
+    "1732": {
+      "reason": null,
+      "probabilities": [
+        0.5496538281440735,
+        0.41611161828041077,
+        0.03423454612493515
+      ]
+    },
+    "1733": {
+      "reason": null,
+      "probabilities": [
+        0.009249419905245304,
+        0.179253950715065,
+        0.8114966750144958
+      ],
+      "retained_prefix": "The bond that runs through our cast is palpable, weaving through dialogue like a fine web woven with threads of truth, love, and sometimes, misunderstandings."
+    },
+    "1734": {
+      "reason": null,
+      "probabilities": [
+        0.8973706960678101,
+        0.09809272736310959,
+        0.004536602646112442
+      ]
+    },
+    "1735": {
+      "reason": null,
+      "probabilities": [
+        0.004398624412715435,
+        0.08358914405107498,
+        0.9120122194290161
+      ]
+    },
+    "1738": {
+      "reason": null,
+      "probabilities": [
+        0.6629391312599182,
+        0.3187381625175476,
+        0.018322734162211418
+      ]
+    },
+    "1739": {
+      "reason": null,
+      "probabilities": [
+        0.0025562525261193514,
+        0.021099023520946503,
+        0.9763447046279907
+      ]
+    },
+    "1740": {
+      "reason": null,
+      "probabilities": [
+        0.9065070748329163,
+        0.08785960078239441,
+        0.005633283406496048
+      ],
+      "retained_prefix": "The opening scene was drab and unengaging, focusing solely on the protagonist's awkward introduction. The lack of character development left much to be desired, despite the familiar plot setup."
+    },
+    "1741": {
+      "reason": null,
+      "probabilities": [
+        0.002662943908944726,
+        0.14116936922073364,
+        0.856167733669281
+      ],
+      "retained_prefix": "Friendship blossoms as the characters embrace new friendships along the way."
+    },
+    "1742": {
+      "reason": null,
+      "probabilities": [
+        0.6003722548484802,
+        0.38563084602355957,
+        0.013996916823089123
+      ]
+    },
+    "1743": {
+      "reason": null,
+      "probabilities": [
+        0.006637400947511196,
+        0.04381114989519119,
+        0.9495514631271362
+      ]
+    },
+    "1744": {
+      "reason": null,
+      "probabilities": [
+        0.8773520588874817,
+        0.11481477320194244,
+        0.00783318467438221
+      ]
+    },
+    "1745": {
+      "reason": null,
+      "probabilities": [
+        0.0032915505580604076,
+        0.07110007107257843,
+        0.9256083369255066
+      ],
+      "retained_prefix": "In this film, the cinematography captures the essence of love with its deep, luminous hues - the camera's gracefully capturing the delicate tides of emotion between lovers."
+    },
+    "1746": {
+      "reason": null,
+      "probabilities": [
+        0.7301881313323975,
+        0.24591034650802612,
+        0.023901520296931267
+      ]
+    },
+    "1747": {
+      "reason": null,
+      "probabilities": [
+        0.0038966925349086523,
+        0.30256932973861694,
+        0.6935339570045471
+      ],
+      "retained_prefix": "Innovative coming-of-age story highlights character growth & camaraderie as sisters navigate adolescence together, showcasing depth of friendship & self-discovery themes."
+    },
+    "1748": {
+      "reason": null,
+      "probabilities": [
+        0.8351456522941589,
+        0.14675408601760864,
+        0.018100259825587273
+      ]
+    },
+    "1749": {
+      "reason": null,
+      "probabilities": [
+        0.0024009449407458305,
+        0.050337713211774826,
+        0.9472613334655762
+      ],
+      "retained_prefix": "Seamlessly crafted animation celebrates diversity & inclusivity, showcasing diverse stories that reflect all individuals, overcoming obstacles & embracing unity."
+    },
+    "1750": {
+      "reason": null,
+      "probabilities": [
+        0.8633282780647278,
+        0.12346760183572769,
+        0.01320408470928669
+      ]
+    },
+    "1751": {
+      "reason": null,
+      "probabilities": [
+        0.25040581822395325,
+        0.6642298102378845,
+        0.08536438643932343
+      ]
+    },
+    "1752": {
+      "reason": null,
+      "probabilities": [
+        0.9392025470733643,
+        0.05592916160821915,
+        0.004868284333497286
+      ],
+      "retained_prefix": "Its pacing is... not ideal. The plot feels rushed without a clear thread. The jokes are so static their impact is questionable."
+    },
+    "1753": {
+      "reason": null,
+      "probabilities": [
+        0.0027080983854830265,
+        0.13905365765094757,
+        0.8582382798194885
+      ],
+      "retained_prefix": "In this film, the dynamic duo navigates intricate, riveting scenes as they interact with diverse characters through engaging, often subtle dialogue."
+    },
+    "1754": {
+      "reason": null,
+      "probabilities": [
+        0.6673272252082825,
+        0.17457596957683563,
+        0.1580967754125595
+      ],
+      "retained_prefix": "She's too good -- she doesn't need to cut it with this film, that much is clear. This isn't just bad -- this is terrible. The character arc is a complete joke."
+    },
+    "1755": {
+      "reason": null,
+      "probabilities": [
+        0.030558817088603973,
+        0.21561689674854279,
+        0.7538242936134338
+      ],
+      "retained_prefix": "In this carefully constructed war drama, every shot is meticulously executed, capturing every nuance with impeccable precision."
+    },
+    "1756": {
+      "reason": null,
+      "probabilities": [
+        0.8351003527641296,
+        0.15714715421199799,
+        0.007752520032227039
+      ]
+    },
+    "1757": {
+      "reason": null,
+      "probabilities": [
+        0.022839143872261047,
+        0.1379321813583374,
+        0.839228630065918
+      ]
+    },
+    "1758": {
+      "reason": null,
+      "probabilities": [
+        0.8561326861381531,
+        0.1341305375099182,
+        0.009736771695315838
+      ],
+      "retained_prefix": "Despite its epic scale, this depiction feels rushed and disjointed, lacking depth despite the extensive storyline."
+    },
+    "1759": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.9132564067840576,
+        0.08109572529792786,
+        0.005647837650030851
+      ],
+      "retained_prefix": "The movie’s editing was lacking. It seemed like the director wasn’t upholding a consistent pace or maintaining continuity between scenes. No wonder the plot felt disjointed and the action lacked cohesion."
+    },
+    "1760": {
+      "reason": null,
+      "probabilities": [
+        0.27164414525032043,
+        0.5992334485054016,
+        0.12912240624427795
+      ],
+      "retained_prefix": "The car whirled rapidly, its sleek metallic form weaving through the thick fog, making the road resemble a desolate battlefield as if it had been scrubbed clean."
+    },
+    "1762": {
+      "reason": null,
+      "probabilities": [
+        0.9024362564086914,
+        0.09062568843364716,
+        0.006938047241419554
+      ]
+    },
+    "1763": {
+      "reason": null,
+      "probabilities": [
+        0.00300715328194201,
+        0.018810363486409187,
+        0.9781824350357056
+      ]
+    },
+    "1764": {
+      "reason": null,
+      "probabilities": [
+        0.9063109159469604,
+        0.08734574913978577,
+        0.0063434187322855
+      ]
+    },
+    "1765": {
+      "reason": null,
+      "probabilities": [
+        0.0030159985180944204,
+        0.0490487739443779,
+        0.9479352831840515
+      ],
+      "retained_prefix": "One innovative journey unfolds as viewers encounter a kaleidoscope of life through the lens of this remarkable documentary."
+    },
+    "1766": {
+      "reason": null,
+      "probabilities": [
+        0.8950645923614502,
+        0.09893608093261719,
+        0.005999329965561628
+      ],
+      "retained_prefix": "The structure was lacking. The dialogue lacked depth and pace, even more so when viewed through the lens of the camera's eyes, resulting in disjointed commentary."
+    },
+    "1767": {
+      "reason": null,
+      "probabilities": [
+        0.01261918619275093,
+        0.11712270230054855,
+        0.8702581524848938
+      ]
+    },
+    "1768": {
+      "reason": null,
+      "probabilities": [
+        0.893048882484436,
+        0.09931948035955429,
+        0.007631660904735327
+      ]
+    },
+    "1769": {
+      "reason": null,
+      "probabilities": [
+        0.0038845634553581476,
+        0.038381561636924744,
+        0.9577338695526123
+      ],
+      "retained_prefix": "When the cinematic spirit breathes, it turns out to be quite refreshing, leaving viewers with a lingering sense that art truly lives."
+    },
+    "1770": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0035728553775697947,
+        0.030805794522166252,
+        0.9656214118003845
+      ]
+    },
+    "1771": {
+      "reason": null,
+      "probabilities": [
+        0.0029348062817007303,
+        0.022296179085969925,
+        0.9747690558433533
+      ]
+    },
+    "1772": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.021949727088212967,
+        0.1116279736161232,
+        0.8664222955703735
+      ]
+    },
+    "1773": {
+      "reason": null,
+      "probabilities": [
+        0.005523830186575651,
+        0.08091291040182114,
+        0.9135632514953613
+      ]
+    },
+    "1774": {
+      "reason": null,
+      "probabilities": [
+        0.8124365210533142,
+        0.17358183860778809,
+        0.013981676660478115
+      ],
+      "retained_prefix": "There's no point in telling you stories; movies are only meant to entertain instead."
+    },
+    "1775": {
+      "reason": null,
+      "probabilities": [
+        0.006347364280372858,
+        0.019057733938097954,
+        0.9745948910713196
+      ],
+      "retained_prefix": "The comic timing was incredible! Even when it faltered, the plot continued, delivering a gripping ride every time. The music complemented beautifully; it never bore even when it clashed with scenes."
+    },
+    "1776": {
+      "reason": null,
+      "probabilities": [
+        0.8379289507865906,
+        0.15011511743068695,
+        0.011955874040722847
+      ],
+      "retained_prefix": "In the grim landscape of war drama, director's hands tremble as tense, reflective scenes play out, each frame like a silent chorus. Even the most poignant scenes evoke more violence than resolution."
+    },
+    "1777": {
+      "reason": null,
+      "probabilities": [
+        0.009949512779712677,
+        0.047702606767416,
+        0.9423478245735168
+      ],
+      "retained_prefix": "A delightful, slightly corny tale of mischief and misadventures, like a well-crafted joke. I think it balances humor with genuine affection, like how a family reunion feels."
+    },
+    "1778": {
+      "reason": null,
+      "probabilities": [
+        0.34194159507751465,
+        0.5806659460067749,
+        0.07739244401454926
+      ]
+    },
+    "1779": {
+      "reason": null,
+      "probabilities": [
+        0.009395329281687737,
+        0.48372629284858704,
+        0.5068783164024353
+      ],
+      "retained_prefix": "In the novel's heart, friendship is not merely a compass, but a guiding stone beneath the tree that stirs the sea of dreams."
+    },
+    "1781": {
+      "reason": null,
+      "probabilities": [
+        0.010168761946260929,
+        0.14621932804584503,
+        0.8436119556427002
+      ],
+      "retained_prefix": "In a world where songs could speak and dance, \"The Tempest\" transports audiences with its whimsical journey that few ever quite see through the grandeur of its magic."
+    },
+    "1782": {
+      "reason": null,
+      "probabilities": [
+        0.8159420490264893,
+        0.171347513794899,
+        0.012710465118288994
+      ]
+    },
+    "1783": {
+      "reason": null,
+      "probabilities": [
+        0.3484077453613281,
+        0.4706641733646393,
+        0.18092802166938782
+      ],
+      "retained_prefix": "Grief takes such a profound toll that even memories can only last a fleeting moment; here, this emotional pain is portrayed with nuanced grace and poignancy."
+    },
+    "1784": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.009204029105603695,
+        0.18825124204158783,
+        0.8025447130203247
+      ],
+      "retained_prefix": "In this novel-styled film, friendship blossoms more like it did in reality than it should."
+    },
+    "1786": {
+      "reason": null,
+      "probabilities": [
+        0.8295285105705261,
+        0.16056588292121887,
+        0.009905552491545677
+      ],
+      "retained_prefix": "The set was far too utilitarian for the genre, lacking the emotional depth that should characterize a historically accurate Western."
+    },
+    "1787": {
+      "reason": null,
+      "probabilities": [
+        0.1277405023574829,
+        0.826346755027771,
+        0.04591275006532669
+      ]
+    },
+    "1788": {
+      "reason": null,
+      "probabilities": [
+        0.011562911793589592,
+        0.26648417115211487,
+        0.7219529151916504
+      ],
+      "retained_prefix": "the camera pans into the backdoor of the luxurious mansion, its ivy-covered facade gleaming under the golden sun."
+    },
+    "1789": {
+      "reason": null,
+      "probabilities": [
+        0.006449647713452578,
+        0.026361331343650818,
+        0.9671889543533325
+      ]
+    },
+    "1790": {
+      "reason": null,
+      "probabilities": [
+        0.8950961828231812,
+        0.09886510670185089,
+        0.006038736552000046
+      ],
+      "retained_prefix": "Watching \"Myth of the Grief,\" the filmmakers fail to capture a depth akin to storytelling. Their portrayal lacks authenticity and empathy, leading to hollow performances by characters and viewers alike."
+    },
+    "1791": {
+      "reason": null,
+      "probabilities": [
+        0.006923767738044262,
+        0.19334906339645386,
+        0.799727201461792
+      ]
+    }
+  }
+}
