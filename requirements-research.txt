@@ -1,0 +1,7 @@
+-r requirements-sft.txt
+peft==0.18.0
+accelerate==1.15.0
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.8.0
+scipy==1.15.3

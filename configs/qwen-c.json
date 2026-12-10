@@ -1,0 +1,1 @@
+{"epochs": 2, "micro_batch": 8, "effective_batch": 8, "lr": 0.0004, "rank": 16, "warmup_ratio": 0.05, "weight_decay": 0.0}

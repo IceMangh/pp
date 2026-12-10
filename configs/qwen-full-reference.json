@@ -1,0 +1,1 @@
+{"mode": "full", "epochs": 2, "micro_batch": 2, "effective_batch": 8, "eval_batch": 8, "lr": 0.00002, "warmup_ratio": 0.10, "weight_decay": 0.01, "gradient_checkpointing": true}

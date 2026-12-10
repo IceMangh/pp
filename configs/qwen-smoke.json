@@ -1,0 +1,1 @@
+{"epochs": 1, "micro_batch": 4, "effective_batch": 8, "lr": 0.0004, "precision": "fp32", "padding": "dynamic"}
