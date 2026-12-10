@@ -55,6 +55,52 @@ FEWSHOT_META_KEYS = ("fewshot_examples", "few_shot_examples", "seed_examples",
                      "seeds", "few_shot_seeds")
 
 
+def _texts_from_value(val):
+    texts = []
+    if isinstance(val, list):
+        for el in val:
+            if isinstance(el, str):
+                texts.append(el)
+            elif isinstance(el, dict):
+                for k in ("text", "sentence", "review"):
+                    if k in el:
+                        texts.append(str(el[k]))
+                        break
+    elif isinstance(val, str):
+        texts.append(val)
+    return texts
+
+
+def extract_fewshot_keys(meta):
+    """Collect normalized texts of few-shot seed examples from metadata.
+
+    Recognized shapes:
+      - top-level lists/strings under FEWSHOT_META_KEYS;
+      - ``few_shot_provenance.examples``: list of dicts with a ``sentence``
+        (or ``text``) field, as produced by the frozen synthetic pool.
+    """
+    keys = set()
+    found = {}
+    for key in FEWSHOT_META_KEYS:
+        texts = _texts_from_value(meta.get(key))
+        for t in texts:
+            n = norm_text(t)
+            if n:
+                keys.add(n)
+        if texts:
+            found[key] = len(texts)
+    prov = meta.get("few_shot_provenance")
+    if isinstance(prov, dict):
+        texts = _texts_from_value(prov.get("examples"))
+        for t in texts:
+            n = norm_text(t)
+            if n:
+                keys.add(n)
+        if texts:
+            found["few_shot_provenance.examples"] = len(texts)
+    return keys, found
+
+
 def norm_text(s: str) -> str:
     return re.sub(r"\s+", " ", s.strip().lower())
 
@@ -145,32 +191,6 @@ def stratified_holdout(items, size, seed):
     return rest, holdout
 
 
-def extract_fewshot_keys(meta):
-    """Collect normalized texts of few-shot seed examples from metadata."""
-    keys = set()
-    found = {}
-    for key in FEWSHOT_META_KEYS:
-        val = meta.get(key)
-        if not val:
-            continue
-        texts = []
-        if isinstance(val, list):
-            for el in val:
-                if isinstance(el, str):
-                    texts.append(el)
-                elif isinstance(el, dict) and "text" in el:
-                    texts.append(str(el["text"]))
-        elif isinstance(val, str):
-            texts.append(val)
-        for t in texts:
-            n = norm_text(t)
-            if n:
-                keys.add(n)
-        if texts:
-            found[key] = len(texts)
-    return keys, found
-
-
 def load_synthetic(path: Path):
     raw = json.loads(path.read_text(encoding="utf-8"))
     if isinstance(raw, dict):
@@ -231,11 +251,15 @@ def main():
     synth_items, synth_meta, synth_bad = load_synthetic(Path(args.synthetic))
     synth_clean, synth_conflicts = clean_pool([(it["text"], it["label"]) for it in synth_items])
 
-    # Few-shot seed exclusion from train-derived pools (validation + real_train).
+    # Few-shot seed exclusion from all real pools (validation, real_train, test)
+    # so seed demonstrations cannot leak into held-out evaluation.
     fewshot_keys, fewshot_found = extract_fewshot_keys(synth_meta)
     n_val_before = len(validation)
+    n_test_before = len(test)
+    n_real_before = len(real_train)
     validation = [it for it in validation if norm_text(it["text"]) not in fewshot_keys]
     real_train = [it for it in real_train if norm_text(it["text"]) not in fewshot_keys]
+    test = [it for it in test if norm_text(it["text"]) not in fewshot_keys]
 
     # Cross-pool overlap resolution, priority test > validation > real_train > synthetic.
     def keys(items):
@@ -291,8 +315,11 @@ def main():
             "keys_found": fewshot_found,
             "n_seed_texts": len(fewshot_keys),
             "removed_from_validation": n_val_before - len(validation),
-            "note": "seed texts removed from validation/real_train before "
-                    "cross-pool dedup; test (dev.tsv) is a disjoint official split",
+            "removed_from_real_train": n_real_before - len(real_train),
+            "removed_from_test": n_test_before - len(test),
+            "note": "seed texts removed from validation/real_train/test before "
+                    "cross-pool dedup; expected hits are in validation/real_train "
+                    "since seeds come from the SST-2 train split",
         },
         "filters": {
             "dedup_key": "normalized text (lowercase, whitespace-collapsed)",
