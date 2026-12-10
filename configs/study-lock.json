@@ -1,0 +1,54 @@
+{
+  "config": {
+    "model": "Qwen/Qwen2.5-0.5B",
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "tokenizer": null,
+    "tokenizer_revision": null,
+    "mode": "lora",
+    "epochs": 3,
+    "micro_batch": 8,
+    "effective_batch": 16,
+    "eval_batch": 16,
+    "lr": 0.0003,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "scheduler": "cosine",
+    "clip": 1.0,
+    "rank": 8,
+    "lora_dropout": 0.0,
+    "max_length": 64,
+    "padding": "fixed",
+    "precision": "auto",
+    "gradient_checkpointing": false,
+    "eval_every": 0,
+    "answer_negative": " negative",
+    "answer_positive": " positive",
+    "append_eos": false
+  },
+  "prompt": "Classify the sentiment of this movie review as positive or negative.\nReview: {text}\nSentiment:",
+  "answers": [
+    [
+      8225
+    ],
+    [
+      6785
+    ]
+  ],
+  "base_hash": "aa411d80eb3246f87d6fdf7638d07a34b7b50abb21dca290669e841be8040f1c",
+  "real_train_hash": "21d7cacfbe8f35528924e469f00b7cd686ce665ce2b88d9b2f20d53f971f3eb0",
+  "pilot_backend": "mps",
+  "pilot_dtype": "torch.bfloat16",
+  "validation_hash": "154e57598ad89069910f7890b749ea9fb6d92673f056960f544f873e6bbc84d6",
+  "validation_limit": 256,
+  "zero_shot_accuracy": 0.93359375,
+  "sanity_accuracy": 1.0,
+  "selection_rule": "max accuracy, then macro F1, then minimum answer LM loss; validation only",
+  "winner": "artifacts/pilot-qwen-b/n160-p000-seed101/result.json",
+  "diagnostics": {
+    "artifacts/zero-qwen-a/n160-p000-seed101/result.json": "d1178cd2d83e162f730c6765504074069754677030609262b4d5e08d2808e6fc",
+    "artifacts/sanity-qwen-sanity/n24-p000-seed101/result.json": "4a3882e86c3e796d3829297dea1cc96e5978a5e2c5167886121fdf4532f1aaaf",
+    "artifacts/pilot-qwen-a/n160-p000-seed101/result.json": "07accee93a30a2d752e064a82d607a8cdd571ca3335ab5d44c3995ece555a586",
+    "artifacts/pilot-qwen-b/n160-p000-seed101/result.json": "e593df088b45df19554f7a1ced84383a3bdfe5c65f765b39e88b616fd7404f21",
+    "artifacts/pilot-qwen-c/n160-p000-seed101/result.json": "c5fe175fc8c8a9a5fb8c3d38a0f557d7735fb5ef87cb632e32d0fe672a49da05"
+  }
+}
