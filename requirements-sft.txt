@@ -1,6 +1,8 @@
 # Dependencies for run_sft.py (SFT fine-tuning of TinyStories-1M).
 # CPU-only torch is sufficient; the model is ~4M params.
-torch>=2.2
+# torch>=2.6 is required: modern Transformers runs a safety check on
+# legacy pytorch_model.bin checkpoints that older torch builds lack.
+torch>=2.6
 transformers>=4.40
 numpy>=1.26
 scikit-learn>=1.5   # run_experiment.py data validation helpers
