@@ -1,0 +1,159 @@
+{
+  "phase": "study",
+  "seed": 101,
+  "share": 100,
+  "n": 160,
+  "base_hash": "aa411d80eb3246f87d6fdf7638d07a34b7b50abb21dca290669e841be8040f1c",
+  "backend": "mps",
+  "dtype": "torch.bfloat16",
+  "config": {
+    "model": "Qwen/Qwen2.5-0.5B",
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "tokenizer": null,
+    "tokenizer_revision": null,
+    "mode": "lora",
+    "epochs": 3,
+    "micro_batch": 8,
+    "effective_batch": 16,
+    "eval_batch": 16,
+    "lr": 0.0003,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "scheduler": "cosine",
+    "clip": 1.0,
+    "rank": 8,
+    "lora_dropout": 0.0,
+    "max_length": 64,
+    "padding": "fixed",
+    "precision": "auto",
+    "gradient_checkpointing": false,
+    "eval_every": 0,
+    "answer_negative": " negative",
+    "answer_positive": " positive",
+    "append_eos": false
+  },
+  "prompt": "Classify the sentiment of this movie review as positive or negative.\nReview: {text}\nSentiment:",
+  "answers": [
+    [
+      8225
+    ],
+    [
+      6785
+    ]
+  ],
+  "validation_limit": 256,
+  "real_train_hash": "21d7cacfbe8f35528924e469f00b7cd686ce665ce2b88d9b2f20d53f971f3eb0",
+  "validation_hash": "154e57598ad89069910f7890b749ea9fb6d92673f056960f544f873e6bbc84d6",
+  "synthetic_train_hash": "a74ae6089b86aafd47e83ee531b56cad03ec0efa74bb205bf93d0a4063659ce9",
+  "test_hash": "29dc6662b907278a61ff064320debc6f5a17d415e5fdaed6443c6a6c6ac19bf1",
+  "optimizer_steps": 30,
+  "planned_optimizer_steps": 30,
+  "scheduler_steps": 30,
+  "warmup_steps": 3,
+  "trainable_parameters": 4399104,
+  "total_parameters": 498431872,
+  "trainable_hash_before": "342892de2bfa767654d99b880dd283410bf7c563105017bf1719907d835830fa",
+  "trainable_hash_after": "375162cb46dab9948d73f29855542a2b7159765aacec97c39020ca182d955985",
+  "training_seconds": 47.41007541599902,
+  "input_tokens": 22110,
+  "padded_positions": 30720,
+  "target_tokens": 480,
+  "memory": {
+    "process_peak_rss_bytes": 2321678336,
+    "mps_step_allocated_bytes": 1798990080,
+    "mps_step_driver_bytes": 4417323008
+  },
+  "train": {
+    "accuracy": 0.9875,
+    "macro_f1": 0.9874980465697765,
+    "macro_precision": 0.9878048780487805,
+    "macro_recall": 0.9875,
+    "balanced_accuracy": 0.9875,
+    "roc_auc": 0.997265625,
+    "classification_log_loss": 0.06114941377015839,
+    "confusion_matrix": [
+      [
+        78,
+        2
+      ],
+      [
+        0,
+        80
+      ]
+    ],
+    "prediction_counts": [
+      78,
+      82
+    ],
+    "class_counts": [
+      80,
+      80
+    ],
+    "majority_accuracy": 0.5,
+    "lm_loss": 0.061526250839233396,
+    "target_tokens": 160,
+    "truncated_examples": 0
+  },
+  "validation": {
+    "accuracy": 0.953125,
+    "macro_f1": 0.9531135531135531,
+    "macro_precision": 0.9535679374389052,
+    "macro_recall": 0.953125,
+    "balanced_accuracy": 0.953125,
+    "roc_auc": 0.993988037109375,
+    "classification_log_loss": 0.10538600094363915,
+    "confusion_matrix": [
+      [
+        120,
+        8
+      ],
+      [
+        4,
+        124
+      ]
+    ],
+    "prediction_counts": [
+      124,
+      132
+    ],
+    "class_counts": [
+      128,
+      128
+    ],
+    "majority_accuracy": 0.5,
+    "lm_loss": 0.10691314190626144,
+    "target_tokens": 256,
+    "truncated_examples": 3
+  },
+  "test": {
+    "accuracy": 0.9048165137614679,
+    "macro_f1": 0.9048013647908684,
+    "macro_precision": 0.9047725515158849,
+    "macro_recall": 0.9048897027868991,
+    "balanced_accuracy": 0.9048897027868991,
+    "roc_auc": 0.9652058600656731,
+    "classification_log_loss": 0.258435912731229,
+    "confusion_matrix": [
+      [
+        389,
+        39
+      ],
+      [
+        44,
+        400
+      ]
+    ],
+    "prediction_counts": [
+      433,
+      439
+    ],
+    "class_counts": [
+      428,
+      444
+    ],
+    "majority_accuracy": 0.5091743119266054,
+    "lm_loss": 0.26012741097616493,
+    "target_tokens": 872,
+    "truncated_examples": 19
+  }
+}
