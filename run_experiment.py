@@ -32,7 +32,7 @@ from sklearn.metrics import accuracy_score, f1_score, log_loss
 # Five fixed seeds shared by every synthetic-percentage condition (paired).
 SEEDS = [101, 202, 303, 404, 505]
 
-N_DEFAULT = 240
+N_DEFAULT = 160
 PCTS_DEFAULT = [0, 25, 50, 75, 100]
 SOURCES = ("real", "synth")
 CLASSES = (0, 1)
@@ -50,6 +50,32 @@ def normalize(text):
     return " ".join(str(text).lower().split())
 
 
+def parse_label(raw, where):
+    """Strict label parsing: only integer 0/1 (or "0"/"1" strings).
+
+    Rejects non-integral floats (0.5 must not silently become 0),
+    booleans, and non-numeric strings with a clear error.
+    """
+    if isinstance(raw, bool):
+        raise SystemExit(f"{where}.label must be 0 or 1, got {raw!r}")
+    if isinstance(raw, int):
+        label = raw
+    elif isinstance(raw, float):
+        if not raw.is_integer():
+            raise SystemExit(f"{where}.label must be an integer 0 or 1, got {raw!r}")
+        label = int(raw)
+    elif isinstance(raw, str):
+        s = raw.strip()
+        if s not in ("0", "1"):
+            raise SystemExit(f"{where}.label must be 0 or 1, got {raw!r}")
+        label = int(s)
+    else:
+        raise SystemExit(f"{where}.label must be 0 or 1, got {raw!r}")
+    if label not in (0, 1):
+        raise SystemExit(f"{where}.label must be 0 or 1, got {raw!r}")
+    return label
+
+
 def load_examples(path):
     with open(path, "r", encoding="utf-8") as f:
         data = json.load(f)
@@ -62,11 +88,10 @@ def load_examples(path):
         for i, row in enumerate(rows):
             if not isinstance(row, dict) or "text" not in row or "label" not in row:
                 raise SystemExit(f"{key}[{i}] must be an object with 'text' and 'label'")
-            label = int(row["label"])
-            if label not in (0, 1):
-                raise SystemExit(f"{key}[{i}].label must be 0 or 1, got {row['label']!r}")
-            texts.append(str(row["text"]))
-            labels.append(label)
+            if not isinstance(row["text"], str) or not row["text"].strip():
+                raise SystemExit(f"{key}[{i}].text must be a non-empty string")
+            texts.append(row["text"])
+            labels.append(parse_label(row["label"], f"{key}[{i}]"))
         out[key] = {"text": texts, "label": np.asarray(labels, dtype=int)}
     out["metadata"] = data.get("metadata", {})
     return out
@@ -80,14 +105,26 @@ def split_by_class(examples):
     }
 
 
-def check_pool(name, texts):
-    """Fail fast on empty pool or normalized duplicates."""
-    if not texts:
-        raise SystemExit(f"pool '{name}' is empty")
-    norms = [normalize(t) for t in texts]
-    n_dup = len(norms) - len(set(norms))
-    if n_dup:
-        raise SystemExit(f"pool '{name}' has {n_dup} normalized duplicate text(s)")
+def validate_pool(name, examples):
+    """Fail fast on empty texts, normalized duplicates or conflicting labels.
+
+    Checks the whole pool across classes: the same normalized text must
+    not appear twice, and never with different labels.
+    """
+    seen = {}
+    for t, y in zip(examples["text"], examples["label"]):
+        n = normalize(t)
+        if not n:
+            raise SystemExit(f"pool '{name}': empty normalized text {t!r}")
+        if n in seen:
+            if seen[n] != int(y):
+                raise SystemExit(
+                    f"pool '{name}': conflicting labels for text {t!r}"
+                )
+            raise SystemExit(
+                f"pool '{name}': duplicate text {t!r}"
+            )
+        seen[n] = int(y)
 
 
 def check_disjoint(name_a, texts_a, name_b, texts_b):
@@ -195,16 +232,20 @@ def main():
     ap.add_argument("--data", required=True, help="path to input JSON")
     ap.add_argument("--out", default="./results", help="output directory")
     ap.add_argument("--n", type=int, default=N_DEFAULT,
-                    help="total train size; must be divisible by 8 (default 240 -> 120 per class)")
+                    help="total train size; must be divisible by 8 (default 160 -> 80 per class)")
     ap.add_argument("--synthetic-percentages", default=",".join(map(str, PCTS_DEFAULT)),
                     help="comma-separated synthetic shares, e.g. 0,25,50,75,100")
     args = ap.parse_args()
 
     if args.n % 8 != 0 or args.n < 8:
         raise SystemExit("--n must be a multiple of 8 and >= 8")
-    pcts = [int(x) for x in args.synthetic_percentages.split(",") if x.strip() != ""]
+    try:
+        pcts = [int(x) for x in args.synthetic_percentages.split(",") if x.strip() != ""]
+    except ValueError:
+        raise SystemExit("--synthetic-percentages must be comma-separated integers")
     if not pcts or any(p < 0 or p > 100 for p in pcts):
         raise SystemExit("--synthetic-percentages must be integers in [0, 100]")
+    pcts = sorted(set(pcts))  # unique percentages only
     if 0 not in pcts:
         pcts = sorted([0] + pcts)  # baseline required for paired diffs
         print("note: added 0% baseline for paired differences", file=sys.stderr)
@@ -230,26 +271,22 @@ def main():
     val = data["validation"]
     test = data["test"]
 
-    # Fail-fast data validation: pool sizes, duplicates, leakage.
+    # Fail-fast data validation: whole-pool duplicates/conflicts, sizes,
+    # label-independent cross-pool overlap.
+    for key in ("real_train", "synthetic_train", "validation", "test"):
+        validate_pool(key, data[key])
     for source in SOURCES:
         for c in CLASSES:
             name = f"{source}_train label={c}"
             need = max_real if source == "real" else max_synth
             pool = pools[source][c]
-            check_pool(name, pool)
             if len(pool) < need:
                 raise SystemExit(
                     f"insufficient pool '{name}': {len(pool)} examples, need {need}"
                 )
-    for c in CLASSES:
-        check_disjoint(f"real_train label={c}", pools["real"][c],
-                       f"synth_train label={c}", pools["synth"][c])
-    for c in CLASSES:
-        check_pool(f"validation label={c}",
-                   [t for t, y in zip(val["text"], val["label"]) if y == c])
-        check_pool(f"test label={c}",
-                   [t for t, y in zip(test["text"], test["label"]) if y == c])
-    train_texts_all = pools["real"][0] + pools["real"][1] + pools["synth"][0] + pools["synth"][1]
+    check_disjoint("real_train", data["real_train"]["text"],
+                   "synthetic_train", data["synthetic_train"]["text"])
+    train_texts_all = (data["real_train"]["text"] + data["synthetic_train"]["text"])
     check_disjoint("train pools", train_texts_all, "validation", val["text"])
     check_disjoint("train pools", train_texts_all, "test", test["text"])
     check_disjoint("validation", val["text"], "test", test["text"])

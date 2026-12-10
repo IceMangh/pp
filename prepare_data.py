@@ -31,16 +31,19 @@ Pipeline:
      {"real_train", "synthetic_train", "validation", "test", "metadata"}.
 
 Usage:
-    python prepare_data.py --synthetic /tmp/pp-devin-synthetic.json \
-        --output /tmp/pp-practice-data.json
+    python prepare_data.py --synthetic data/synthetic_train.json \
+        --output data.json
 """
 
 import argparse
 import csv
 import json
+import os
 import random
 import re
+import shutil
 import sys
+import tempfile
 import urllib.request
 import zipfile
 from collections import Counter
@@ -130,14 +133,58 @@ def read_glue_tsv(path: Path):
     return rows
 
 
-def ensure_sst2(sst2_dir: Path):
-    zip_path = sst2_dir.parent / "SST-2.zip"
-    if not (sst2_dir / "train.tsv").exists():
-        sst2_dir.parent.mkdir(parents=True, exist_ok=True)
-        print(f"[data] downloading {SST2_URL}", file=sys.stderr)
-        urllib.request.urlretrieve(SST2_URL, zip_path)
-        with zipfile.ZipFile(zip_path) as z:
-            z.extractall(sst2_dir.parent)
+SST2_REQUIRED = ("train.tsv", "dev.tsv")
+
+
+def ensure_sst2(sst2_dir: Path, url: str = SST2_URL, timeout: int = 120):
+    """Ensure ``sst2_dir`` contains ``train.tsv`` and ``dev.tsv``.
+
+    ``sst2_dir`` may have any name: only the two required TSV members are
+    extracted into it. The zip is downloaded only when at least one file
+    is missing; an existing file is never overwritten. The download goes
+    to a temporary file first and is moved into place atomically.
+    """
+    sst2_dir = Path(sst2_dir)
+    missing = [n for n in SST2_REQUIRED if not (sst2_dir / n).is_file()]
+    if missing:
+        sst2_dir.mkdir(parents=True, exist_ok=True)
+        zip_path = sst2_dir / "SST-2.zip"
+        tmp_zip = None
+        print(f"[data] downloading {url}", file=sys.stderr)
+        try:
+            with urllib.request.urlopen(url, timeout=timeout) as r, \
+                    tempfile.NamedTemporaryFile(dir=sst2_dir, suffix=".zip",
+                                                 delete=False) as f:
+                tmp_zip = Path(f.name)
+                shutil.copyfileobj(r, f)
+            tmp_zip.replace(zip_path)
+        except Exception:
+            if tmp_zip is not None:
+                tmp_zip.unlink(missing_ok=True)
+            raise
+        # Stage the download and every missing member inside a temporary
+        # directory on the same filesystem, then publish the finished TSVs
+        # atomically. Any failure (bad zip, CRC error, missing member,
+        # SystemExit) cleans the staging dir up automatically, so no
+        # half-written TSV is ever left behind.
+        with tempfile.TemporaryDirectory(dir=sst2_dir) as staging:
+            staging = Path(staging)
+            with zipfile.ZipFile(zip_path) as z:
+                members = {Path(n).name: n for n in z.namelist()}
+                staged = []
+                for want in missing:
+                    if want not in members:
+                        raise SystemExit(f"SST-2 zip has no '{want}' member")
+                    tmp_path = staging / want
+                    with z.open(members[want]) as src, \
+                            open(tmp_path, "wb") as dst:
+                        shutil.copyfileobj(src, dst)
+                    staged.append((tmp_path, sst2_dir / want))
+            for tmp_path, final in staged:
+                os.replace(tmp_path, final)
+    still_missing = [n for n in SST2_REQUIRED if not (sst2_dir / n).is_file()]
+    if still_missing:
+        raise SystemExit(f"missing SST-2 files in {sst2_dir}: {still_missing}")
     return sst2_dir
 
 
@@ -191,6 +238,29 @@ def stratified_holdout(items, size, seed):
     return rest, holdout
 
 
+def strict_label(raw):
+    """Strict 0/1 label: int (not bool), integral float, or "0"/"1".
+
+    Returns the int label or None for anything else (0.5, True, "x", ...).
+    """
+    if isinstance(raw, bool):
+        return None
+    if isinstance(raw, int):
+        label = raw
+    elif isinstance(raw, float):
+        if not raw.is_integer():
+            return None
+        label = int(raw)
+    elif isinstance(raw, str):
+        s = raw.strip()
+        if s not in ("0", "1"):
+            return None
+        label = int(s)
+    else:
+        return None
+    return label if label in (0, 1) else None
+
+
 def load_synthetic(path: Path):
     raw = json.loads(path.read_text(encoding="utf-8"))
     if isinstance(raw, dict):
@@ -206,21 +276,19 @@ def load_synthetic(path: Path):
         raise SystemExit(f"{path}: no 'synthetic_train' array found")
     items = []
     bad = 0
-    for i, row in enumerate(rows):
+    for row in rows:
         if not isinstance(row, dict) or "text" not in row or "label" not in row:
             bad += 1
             continue
-        try:
-            label = int(row["label"])
-        except (TypeError, ValueError):
-            bad += 1
-            continue
-        if label not in (0, 1):
+        label = strict_label(row["label"])
+        if label is None:
             bad += 1
             continue
         t = str(row["text"]).strip()
-        if t:
-            items.append(to_item(t, label))
+        if not t:
+            bad += 1
+            continue
+        items.append(to_item(t, label))
     return items, meta, bad
 
 

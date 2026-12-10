@@ -24,7 +24,7 @@ optional and is echoed into `summary.json`.
 ## Methodology
 
 - **Conditions**: synthetic share of the training set ∈ {0, 25, 50, 75, 100}%.
-- **Training size**: `N = 240` by default (`--n`), exactly balanced —
+- **Training size**: `N = 160` by default (`--n`), exactly balanced —
   `N/2` examples per class. `N` must be a multiple of 8 so every percentage
   quota is an integer (the script verifies `(p · N/2) % 100 == 0` and fails
   otherwise). At `p%` synthetic, each class contributes exactly
@@ -76,7 +76,8 @@ synthetic supervision for a cheap student, not self-training.
 SST-2 archive plus a frozen synthetic pool (no LLM inference here):
 
 ```bash
-python3 prepare_data.py --synthetic synthetic.json --output data.json
+python3 prepare_data.py --synthetic data/synthetic_train.json \
+    --output data.json
 ```
 
 - Real data: `train.tsv` -> stratified holdout (`--holdout-size`, default
@@ -96,18 +97,22 @@ python3 prepare_data.py --synthetic synthetic.json --output data.json
 ```bash
 pip install -r requirements.txt
 
-# prepare data (SST-2 zip is downloaded automatically if absent)
-python3 prepare_data.py --synthetic /tmp/pp-devin-synthetic.json \
-    --output /tmp/pp-practice-data.json
+# prepare data (SST-2 zip is downloaded automatically if absent;
+# only train.tsv/dev.tsv are extracted into --sst2-dir)
+python3 prepare_data.py --synthetic data/synthetic_train.json \
+    --output data.json
 
-# full run: N=160 -> 25 runs (5 synthetic shares x 5 paired seeds)
-python3 run_experiment.py --data /tmp/pp-practice-data.json --n 160 \
-    --out results
+# full run: N=160 is the default -> 25 runs (5 shares x 5 paired seeds)
+python3 run_experiment.py --data data.json --out results
 
 # smaller training size
-python3 run_experiment.py --data /tmp/pp-practice-data.json --n 80 \
+python3 run_experiment.py --data data.json --n 80 \
     --synthetic-percentages 0,50,100 --out results_n80
 ```
+
+Verified environment: Python 3.13.5, numpy 2.4.4,
+scikit-learn 1.8.0, matplotlib 3.10.8 (see `requirements.txt` for
+minimum versions; no extra package manager is required).
 
 ## Smoke test
 

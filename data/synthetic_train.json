@@ -1,0 +1,758 @@
+{
+ "synthetic_train": [
+  {
+   "text": "the sitcom rhythms work against the material instead of serving it",
+   "label": 0
+  },
+  {
+   "text": "the courtroom drama mistakes shouting for argument",
+   "label": 0
+  },
+  {
+   "text": "the tension escalates so naturally you only realize it afterward",
+   "label": 1
+  },
+  {
+   "text": "the courtroom drama is procedural filler with none of the tension",
+   "label": 0
+  },
+  {
+   "text": "the battle scenes are technically competent and completely soulless",
+   "label": 0
+  },
+  {
+   "text": "the twist is invisible in hindsight and devastating in the moment",
+   "label": 1
+  },
+  {
+   "text": "the villain is so one-dimensional the hero barely has to try",
+   "label": 0
+  },
+  {
+   "text": "the final act reframes everything you thought you understood",
+   "label": 1
+  },
+  {
+   "text": "the jokes are dry enough to age well and specific enough to surprise",
+   "label": 1
+  },
+  {
+   "text": "every scene feels like it was written to hit a runtime rather than a beat",
+   "label": 0
+  },
+  {
+   "text": "a procedural thriller executed with clockwork precision",
+   "label": 1
+  },
+  {
+   "text": "the time jumps are so abrupt the emotional thread snaps each time",
+   "label": 0
+  },
+  {
+   "text": "pacing stalls completely after the midpoint with no reason to continue",
+   "label": 0
+  },
+  {
+   "text": "the ensemble cast never gets a moment alone long enough to matter",
+   "label": 0
+  },
+  {
+   "text": "a quiet film that trusts silence more than any speech could manage",
+   "label": 1
+  },
+  {
+   "text": "convoluted plotting asks the viewer to do all the work and rewards none",
+   "label": 0
+  },
+  {
+   "text": "the protagonist's arc is so predictable you can recite it before the credits",
+   "label": 0
+  },
+  {
+   "text": "grief is handled with a heaviness that feels manipulative rather than honest",
+   "label": 0
+  },
+  {
+   "text": "an epic that earns its scale by staying intimate with the people in it",
+   "label": 1
+  },
+  {
+   "text": "it is rare to see a film this patient and this rewarding",
+   "label": 1
+  },
+  {
+   "text": "three hours of simmering conflict that never boils over into meaning",
+   "label": 0
+  },
+  {
+   "text": "it makes you laugh and then quietly makes you care",
+   "label": 1
+  },
+  {
+   "text": "two leads whose chemistry makes even silence electric",
+   "label": 1
+  },
+  {
+   "text": "the performances are committed but the story refuses to move anywhere",
+   "label": 0
+  },
+  {
+   "text": "the camera moves with the emotion instead of decorating it",
+   "label": 1
+  },
+  {
+   "text": "a war film that understands the cost without wallowing in it",
+   "label": 1
+  },
+  {
+   "text": "the effects serve the story instead of replacing it",
+   "label": 1
+  },
+  {
+   "text": "a well-acted drama sabotaged by a screenplay that explains what it should show",
+   "label": 0
+  },
+  {
+   "text": "the director's style overwhelms a story that needed restraint",
+   "label": 0
+  },
+  {
+   "text": "a biopic that finds the person inside the legend",
+   "label": 1
+  },
+  {
+   "text": "the documentary piles on statistics but never finds a human face for them",
+   "label": 0
+  },
+  {
+   "text": "a story about grief that never once reaches for a cheap tear",
+   "label": 1
+  },
+  {
+   "text": "a comedy with timing so precise it feels choreographed in the best way",
+   "label": 1
+  },
+  {
+   "text": "the villain is given enough motive to make the conflict genuinely hard",
+   "label": 1
+  },
+  {
+   "text": "the magic system contradicts itself whenever the plot needs convenience",
+   "label": 0
+  },
+  {
+   "text": "the opening twenty minutes promise a film that never materializes",
+   "label": 0
+  },
+  {
+   "text": "a sweeping epic reduced to a series of postcard vistas with no people in them",
+   "label": 0
+  },
+  {
+   "text": "an adaptation that keeps the plot but loses everything that made it sing",
+   "label": 0
+  },
+  {
+   "text": "a sports film that earns its triumph through effort rather than montage",
+   "label": 1
+  },
+  {
+   "text": "the biopic checks every box and illuminates nothing",
+   "label": 0
+  },
+  {
+   "text": "the ending lands softly and stays with you for days afterward",
+   "label": 1
+  },
+  {
+   "text": "the sequel finally earns its existence and then some",
+   "label": 1
+  },
+  {
+   "text": "a family saga spread thin across too many subplots that go nowhere",
+   "label": 0
+  },
+  {
+   "text": "the romantic subplot hijacks the film and never earns its screen time",
+   "label": 0
+  },
+  {
+   "text": "the gags are strained and the timing is off from the very first scene",
+   "label": 0
+  },
+  {
+   "text": "the disaster movie ignores physics and physics ignores the film",
+   "label": 0
+  },
+  {
+   "text": "a script so tightly constructed it rewards a second viewing immediately",
+   "label": 1
+  },
+  {
+   "text": "a world so fully imagined you want to live inside it for another hour",
+   "label": 1
+  },
+  {
+   "text": "a sci-fi premise with genuine potential wasted on lazy writing",
+   "label": 0
+  },
+  {
+   "text": "animation this expressive should be illegal in how much it makes you feel",
+   "label": 1
+  },
+  {
+   "text": "an ensemble where every character gets their moment to matter",
+   "label": 1
+  },
+  {
+   "text": "every set piece tries to outdo the last one until the whole film feels exhausted",
+   "label": 0
+  },
+  {
+   "text": "the ensemble clicks so well the banter feels discovered rather than written",
+   "label": 1
+  },
+  {
+   "text": "it balances chaos and heart in a way that feels effortless",
+   "label": 1
+  },
+  {
+   "text": "a film that works equally well for a six-year-old and a sixty-year-old",
+   "label": 1
+  },
+  {
+   "text": "the heist is clever in the way good puzzles are, not in the way explosions are",
+   "label": 1
+  },
+  {
+   "text": "every gag is set up and paid off with surgical care",
+   "label": 1
+  },
+  {
+   "text": "a remake that understands what the original was actually about",
+   "label": 1
+  },
+  {
+   "text": "the verdict lands with the weight of everything the film has argued",
+   "label": 1
+  },
+  {
+   "text": "a thriller that telegraphs its twist an hour early and then refuses to commit",
+   "label": 0
+  },
+  {
+   "text": "a courtroom drama that argues through evidence instead of volume",
+   "label": 1
+  },
+  {
+   "text": "the found-footage gimmick adds nothing the footage doesn't already show",
+   "label": 0
+  },
+  {
+   "text": "the interviews repeat the same point in slightly different wording",
+   "label": 0
+  },
+  {
+   "text": "an original premise executed with surprising discipline",
+   "label": 1
+  },
+  {
+   "text": "the chase scenes are cut so frantically it becomes impossible to follow the geography",
+   "label": 0
+  },
+  {
+   "text": "a slow burn that builds heat so gradually you only notice at the boil",
+   "label": 1
+  },
+  {
+   "text": "sci-fi that asks real questions without lecturing at you",
+   "label": 1
+  },
+  {
+   "text": "a mystery where the solution was visible all along if you were paying attention",
+   "label": 1
+  },
+  {
+   "text": "the performances breathe with a naturalism that feels almost documentary",
+   "label": 1
+  },
+  {
+   "text": "the film keeps explaining its themes aloud instead of trusting the story",
+   "label": 0
+  },
+  {
+   "text": "the ending retcons everything we watched and asks us to pretend it made sense",
+   "label": 0
+  },
+  {
+   "text": "the animation is glossy but the story underneath is paper thin",
+   "label": 0
+  },
+  {
+   "text": "the dialogue is so on the nose it feels like stage directions",
+   "label": 0
+  },
+  {
+   "text": "the aliens are generic and the humans are worse",
+   "label": 0
+  },
+  {
+   "text": "a kids movie that adults will endure rather than enjoy",
+   "label": 0
+  },
+  {
+   "text": "a subject with real urgency reduced to a bland travelogue",
+   "label": 0
+  },
+  {
+   "text": "the characters are so fully realized their silhouettes would be enough",
+   "label": 1
+  },
+  {
+   "text": "what could have been a lean psychological thriller is buried under needless exposition",
+   "label": 0
+  },
+  {
+   "text": "the opening shot tells you everything about the film that follows",
+   "label": 1
+  },
+  {
+   "text": "the lead performance anchors chaos and gives it a beating heart",
+   "label": 1
+  },
+  {
+   "text": "too many characters and not enough movie to contain them",
+   "label": 0
+  },
+  {
+   "text": "a family film with real craft underneath the sparkle",
+   "label": 1
+  },
+  {
+   "text": "a romp that forgets to be charming and ends up merely grating",
+   "label": 0
+  },
+  {
+   "text": "the camera work is restless without ever serving the emotional core",
+   "label": 0
+  },
+  {
+   "text": "the script mistakes quietude for depth and leaves the audience restless",
+   "label": 0
+  },
+  {
+   "text": "the haunted house premise collapses under a script that never decides what it wants to be",
+   "label": 0
+  },
+  {
+   "text": "what begins as character study devolves into plot contrivance",
+   "label": 0
+  },
+  {
+   "text": "silence used as precisely as dialogue, maybe more",
+   "label": 1
+  },
+  {
+   "text": "charming visuals cannot save a plot that runs on autopilot",
+   "label": 0
+  },
+  {
+   "text": "a character study that deepens every time the plot circles back",
+   "label": 1
+  },
+  {
+   "text": "the underwater sequences are immersive enough to hold your breath with them",
+   "label": 1
+  },
+  {
+   "text": "a film that looks expensive and feels intimate",
+   "label": 1
+  },
+  {
+   "text": "genuinely funny without ever shouting for your attention",
+   "label": 1
+  },
+  {
+   "text": "creepy in the way that lingers, not the way that startles",
+   "label": 1
+  },
+  {
+   "text": "courtroom speeches written with the economy of actual lawyers",
+   "label": 1
+  },
+  {
+   "text": "a war film with no sense of place, cost, or consequence",
+   "label": 0
+  },
+  {
+   "text": "a comedy of manners played at such a pitch it becomes unbearable",
+   "label": 0
+  },
+  {
+   "text": "a fantasy that treats its rules with the seriousness of physics",
+   "label": 1
+  },
+  {
+   "text": "the screenplay is spare in the best way, trusting the audience to listen",
+   "label": 1
+  },
+  {
+   "text": "a festival darling that mistakes obscurity for profundity",
+   "label": 0
+  },
+  {
+   "text": "pacing that never drags because every scene changes something",
+   "label": 1
+  },
+  {
+   "text": "the special effects look dated and distract from an already thin story",
+   "label": 0
+  },
+  {
+   "text": "the narration spoon-feeds conclusions the footage could have earned",
+   "label": 0
+  },
+  {
+   "text": "the musical numbers stop the movie cold instead of moving it forward",
+   "label": 0
+  },
+  {
+   "text": "the director uses offscreen sound better than most use dialogue",
+   "label": 1
+  },
+  {
+   "text": "the humor leans on references children won't get and adults will resent",
+   "label": 0
+  },
+  {
+   "text": "dialogue that sounds spoken rather than written",
+   "label": 1
+  },
+  {
+   "text": "a romance built on small honest moments instead of grand gestures",
+   "label": 1
+  },
+  {
+   "text": "the satire aims for everyone and therefore says nothing at all",
+   "label": 0
+  },
+  {
+   "text": "the courtroom speeches are so over-written they strain credulity",
+   "label": 0
+  },
+  {
+   "text": "the worldbuilding is all exposition and none of it pays off",
+   "label": 0
+  },
+  {
+   "text": "time jumps handled so cleanly the emotional arc never breaks",
+   "label": 1
+  },
+  {
+   "text": "a coming-of-age story that confuses nostalgia with honesty",
+   "label": 0
+  },
+  {
+   "text": "the ending is a shrug dressed up as a twist",
+   "label": 0
+  },
+  {
+   "text": "the songs are genuinely catchy and the melodies actually serve the story",
+   "label": 1
+  },
+  {
+   "text": "the songs are catchy in the worst possible way and nowhere to hide",
+   "label": 0
+  },
+  {
+   "text": "a romance built on misunderstandings that no reasonable person would have",
+   "label": 0
+  },
+  {
+   "text": "a rare comedy that is also warm enough to rewatch on a bad day",
+   "label": 1
+  },
+  {
+   "text": "the score does half the emotional work and does it invisibly",
+   "label": 1
+  },
+  {
+   "text": "an issue this important deserves better than a film that lectures endlessly",
+   "label": 0
+  },
+  {
+   "text": "a comedy that mistakes loudness for humor and sincerity for sentimentality",
+   "label": 0
+  },
+  {
+   "text": "despite a promising setup the film loses tension halfway through and never recovers",
+   "label": 0
+  },
+  {
+   "text": "it educates without ever feeling like a lesson",
+   "label": 1
+  },
+  {
+   "text": "jump scares arrive every few minutes yet none of them land with any real dread",
+   "label": 0
+  },
+  {
+   "text": "a slow burn that never quite catches fire",
+   "label": 0
+  },
+  {
+   "text": "an issue rendered urgent through one family's ordinary courage",
+   "label": 1
+  },
+  {
+   "text": "musical numbers that advance character instead of stopping for applause",
+   "label": 1
+  },
+  {
+   "text": "the film finds the human story inside the statistics and never lets go",
+   "label": 1
+  },
+  {
+   "text": "the director's style amplifies the story instead of swallowing it",
+   "label": 1
+  },
+  {
+   "text": "the humor is layered so adults catch what children simply enjoy",
+   "label": 1
+  },
+  {
+   "text": "the silent sequences say more through silence than the dialogue ever manages",
+   "label": 0
+  },
+  {
+   "text": "the character design is cute but the personality is a blank slate",
+   "label": 0
+  },
+  {
+   "text": "the emotional climax arrives without any earned buildup and rings hollow",
+   "label": 0
+  },
+  {
+   "text": "dread built through atmosphere rather than noise, and it works completely",
+   "label": 1
+  },
+  {
+   "text": "ensemble work where the supporting cast threatens to steal every scene",
+   "label": 1
+  },
+  {
+   "text": "the disaster film earns its spectacle with real stakes and clear geography",
+   "label": 1
+  },
+  {
+   "text": "the interviews are arranged so each answer complicates the last",
+   "label": 1
+  },
+  {
+   "text": "big ideas delivered with the light touch of a fable",
+   "label": 1
+  },
+  {
+   "text": "the underwater sequences look cheap and break the immersion completely",
+   "label": 0
+  },
+  {
+   "text": "a slow horror that rewards attention and punishes distraction",
+   "label": 1
+  },
+  {
+   "text": "a comedy of manners played with such lightness it barely touches the ground",
+   "label": 1
+  },
+  {
+   "text": "the heist falls apart because the plan makes no sense to begin with",
+   "label": 0
+  },
+  {
+   "text": "the mystery is solved by a clue nobody could reasonably have found",
+   "label": 0
+  },
+  {
+   "text": "a thriller that trusts the audience to notice what the characters miss",
+   "label": 1
+  },
+  {
+   "text": "flat performances across the board hide behind a handsome production",
+   "label": 0
+  },
+  {
+   "text": "a literary adaptation that trusts condensation instead of fearing it",
+   "label": 1
+  },
+  {
+   "text": "the adaptation finds a cinematic language the book only implied",
+   "label": 1
+  },
+  {
+   "text": "the sequel abandons everything that made the first film distinctive",
+   "label": 0
+  },
+  {
+   "text": "a sports film whose training montage is the only memorable stretch",
+   "label": 0
+  },
+  {
+   "text": "an ending that answers the question the film was quietly asking",
+   "label": 1
+  },
+  {
+   "text": "action choreography with weight, geography, and intent",
+   "label": 1
+  },
+  {
+   "text": "none of the punchlines land and the awkward pauses make it worse",
+   "label": 0
+  },
+  {
+   "text": "the romantic subplot enriches the main story instead of competing with it",
+   "label": 1
+  },
+  {
+   "text": "hours of archival footage strung together without a coherent argument",
+   "label": 0
+  },
+  {
+   "text": "every scene feels inevitable in retrospect and surprising in the moment",
+   "label": 1
+  },
+  {
+   "text": "the courtroom verdict arrives anticlimactically after two hours of build-up",
+   "label": 0
+  },
+  {
+   "text": "ambitious ideas are smothered by a screenplay that cannot decide its tone",
+   "label": 0
+  },
+  {
+   "text": "the visual design is so distinctive it becomes a character itself",
+   "label": 1
+  },
+  {
+   "text": "the world is so vividly rendered you wish you could visit it",
+   "label": 1
+  },
+  {
+   "text": "the sequel trades the original's warmth for empty spectacle",
+   "label": 0
+  },
+  {
+   "text": "a miscast lead drags down every scene he appears in",
+   "label": 0
+  },
+  {
+   "text": "every frame feels composed with intention and every cut earns its place",
+   "label": 1
+  },
+  {
+   "text": "a coming-of-age film that understands adolescence without condescension",
+   "label": 1
+  },
+  {
+   "text": "the mystery novel adaptation forgets that books need different pacing",
+   "label": 0
+  },
+  {
+   "text": "the music swells at exactly the wrong moments and never lets go",
+   "label": 0
+  },
+  {
+   "text": "suspense sustained for two hours without a single wasted shot",
+   "label": 1
+  },
+  {
+   "text": "the improvised feel does not rescue jokes that simply are not funny",
+   "label": 0
+  },
+  {
+   "text": "patient, precise, and quietly devastating in its accumulation of detail",
+   "label": 1
+  },
+  {
+   "text": "the film trusts its audience completely and is better for it",
+   "label": 1
+  },
+  {
+   "text": "what starts as an intriguing speculation ends as a muddled mess",
+   "label": 0
+  },
+  {
+   "text": "the remake smooths away everything interesting about the original",
+   "label": 0
+  },
+  {
+   "text": "a family film that mistakes noise for energy and chaos for comedy",
+   "label": 0
+  },
+  {
+   "text": "the improv energy is loose but never sloppy",
+   "label": 1
+  },
+  {
+   "text": "an ensemble film where the group dynamic is the real protagonist",
+   "label": 1
+  },
+  {
+   "text": "the villain monologue drags on so long the audience starts checking their watches",
+   "label": 0
+  },
+  {
+   "text": "the found-footage format finally has a reason to exist",
+   "label": 1
+  }
+ ],
+ "metadata": {
+  "generator": "Devin interactive agent (SWE-2 Flash Medium) acting as the LLM inside Orchestrator session pp-4; NOT Qwen and NOT an MLX local-model run",
+  "model_note": "Generated by the agent's own language model during the session; no paid API, no external teacher model, no human annotation",
+  "method": "output-first: each example was generated with its label fixed in advance; blocks of 88 negative and 88 positive excerpts were produced separately, then deterministically shuffled (seed 20241210)",
+  "constraints": "unique invented English movie-review excerpts, 6-30 words, varied genres/aspects/lexicon, no lists, digits or labels inside text, no copying of few-shot examples",
+  "few_shot_provenance": {
+   "dataset": "stanfordnlp/sst2",
+   "config": "default",
+   "split": "train",
+   "url": "https://huggingface.co/datasets/stanfordnlp/sst2",
+   "fetch": "https://datasets-server.huggingface.co/rows?dataset=stanfordnlp%2Fsst2&config=default&split=train",
+   "examples": [
+    {
+     "hf_index": 1,
+     "label": 0,
+     "sentence": "contains no wit , only labored gags "
+    },
+    {
+     "hf_index": 2,
+     "label": 1,
+     "sentence": "that loves its characters and communicates something rather beautiful about human nature "
+    },
+    {
+     "hf_index": 5,
+     "label": 0,
+     "sentence": "that's far too tragic to merit such superficial treatment "
+    },
+    {
+     "hf_index": 6,
+     "label": 1,
+     "sentence": "demonstrates that the director of such hollywood blockbusters as patriot games can still turn out a small , personal film with an emotional wallop . "
+    },
+    {
+     "hf_index": 8,
+     "label": 0,
+     "sentence": "a depressed fifteen-year-old 's suicidal poetry "
+    },
+    {
+     "hf_index": 25,
+     "label": 1,
+     "sentence": "enriched by an imaginatively mixed cast of antic spirits "
+    }
+   ]
+  },
+  "reproducibility": "the delivered artifact is a frozen pool: this JSON is the canonical synthetic_train. Agent reruns are not guaranteed bitwise-identical; regenerate only from this file, not by re-prompting",
+  "intended_n": 160,
+  "intended_n_note": "N=160 (80/class) downstream; this pool provides 88/class so exact quotas can be met by nested sampling",
+  "generated": "2026-12-10",
+  "session": "pp-4"
+ }
+}
