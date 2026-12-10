@@ -221,6 +221,10 @@ def train(model, tokenizer, encoder, training_data, validation, config, seed, de
     train_metrics, train_predictions = evaluate(model, encoder, training_data, config.eval_batch, device, dtype)
     if save_checkpoint:
         checkpoint = out / "checkpoint"
+        if hasattr(model, "peft_config"):
+            for adapter in model.peft_config.values():
+                adapter.base_model_name_or_path = config.model
+                adapter.revision = config.revision
         model.save_pretrained(checkpoint)
         tokenizer.save_pretrained(checkpoint)
         # Save inference weights plus optimizer and scheduler state for inspection.

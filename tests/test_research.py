@@ -107,6 +107,22 @@ class TestAnswerObjective(unittest.TestCase):
                     actual = selected_logits(model, ids, attention, rows, positions)
                 torch.testing.assert_close(actual, expected[rows, positions])
 
+    def test_peft_projection_matches_native_forward(self):
+        from peft import LoraConfig, get_peft_model
+        from transformers import Qwen2Config, Qwen2ForCausalLM
+
+        base = Qwen2ForCausalLM(Qwen2Config(vocab_size=88, num_hidden_layers=1,
+                                           num_attention_heads=2, num_key_value_heads=1,
+                                           hidden_size=16, intermediate_size=32))
+        model = get_peft_model(base, LoraConfig(r=2, target_modules="all-linear",
+                                               init_lora_weights=False)).eval()
+        ids = torch.tensor([[3, 2, 1]])
+        mask = torch.ones_like(ids)
+        row, position = torch.tensor([0]), torch.tensor([1])
+        with torch.no_grad():
+            expected = model(input_ids=ids, attention_mask=mask, use_cache=False).logits[row, position]
+            torch.testing.assert_close(selected_logits(model, ids, mask, row, position), expected)
+
     def test_prefix_verbalizers_rejected_and_eos_makes_them_disjoint(self):
         with self.assertRaises(ValueError):
             Encoder(FakeTokenizer(), Config(answer_negative=" x", answer_positive=" xy"))
