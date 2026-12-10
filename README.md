@@ -70,13 +70,39 @@ the evaluated model is always the small fixed SGDClassifier above. Teacher
 and student are deliberately distinct, so results measure the value of
 synthetic supervision for a cheap student, not self-training.
 
+## Data preparation
+
+`prepare_data.py` builds the `--data` JSON contract from the official GLUE
+SST-2 archive plus a frozen synthetic pool (no LLM inference here):
+
+```bash
+python3 prepare_data.py --synthetic synthetic.json --output data.json
+```
+
+- Real data: `train.tsv` -> stratified holdout (`--holdout-size`, default
+  2000, seed 42) becomes `validation`, the remainder is `real_train`;
+  `dev.tsv` (official labeled dev) becomes `test`.
+- `--synthetic` accepts `{"synthetic_train": [...], "metadata": {...}}` or a
+  bare list of `{"text", "label"}` objects; labels must be 0/1.
+- Few-shot seed texts are read from the synthetic file's metadata
+  (`fewshot_examples`/`seed_examples`/... or
+  `few_shot_provenance.examples[*].sentence`) and removed from all real
+  pools so demonstrations cannot leak into evaluation.
+- Output keys: `real_train`, `synthetic_train`, `validation`, `test`,
+  `metadata` (full provenance and filter statistics).
+
 ## Usage
 
 ```bash
 pip install -r requirements.txt
 
-# full run on real data (produced separately, e.g. /tmp/pp-practice-data.json)
-python3 run_experiment.py --data /tmp/pp-practice-data.json --out results
+# prepare data (SST-2 zip is downloaded automatically if absent)
+python3 prepare_data.py --synthetic /tmp/pp-devin-synthetic.json \
+    --output /tmp/pp-practice-data.json
+
+# full run: N=160 -> 25 runs (5 synthetic shares x 5 paired seeds)
+python3 run_experiment.py --data /tmp/pp-practice-data.json --n 160 \
+    --out results
 
 # smaller training size
 python3 run_experiment.py --data /tmp/pp-practice-data.json --n 80 \
