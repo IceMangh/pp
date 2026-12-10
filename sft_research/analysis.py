@@ -3,6 +3,7 @@ import argparse
 import csv
 import gzip
 import json
+import math
 import re
 from collections import defaultdict
 from pathlib import Path
@@ -13,7 +14,9 @@ import matplotlib.pyplot as plt
 import numpy as np
 from scipy.stats import t
 
-from .training import write_json
+from .experiment import split_hash
+from .model import Config
+from .training import lr_multiplier, updates_and_warmup, write_json
 
 PRIMARY = "test_accuracy"
 METRICS = (
@@ -134,6 +137,53 @@ def read_series(root, allow_partial):
     if len(invariants) != 1:
         raise ValueError(f"{root} has inconsistent checkpoint or budgets")
     return request, runs
+
+
+def verify_cells(request, runs):
+    """Recompute budgets, applied LR, source of predictions and pairing."""
+    config = Config(**request["config"])
+    planned, warmup = updates_and_warmup(request["n"], config)
+    starts = {}
+    records = []
+    for (share, seed), (row, directory) in runs.items():
+        sample = json.loads((directory / "sample.json").read_text())
+        steps = jsonlines(directory / "steps.jsonl")
+        val = jsonlines(directory / "validation.jsonl")
+        predictions = jsonlines(directory / "test_predictions.jsonl.gz")
+        if starts.setdefault(seed, row["trainable_hash_before"]) != row["trainable_hash_before"]:
+            raise ValueError(f"initial adapter hash differs in {directory}")
+        if row["trainable_hash_before"] == row["trainable_hash_after"]:
+            raise ValueError(f"unchanged trainable weights in {directory}")
+        if (row["planned_optimizer_steps"], row["scheduler_steps"], len(steps), val[-1]["step"]) != (planned,) * 4:
+            raise ValueError(f"optimizer, scheduler or validation trace mismatch in {directory}")
+        for index, step in enumerate(steps):
+            expected_lr = config.lr * lr_multiplier(index, planned, warmup, config.scheduler)
+            if (step["step"] != index + 1 or not math.isclose(step["learning_rate"], expected_lr)
+                    or not math.isfinite(step["train_lm_loss"])
+                    or not math.isfinite(step["gradient_norm_before_clip"])):
+                raise ValueError(f"invalid optimizer trace at step {index + 1} in {directory}")
+        for token_type in ("input_tokens", "padded_positions", "target_tokens"):
+            if row[token_type] != sum(step[token_type] for step in steps):
+                raise ValueError(f"{token_type} mismatch in {directory}")
+        accuracy = sum(r["label"] == r["prediction"] for r in predictions) / len(predictions)
+        fingerprint = split_hash({key: [p[key] for p in predictions] for key in ("text", "label")})
+        if row["test"]["accuracy"] != accuracy or fingerprint != request["test_hash"]:
+            raise ValueError(f"test predictions differ from recorded data or accuracy in {directory}")
+        if (sample["n_synthetic"] != request["n"] * share // 100
+                or sample["n_real"] + sample["n_synthetic"] != request["n"]
+                or 2 * sample["per_class"] != request["n"]
+                or any(sample[key] for key in ("n_duplicate_texts", "train_val_exact_overlap",
+                                              "train_test_exact_overlap", "val_test_exact_overlap"))):
+            raise ValueError(f"quota or leakage check failed in {directory}")
+        records.append({
+            "seed": seed, "share": share, "training_sample_hash": sample["sample_hash"],
+            "optimizer_steps": planned, "warmup_steps": warmup, "test_predictions": len(predictions),
+            "padded_positions": row["padded_positions"], "input_tokens": row["input_tokens"],
+            "target_tokens": row["target_tokens"], "trainable_hash_changed": True,
+        })
+    return {"base_hash": next(iter(runs.values()))[0]["base_hash"],
+            "trainable_start_hash_by_seed": starts, "cells": records}
+
 
 
 def finish_plot(fig, out):
@@ -351,6 +401,7 @@ def main():
         series[n] = {
             "stats": series_stats(flat), "source": str(directory),
             "expected": len(request["shares"]) * len(request["seeds"]), "complete": len(runs),
+            "quality_checks": verify_cells(request, runs),
             "confusion": confusion_figures(runs, args.out, n), "error_analysis": error_slices(runs),
         }
         curves(runs, args.out, n)

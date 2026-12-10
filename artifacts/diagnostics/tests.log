@@ -1,0 +1,61 @@
+test_corrupt_zip_leaves_no_half_files_and_retry_works (test_pipeline.TestEnsureSst2) ... ok
+test_extracts_only_required_tsvs_into_arbitrary_dir (test_pipeline.TestEnsureSst2) ... ok
+test_partial_dir_recovers_missing_file (test_pipeline.TestEnsureSst2) ... ok
+test_empty_text_rejected (test_pipeline.TestPoolValidation) ... ok
+test_real_synth_overlap_label_independent (test_pipeline.TestPoolValidation) ... ok
+test_whole_pool_conflict_across_classes (test_pipeline.TestPoolValidation) ... ok
+test_whole_pool_duplicate_same_label (test_pipeline.TestPoolValidation) ... ok
+test_load_examples_rejects_float_label (test_pipeline.TestStrictLabels) ... ok
+test_parse_label (test_pipeline.TestStrictLabels) ... ok
+test_strict_label_prepare_data (test_pipeline.TestStrictLabels) ... ok
+test_duplicate_percentages_deduped (test_pipeline.TestZeroPctEmptySynth) ... ok
+test_runs_with_empty_synthetic_train (test_pipeline.TestZeroPctEmptySynth) ... ok
+test_exact_sign_flip_and_effect (test_research.TestAnalysisAndSynthetic) ... ok
+test_generation_prompts_and_duplicate_filter (test_research.TestAnalysisAndSynthetic) ... ok
+test_binary_log_loss_and_lm_loss_use_separate_denominators (test_research.TestAnswerObjective) ... ok
+test_causal_backbone_projection_matches_builtin_hf_logits (test_research.TestAnswerObjective) ... ok
+test_dynamic_and_fixed_padding_mask_prompt_and_right_padding (test_research.TestAnswerObjective) ... ok
+test_peft_projection_matches_native_forward (test_research.TestAnswerObjective) ... ok
+test_prefix_verbalizers_rejected_and_eos_makes_them_disjoint (test_research.TestAnswerObjective) ... ok
+test_shift_and_loss_match_full_tensor_with_multitoken_answers (test_research.TestAnswerObjective) ... ok
+test_accumulation_partial_group_matches_large_batch (test_research.TestTrainingAndDesign) ... pct=  0% seed=101: val_ll=0.6932 test_acc=0.5000 train_ll=0.0001
+pct=  0% seed=202: val_ll=0.6932 test_acc=0.5000 train_ll=0.0001
+pct=  0% seed=303: val_ll=0.6931 test_acc=0.5000 train_ll=0.0002
+pct=  0% seed=404: val_ll=0.6932 test_acc=0.5000 train_ll=0.0001
+pct=  0% seed=505: val_ll=0.6935 test_acc=0.5000 train_ll=0.0002
+pct=100% seed=101: val_ll=0.6932 test_acc=0.5000 train_ll=0.0001
+pct=100% seed=202: val_ll=0.6932 test_acc=0.5000 train_ll=0.0001
+pct=100% seed=303: val_ll=0.6931 test_acc=0.5000 train_ll=0.0002
+pct=100% seed=404: val_ll=0.6932 test_acc=0.5000 train_ll=0.0001
+pct=100% seed=505: val_ll=0.6935 test_acc=0.5000 train_ll=0.0002
+
+wrote /var/folders/jd/3xk8h1z5371dgf2ywvn8srrm0000gn/T/tmpv4_l_443/out/results.csv, /var/folders/jd/3xk8h1z5371dgf2ywvn8srrm0000gn/T/tmpv4_l_443/out/summary.json, /var/folders/jd/3xk8h1z5371dgf2ywvn8srrm0000gn/T/tmpv4_l_443/out/results.png, /var/folders/jd/3xk8h1z5371dgf2ywvn8srrm0000gn/T/tmpv4_l_443/out/leakage.json
+pct=  0% seed=101: val_ll=1.8668 test_acc=0.5000 train_ll=2.3862
+pct=  0% seed=202: val_ll=0.3800 test_acc=0.5000 train_ll=3.8051
+pct=  0% seed=303: val_ll=1.8652 test_acc=0.5000 train_ll=1.8904
+pct=  0% seed=404: val_ll=0.3861 test_acc=0.5000 train_ll=1.7819
+pct=  0% seed=505: val_ll=0.3779 test_acc=0.5000 train_ll=4.5231
+
+wrote /var/folders/jd/3xk8h1z5371dgf2ywvn8srrm0000gn/T/tmp18askl0g/out/results.csv, /var/folders/jd/3xk8h1z5371dgf2ywvn8srrm0000gn/T/tmp18askl0g/out/summary.json, /var/folders/jd/3xk8h1z5371dgf2ywvn8srrm0000gn/T/tmp18askl0g/out/results.png, /var/folders/jd/3xk8h1z5371dgf2ywvn8srrm0000gn/T/tmp18askl0g/out/leakage.json
+tmpczeeg46a step=2/2 loss=4.6890 val_loss=5.0702 val_acc=0.600
+tmpm38vays4 step=2/2 loss=4.6890 val_loss=5.0702 val_acc=0.600
+ok
+test_failed_pilot_cannot_lock (test_research.TestTrainingAndDesign) ... ok
+test_sampling_exact_nested_quotas (test_research.TestTrainingAndDesign) ... ok
+test_warmup_and_cosine_count (test_research.TestTrainingAndDesign) ... ok
+test_answer_texts_are_single_words_with_leading_space (test_sft.TestAnswerContract) ... ok
+test_resolve_answer_ids_rejects_multi_token (test_sft.TestAnswerContract) ... ok
+test_bad_pct_rejected (test_sft.TestArgsAndConstants) ... ok
+test_defaults (test_sft.TestArgsAndConstants) ... ok
+test_noninteger_quota_rejected (test_sft.TestArgsAndConstants) ... ok
+test_seeds_deduped_and_ordered (test_sft.TestArgsAndConstants) ... ok
+test_attention_mask_marks_padding (test_sft.TestPromptAndEncoding) ... ok
+test_collate_right_pads_to_fixed_len (test_sft.TestPromptAndEncoding) ... ok
+test_encode_example_short (test_sft.TestPromptAndEncoding) ... ok
+test_encode_example_truncates_only_review (test_sft.TestPromptAndEncoding) ... ok
+test_prompt_keeps_instruction_and_suffix (test_sft.TestPromptAndEncoding) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 2.456s
+
+OK

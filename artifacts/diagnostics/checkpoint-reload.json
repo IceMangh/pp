@@ -1,0 +1,11 @@
+{
+  "checkpoint": "artifacts/study-n160/n160-p000-seed101/checkpoint",
+  "device": "cpu",
+  "dtype": "float32",
+  "reference": "Apple MPS BF16 run on the same first 16 previously scored examples",
+  "models": "Qwen/Qwen2.5-0.5B",
+  "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "examples": 16,
+  "matching_top1": 16,
+  "max_probability_delta": 0.026072144508361816
+}
