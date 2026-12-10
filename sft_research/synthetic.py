@@ -258,7 +258,7 @@ def attach(args):
     write_json(args.out, {"synthetic_train": pool, "metadata": provenance})
     if args.prepared:
         prepare_frozen(args.data, args.out, args.prepared)
-    print(f"balanced pool: {len(selected)} / {args.target} requested; draws={len(candidates)}", flush=True)
+    print(f"balanced pool: {len(selected)} / {args.target} requested; draws={provenance['draws']}", flush=True)
 
 
 def prepare_frozen(real_path, pool_path, out):

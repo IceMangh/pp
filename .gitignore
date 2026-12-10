@@ -8,3 +8,6 @@ results*/
 artifacts/**/checkpoint/
 artifacts/**/.partial*
 artifacts/**/.run.lock
+# Local intermediate generation attempts and format-screening prototype
+artifacts/synthetic-qwen/
+artifacts/synthetic-auditor/

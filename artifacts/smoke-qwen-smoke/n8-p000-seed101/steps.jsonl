@@ -1,0 +1,1 @@
+{"step": 1, "epoch": 1, "train_lm_loss": 2.242760419845581, "learning_rate": 0.0004, "gradient_norm_before_clip": 34.368465423583984, "input_tokens": 299, "padded_positions": 420, "target_tokens": 8, "seconds": 6.796771082999953, "memory": {"process_peak_rss_bytes": 2738208768, "mps_step_allocated_bytes": 2418893312, "mps_step_driver_bytes": 3224928256}}

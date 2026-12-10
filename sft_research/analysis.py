@@ -284,14 +284,51 @@ def model_comparison(study, baselines, out):
     finish_plot(fig, out / "model_comparison.png")
 
 
+def linear_size_comparison(files, out):
+    """Supplement the SFT series with three cheap classical control series."""
+    fig, ax = plt.subplots(figsize=(7.4, 4.3), layout="constrained")
+    results = {}
+    for n, filename in sorted(files, key=lambda item: int(item[0])):
+        with Path(filename).open(newline="") as handle:
+            rows = list(csv.DictReader(handle))
+        grouped = defaultdict(dict)
+        for row in rows:
+            if int(row["n_train"]) != int(n):
+                raise ValueError(f"unexpected N in {filename}")
+            grouped[int(row["synthetic_pct"])][int(row["seed"])] = float(row["test_accuracy"])
+        baseline = grouped[0]
+        if any(set(values) != set(baseline) for values in grouped.values()):
+            raise ValueError(f"unpaired SGD seeds in {filename}")
+        results[n] = {
+            share: paired_stats({seed: score - baseline[seed] for seed, score in values.items()})
+            for share, values in sorted(grouped.items()) if share
+        }
+        holm(list(results[n].values()))
+        errorbar(ax, list(results[n]), list(results[n].values()), f"N={n}")
+    ax.axhline(0, color="black", lw=.8)
+    ax.set(xlabel="Synthetic share (%)", ylabel="Paired test accuracy difference",
+           xticks=[25, 50, 75, 100], title="SGDClassifier size control on the Qwen-generated pool")
+    ax.legend()
+    ax.grid(alpha=.2)
+    finish_plot(fig, out / "sgd_size_by_synthetic_share.png")
+    write_json(out / "sgd_size_statistics.json", results)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("series", type=Path, nargs="+")
+    parser.add_argument("series", type=Path, nargs="*")
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--allow-partial", action="store_true")
     parser.add_argument("--baseline", nargs=2, action="append", default=[], metavar=("NAME", "CSV"))
+    parser.add_argument("--sgd-size", nargs=2, action="append", default=[], metavar=("N", "CSV"))
     args = parser.parse_args()
+    if not args.series and not args.sgd_size:
+        parser.error("provide at least one SFT series or --sgd-size input")
     args.out.mkdir(parents=True, exist_ok=True)
+    if args.sgd_size:
+        linear_size_comparison(args.sgd_size, args.out)
+    if not args.series:
+        return
     series = {}
     table = []
     common = None
