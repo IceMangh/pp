@@ -1,0 +1,475 @@
+{
+  "source_sha256": "baf74193edbd705caf1469bd8153365af48845daa9543c17a4e92a3cd75a50b5",
+  "scores": {
+    "1667": {
+      "reason": "language"
+    },
+    "1674": {
+      "reason": "language"
+    },
+    "1682": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1683": {
+      "reason": "format"
+    },
+    "1685": {
+      "reason": "meta"
+    },
+    "1686": {
+      "reason": "language"
+    },
+    "1689": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1699": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1702": {
+      "reason": "meta"
+    },
+    "1708": {
+      "reason": "format"
+    },
+    "1709": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1711": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1721": {
+      "reason": "format"
+    },
+    "1664": {
+      "reason": null,
+      "probabilities": [
+        0.5814645290374756,
+        0.3124420940876007,
+        0.10609336197376251
+      ],
+      "retained_prefix": "A typical comedy of errors serves its purpose perfectly, weaving layers of absurdity amidst wit. The dialogue is sharp as knives slicing through plates, making audience blood run cold."
+    },
+    "1665": {
+      "reason": null,
+      "probabilities": [
+        0.006150325294584036,
+        0.049638453871011734,
+        0.9442112445831299
+      ]
+    },
+    "1666": {
+      "reason": null,
+      "probabilities": [
+        0.696847677230835,
+        0.2880733609199524,
+        0.01507894229143858
+      ]
+    },
+    "1668": {
+      "reason": null,
+      "probabilities": [
+        0.06990721821784973,
+        0.5774170160293579,
+        0.35267573595046997
+      ]
+    },
+    "1669": {
+      "reason": null,
+      "probabilities": [
+        0.0027505927719175816,
+        0.03611116111278534,
+        0.9611382484436035
+      ],
+      "retained_prefix": "In the heart of Venice's narrow streets, **the elegant old hotel** with its sparkling crystal walls and whispering oak doorways hosts a dazzling celebration."
+    },
+    "1670": {
+      "reason": null,
+      "probabilities": [
+        0.6960164904594421,
+        0.28572332859039307,
+        0.018260177224874496
+      ]
+    },
+    "1671": {
+      "reason": null,
+      "probabilities": [
+        0.004559498280286789,
+        0.01063435897231102,
+        0.9848061203956604
+      ]
+    },
+    "1672": {
+      "reason": null,
+      "probabilities": [
+        0.8847304582595825,
+        0.10654740035533905,
+        0.008722076192498207
+      ],
+      "retained_prefix": "The production design of this film fails to capture the raw, unpolished aesthetics of a classic Hollywood road movie."
+    },
+    "1673": {
+      "reason": null,
+      "probabilities": [
+        0.003438455518335104,
+        0.15257176756858826,
+        0.8439897894859314
+      ],
+      "retained_prefix": "In this road wonderland adventure, the filmmakers take you through a vivid journey from urban life to natural beauty, seamlessly integrating your expectations with unobstructed view of the countryside."
+    },
+    "1675": {
+      "reason": null,
+      "probabilities": [
+        0.007402251474559307,
+        0.04777013137936592,
+        0.944827675819397
+      ]
+    },
+    "1676": {
+      "reason": null,
+      "probabilities": [
+        0.8663051128387451,
+        0.127068892121315,
+        0.006626032758504152
+      ]
+    },
+    "1677": {
+      "reason": null,
+      "probabilities": [
+        0.25302180647850037,
+        0.7178639769554138,
+        0.029114292934536934
+      ]
+    },
+    "1678": {
+      "reason": null,
+      "probabilities": [
+        0.9232671856880188,
+        0.07107321918010712,
+        0.005659556947648525
+      ],
+      "retained_prefix": "This war drama lacks believability and lacks proper pacing, resulting in monotonous action sequences."
+    },
+    "1679": {
+      "reason": null,
+      "probabilities": [
+        0.00408914964646101,
+        0.17893218994140625,
+        0.8169786930084229
+      ]
+    },
+    "1680": {
+      "reason": null,
+      "probabilities": [
+        0.8665243983268738,
+        0.1279195100069046,
+        0.005556088872253895
+      ],
+      "retained_prefix": "Slight plot holes marred the narrative, leading to disorganized plots and characters, which delayed the pacing significantly."
+    },
+    "1681": {
+      "reason": null,
+      "probabilities": [
+        0.01607600972056389,
+        0.33669570088386536,
+        0.6472283601760864
+      ]
+    },
+    "1684": {
+      "reason": null,
+      "probabilities": [
+        0.9107487201690674,
+        0.08247010409832001,
+        0.006781166419386864
+      ]
+    },
+    "1687": {
+      "reason": null,
+      "probabilities": [
+        0.0029959366656839848,
+        0.022699326276779175,
+        0.974304735660553
+      ]
+    },
+    "1688": {
+      "reason": null,
+      "probabilities": [
+        0.8423993587493896,
+        0.1448908895254135,
+        0.012709652073681355
+      ],
+      "retained_prefix": "The science fiction film's production design, despite its grandeur, falls flat. Colorful panels lack the seriousness required, with their neon hues distracting rather than edging out others."
+    },
+    "1690": {
+      "reason": null,
+      "probabilities": [
+        0.9402729868888855,
+        0.055433452129364014,
+        0.004293615929782391
+      ],
+      "retained_prefix": "The documentary saga is a grim portrayal of poverty-stricken villages, where children are brutally tortured without regard for their lives."
+    },
+    "1691": {
+      "reason": null,
+      "probabilities": [
+        0.004725104197859764,
+        0.0363529734313488,
+        0.9589219689369202
+      ],
+      "retained_prefix": "In a stunning artistic vision this ghost drama captures the essence of old town charm through its exquisite production design."
+    },
+    "1692": {
+      "reason": null,
+      "probabilities": [
+        0.914129376411438,
+        0.07872055470943451,
+        0.007149973884224892
+      ],
+      "retained_prefix": "The animated film's score was surprisingly underwhelming—a soundtrack that did little to enhance the emotional energy of the proceedings."
+    },
+    "1693": {
+      "reason": null,
+      "probabilities": [
+        0.0024911793880164623,
+        0.022512495517730713,
+        0.9749963283538818
+      ]
+    },
+    "1694": {
+      "reason": null,
+      "probabilities": [
+        0.8258802890777588,
+        0.15856584906578064,
+        0.015553900972008705
+      ]
+    },
+    "1695": {
+      "reason": null,
+      "probabilities": [
+        0.30369240045547485,
+        0.6475775241851807,
+        0.048730071634054184
+      ]
+    },
+    "1696": {
+      "reason": null,
+      "probabilities": [
+        0.7387006878852844,
+        0.23645712435245514,
+        0.024842223152518272
+      ],
+      "retained_prefix": "While the studio's artistic vision perfectly suits the genre, the production design is far from flawless. The static sets are reminiscent of period dramas with outdated details, making the action less engaging."
+    },
+    "1697": {
+      "reason": null,
+      "probabilities": [
+        0.0051940204575657845,
+        0.26088279485702515,
+        0.7339231967926025
+      ],
+      "retained_prefix": "Looming over the picturesque streets of La Creole City is the ever-present silhouette of a single, strikingly elegant car."
+    },
+    "1698": {
+      "reason": null,
+      "probabilities": [
+        0.7893266081809998,
+        0.20302297174930573,
+        0.007650422863662243
+      ],
+      "retained_prefix": "In the grim backdrop of shadows cast by twilight’s gentle mews, the silence was suffocating, a palpable unease wrapping around the city."
+    },
+    "1700": {
+      "reason": null,
+      "probabilities": [
+        0.8530040979385376,
+        0.13974182307720184,
+        0.00725411344319582
+      ],
+      "retained_prefix": "The screenplay offers few authentic cues for plot development and pacing, leading to disjointed scenes and poorly timed action sequences that disrupt the narrative flow."
+    },
+    "1701": {
+      "reason": null,
+      "probabilities": [
+        0.005403989925980568,
+        0.16719749569892883,
+        0.8273985385894775
+      ],
+      "retained_prefix": "In this splendid narrative exploration, the cinematic landscape of the fictional world is brought to life with an intricate web of intrigue and conflict, each line revealing a new layer of character development."
+    },
+    "1703": {
+      "reason": null,
+      "probabilities": [
+        0.0025746289175003767,
+        0.04037151485681534,
+        0.9570538997650146
+      ]
+    },
+    "1704": {
+      "reason": null,
+      "probabilities": [
+        0.8726853728294373,
+        0.11699289828538895,
+        0.010321682319045067
+      ]
+    },
+    "1705": {
+      "reason": null,
+      "probabilities": [
+        0.011493698693811893,
+        0.1565905064344406,
+        0.8319157958030701
+      ]
+    },
+    "1706": {
+      "reason": null,
+      "probabilities": [
+        0.749727725982666,
+        0.22878947854042053,
+        0.02148287557065487
+      ],
+      "retained_prefix": "The grandiose mansion, constructed of opulent stones, did not withstand the harsh winds that fanned the flames."
+    },
+    "1707": {
+      "reason": null,
+      "probabilities": [
+        0.6885845065116882,
+        0.2984299957752228,
+        0.012985450215637684
+      ]
+    },
+    "1710": {
+      "reason": null,
+      "probabilities": [
+        0.011806583032011986,
+        0.45768624544143677,
+        0.5305071473121643
+      ]
+    },
+    "1712": {
+      "reason": null,
+      "probabilities": [
+        0.8909849524497986,
+        0.10215472429990768,
+        0.006860317662358284
+      ],
+      "retained_prefix": "The film's pacing was sluggish at times, with the plot dragging along while the director's vision crimped. Long segments felt more like extended monologues rather than chronological storylines."
+    },
+    "1713": {
+      "reason": null,
+      "probabilities": [
+        0.017816370353102684,
+        0.47628557682037354,
+        0.505898118019104
+      ]
+    },
+    "1714": {
+      "reason": null,
+      "probabilities": [
+        0.7239195108413696,
+        0.24784941971302032,
+        0.02823103778064251
+      ]
+    },
+    "1715": {
+      "reason": null,
+      "probabilities": [
+        0.003329602535814047,
+        0.09591244906187057,
+        0.9007580280303955
+      ],
+      "retained_prefix": "With its sweeping, climactic plot, this musical film keeps audiences on the edge of their seat from start to finish."
+    },
+    "1716": {
+      "reason": null,
+      "probabilities": [
+        0.18038839101791382,
+        0.781496524810791,
+        0.0381150022149086
+      ]
+    },
+    "1717": {
+      "reason": null,
+      "probabilities": [
+        0.6066785454750061,
+        0.36419034004211426,
+        0.02913110889494419
+      ]
+    },
+    "1718": {
+      "reason": null,
+      "probabilities": [
+        0.7839142084121704,
+        0.20679201185703278,
+        0.009293772280216217
+      ]
+    },
+    "1719": {
+      "reason": null,
+      "probabilities": [
+        0.0063093239441514015,
+        0.09603000432252884,
+        0.8976607322692871
+      ],
+      "retained_prefix": "Cinematography: A testament to artistry. Color palettes evoke emotion without overwhelming it. Camera work is understatement in composition. Animation's essence shines through in details."
+    },
+    "1720": {
+      "reason": null,
+      "probabilities": [
+        0.6281375288963318,
+        0.3421674072742462,
+        0.02969503588974476
+      ],
+      "retained_prefix": "Finally, we've seen the last of Jules Marmot's trench heaping of deaths."
+    },
+    "1722": {
+      "reason": null,
+      "probabilities": [
+        0.8509151339530945,
+        0.13690893352031708,
+        0.01217596884816885
+      ],
+      "retained_prefix": "The finale was lacking enthusiasm. The patriotic song played too smoothly; it felt like a filler. Instead, it seemed to reflect more how things are (i.e., American values)."
+    },
+    "1723": {
+      "reason": null,
+      "probabilities": [
+        0.004878003615885973,
+        0.09436100721359253,
+        0.9007610082626343
+      ]
+    },
+    "1724": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.009357878938317299,
+        0.0624065101146698,
+        0.9282355904579163
+      ],
+      "retained_prefix": "A 30-year-old man with jet-black hair is dancing with the most beautiful woman on the planet."
+    },
+    "1725": {
+      "reason": null,
+      "probabilities": [
+        0.004801217466592789,
+        0.07239564508199692,
+        0.9228031039237976
+      ]
+    },
+    "1726": {
+      "reason": null,
+      "probabilities": [
+        0.9490087032318115,
+        0.04552027955651283,
+        0.005470996722579002
+      ],
+      "retained_prefix": "In that grim green expanse, the cinematography was so bad you could barely see my legs."
+    },
+    "1727": {
+      "reason": null,
+      "probabilities": [
+        0.11037640273571014,
+        0.3651471734046936,
+        0.5244764089584351
+      ]
+    }
+  }
+}

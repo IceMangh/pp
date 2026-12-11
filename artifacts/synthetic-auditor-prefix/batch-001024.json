@@ -1,0 +1,466 @@
+{
+  "source_sha256": "e66f5bf68ac94d15722ccb4bc6b28b895d61a691255bed9d904bebbc08237a7c",
+  "scores": {
+    "1025": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1029": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1032": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1035": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1036": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1054": {
+      "reason": "format"
+    },
+    "1064": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1065": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1066": {
+      "reason": "language"
+    },
+    "1067": {
+      "reason": "format"
+    },
+    "1068": {
+      "reason": "language"
+    },
+    "1074": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1075": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1080": {
+      "reason": "language"
+    },
+    "1085": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1024": {
+      "reason": null,
+      "probabilities": [
+        0.10680732876062393,
+        0.7134650349617004,
+        0.17972759902477264
+      ],
+      "retained_prefix": "In this ambitious and sometimes frustratingly slow-paced documentary, viewers are guided gently through the life of a seemingly ordinary family farm."
+    },
+    "1026": {
+      "reason": null,
+      "probabilities": [
+        0.869895875453949,
+        0.12248320877552032,
+        0.007620912976562977
+      ]
+    },
+    "1027": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8231572508811951,
+        0.1675408035516739,
+        0.009301943704485893
+      ]
+    },
+    "1028": {
+      "reason": null,
+      "probabilities": [
+        0.0656699687242508,
+        0.8217100501060486,
+        0.1126200333237648
+      ]
+    },
+    "1030": {
+      "reason": null,
+      "probabilities": [
+        0.8736768364906311,
+        0.1178610548377037,
+        0.008462072350084782
+      ]
+    },
+    "1031": {
+      "reason": null,
+      "probabilities": [
+        0.05302504450082779,
+        0.8210896253585815,
+        0.12588533759117126
+      ],
+      "retained_prefix": "In this atmospheric, meticulous reconstruction, the narrative's structure is as intricate as a medieval manuscript, weaving layers of intrigue, tension, and cultural clash."
+    },
+    "1033": {
+      "reason": null,
+      "probabilities": [
+        0.003709065029397607,
+        0.015209050849080086,
+        0.9810818433761597
+      ],
+      "retained_prefix": "Of all my recent entries detailing fantastic family comedies, few have captured my attention like this charming family film. The ensemble cast delivers heartfelt moments that make viewers laugh more than they cry."
+    },
+    "1034": {
+      "reason": null,
+      "probabilities": [
+        0.5976643562316895,
+        0.3814612627029419,
+        0.020874444395303726
+      ],
+      "retained_prefix": "In the neon-lit hall, guards stood guard, whispering under their masks, as ruthless heists unfolded behind every screen. The final twist was a mere flash. What truly stunned viewers?"
+    },
+    "1037": {
+      "reason": null,
+      "probabilities": [
+        0.004359024111181498,
+        0.08242633193731308,
+        0.9132146239280701
+      ]
+    },
+    "1038": {
+      "reason": null,
+      "probabilities": [
+        0.7401929497718811,
+        0.24109676480293274,
+        0.018710322678089142
+      ]
+    },
+    "1039": {
+      "reason": null,
+      "probabilities": [
+        0.004721305798739195,
+        0.09325933456420898,
+        0.9020193815231323
+      ],
+      "retained_prefix": "The film's narrative is deeply moving as Dr."
+    },
+    "1040": {
+      "reason": null,
+      "probabilities": [
+        0.8098901510238647,
+        0.18174150586128235,
+        0.008368329145014286
+      ]
+    },
+    "1041": {
+      "reason": null,
+      "probabilities": [
+        0.0034054985735565424,
+        0.04177207127213478,
+        0.9548224806785583
+      ],
+      "retained_prefix": "In this captivating documentary, the score seamlessly encapsulates the emotions through evocative melodies that intertwine with the moving footage and poignant voices of narration."
+    },
+    "1042": {
+      "reason": null,
+      "probabilities": [
+        0.20726211369037628,
+        0.6097061634063721,
+        0.18303170800209045
+      ],
+      "retained_prefix": "At first glance, the production design of this sports film is as much a work of art as it is a drama."
+    },
+    "1043": {
+      "reason": null,
+      "probabilities": [
+        0.03178136795759201,
+        0.40929311513900757,
+        0.5589255094528198
+      ]
+    },
+    "1044": {
+      "reason": null,
+      "probabilities": [
+        0.013898281380534172,
+        0.8720074892044067,
+        0.11409427225589752
+      ],
+      "retained_prefix": "The opening shot of the western panned wide, the dust motes in the dawn light dancing under a night sky as the sun cracked through the clouds."
+    },
+    "1045": {
+      "reason": null,
+      "probabilities": [
+        0.002584216883406043,
+        0.06295795738697052,
+        0.9344577789306641
+      ],
+      "retained_prefix": "Marvel’s “Doctor Strange in the Multiverse of Madness” is a captivating blend of scientific curiosity with fantastical adventure."
+    },
+    "1046": {
+      "reason": null,
+      "probabilities": [
+        0.8447631597518921,
+        0.14754752814769745,
+        0.007689293939620256
+      ],
+      "retained_prefix": "The supporting cast of \"Freaks\" was lacking in depth in contrast to the titular characters. Their roles seemed more like costume work than full-fledged performer's."
+    },
+    "1047": {
+      "reason": null,
+      "probabilities": [
+        0.004067150875926018,
+        0.016176413744688034,
+        0.9797564148902893
+      ]
+    },
+    "1048": {
+      "reason": null,
+      "probabilities": [
+        0.2835279405117035,
+        0.6938372850418091,
+        0.02263474464416504
+      ]
+    },
+    "1049": {
+      "reason": null,
+      "probabilities": [
+        0.005708633456379175,
+        0.12153865396976471,
+        0.8727527856826782
+      ]
+    },
+    "1050": {
+      "reason": null,
+      "probabilities": [
+        0.8456662893295288,
+        0.14682315289974213,
+        0.007510494440793991
+      ]
+    },
+    "1051": {
+      "reason": null,
+      "probabilities": [
+        0.0052991583943367004,
+        0.08395174145698547,
+        0.9107491374015808
+      ]
+    },
+    "1052": {
+      "reason": null,
+      "probabilities": [
+        0.87056964635849,
+        0.12085805088281631,
+        0.008572353981435299
+      ]
+    },
+    "1053": {
+      "reason": null,
+      "probabilities": [
+        0.0033730233553797007,
+        0.017671070992946625,
+        0.9789559841156006
+      ],
+      "retained_prefix": "In this innovative coming-of-age drama, the writing is captivating. The narrative is cleverly crafted and emotionally resonant."
+    },
+    "1055": {
+      "reason": null,
+      "probabilities": [
+        0.0026526753790676594,
+        0.20870275795459747,
+        0.788644552230835
+      ],
+      "retained_prefix": "Opening shot: A bustling cityscape filled with high-rises and colorful neon signs."
+    },
+    "1056": {
+      "reason": null,
+      "probabilities": [
+        0.9247669577598572,
+        0.0694611445069313,
+        0.005771880969405174
+      ],
+      "retained_prefix": "The story lacks direction and depth, and the characters feel interchangeable throughout. The plot seems pointless, with few interesting aspects to explore."
+    },
+    "1057": {
+      "reason": null,
+      "probabilities": [
+        0.005467742215842009,
+        0.026460718363523483,
+        0.9680715203285217
+      ]
+    },
+    "1058": {
+      "reason": null,
+      "probabilities": [
+        0.08863411098718643,
+        0.4064968228340149,
+        0.5048690438270569
+      ],
+      "retained_prefix": "As an aspiring composer, I'm aware of the immense power that music can wield. Yet, I've had a few moments where silence seemed more important than any melody."
+    },
+    "1059": {
+      "reason": null,
+      "probabilities": [
+        0.0023264773190021515,
+        0.02339489385485649,
+        0.9742786288261414
+      ],
+      "retained_prefix": "In a visually stunning display of cinematic genius, the family comedy film \"Avenue Diner\" offers visual spectacle unmatched."
+    },
+    "1060": {
+      "reason": null,
+      "probabilities": [
+        0.9213355183601379,
+        0.07114862650632858,
+        0.007515924982726574
+      ]
+    },
+    "1061": {
+      "reason": null,
+      "probabilities": [
+        0.6423633098602295,
+        0.343743234872818,
+        0.013893518596887589
+      ],
+      "retained_prefix": "A rugged, dashing cowboy stumbles into the deep, untamed West, where danger and bounty await."
+    },
+    "1062": {
+      "reason": null,
+      "probabilities": [
+        0.5763849020004272,
+        0.3720335364341736,
+        0.051581550389528275
+      ],
+      "retained_prefix": "In her performance as the titular character, Sarah brings genuine sorrow to both the lead role and supporting characters, making her feel the weight of loss more palpable than necessary."
+    },
+    "1063": {
+      "reason": null,
+      "probabilities": [
+        0.003929156810045242,
+        0.5221751928329468,
+        0.4738956093788147
+      ]
+    },
+    "1069": {
+      "reason": null,
+      "probabilities": [
+        0.473242849111557,
+        0.5024858713150024,
+        0.024271346628665924
+      ]
+    },
+    "1070": {
+      "reason": null,
+      "probabilities": [
+        0.16821451485157013,
+        0.7652791142463684,
+        0.0665062889456749
+      ]
+    },
+    "1071": {
+      "reason": null,
+      "probabilities": [
+        0.0038794369902461767,
+        0.019603485241532326,
+        0.9765170812606812
+      ],
+      "retained_prefix": "The cinematography of \"Bloodlines: Black Hawk Down\" is absolutely captivating."
+    },
+    "1072": {
+      "reason": null,
+      "probabilities": [
+        0.6012786626815796,
+        0.3821677565574646,
+        0.016553623601794243
+      ]
+    },
+    "1073": {
+      "reason": null,
+      "probabilities": [
+        0.010267404839396477,
+        0.15905728936195374,
+        0.8306753039360046
+      ]
+    },
+    "1076": {
+      "reason": null,
+      "probabilities": [
+        0.8695306181907654,
+        0.12318732589483261,
+        0.0072820973582565784
+      ],
+      "retained_prefix": "In this ghostly tale produced with disdainful elements, every detail of the spiky world she inhabits is an attempt to terrify the unwatched."
+    },
+    "1077": {
+      "reason": null,
+      "probabilities": [
+        0.22449162602424622,
+        0.7446045875549316,
+        0.030903806909918785
+      ],
+      "retained_prefix": "It’s the night before; the police are closing in, leading Mr. Anderson to think they’ve just stumbled upon their latest criminal endeavor."
+    },
+    "1078": {
+      "reason": null,
+      "probabilities": [
+        0.9062769412994385,
+        0.08674328774213791,
+        0.006979781668633223
+      ]
+    },
+    "1079": {
+      "reason": null,
+      "probabilities": [
+        0.002848620293661952,
+        0.04591534286737442,
+        0.9512360095977783
+      ],
+      "retained_prefix": "Film captures the essence of coming of age through stunning visuals and timely themes. The pacing is natural yet engaging, offering moments of intimacy that push viewers further into the emotional journey."
+    },
+    "1081": {
+      "reason": null,
+      "probabilities": [
+        0.006964399013668299,
+        0.045324813574552536,
+        0.9477108120918274
+      ],
+      "retained_prefix": "Detective’s best are often drawn on like a tapestry of rich colors and textures, and one such masterpiece is a tale spun by the skillful hands of an experienced screenwriter."
+    },
+    "1082": {
+      "reason": null,
+      "probabilities": [
+        0.19472190737724304,
+        0.7353396415710449,
+        0.06993848085403442
+      ]
+    },
+    "1083": {
+      "reason": null,
+      "probabilities": [
+        0.0074672941118478775,
+        0.31729936599731445,
+        0.6752333045005798
+      ]
+    },
+    "1084": {
+      "reason": null,
+      "probabilities": [
+        0.5191940069198608,
+        0.46708253026008606,
+        0.013723423704504967
+      ],
+      "retained_prefix": "In the dense shadows of night, tension envelops the streets as the alchemist’s vortices coil around the heist room."
+    },
+    "1086": {
+      "reason": null,
+      "probabilities": [
+        0.1234540268778801,
+        0.7593259215354919,
+        0.11722010374069214
+      ],
+      "retained_prefix": "In the narrative landscape, cinematic prowess often mirrors characters' psychological depths, reflecting on resilience, loss, and the indomitable spirit amidst tragedy."
+    },
+    "1087": {
+      "reason": null,
+      "probabilities": [
+        0.002821285743266344,
+        0.02140604518353939,
+        0.9757726192474365
+      ]
+    }
+  }
+}

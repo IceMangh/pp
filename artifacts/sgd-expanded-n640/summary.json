@@ -1,0 +1,744 @@
+{
+  "config": {
+    "n": 640,
+    "n_per_class": 320,
+    "synthetic_percentages": [
+      0,
+      25,
+      50,
+      75,
+      100
+    ],
+    "synthetic_quotas_per_class": {
+      "0": 0,
+      "25": 80,
+      "50": 160,
+      "75": 240,
+      "100": 320
+    },
+    "seeds": [
+      101,
+      202,
+      303,
+      404,
+      505
+    ],
+    "max_iter_epochs": 20,
+    "vectorizer": {
+      "analyzer": "word",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "n_features": 262144,
+      "lowercase": true,
+      "norm": "l2"
+    },
+    "classifier": {
+      "loss": "log_loss",
+      "penalty": "l2",
+      "alpha": 1e-05,
+      "learning_rate": "optimal",
+      "tol": null,
+      "early_stopping": false
+    },
+    "paired_design": "same seeds and nested samples across all percentages; identical real validation/test for every condition; one independent permutation per (source, class) pool per seed"
+  },
+  "data": {
+    "n_real_train": 64968,
+    "n_synth_train": 2000,
+    "n_validation": 2000,
+    "n_test": 872,
+    "input_metadata": {
+      "pipeline": "lightweight prepare_data.py (no LLM inference)",
+      "dataset": {
+        "source": "GLUE SST-2 official archive",
+        "url": "https://dl.fbaipublicfiles.com/glue/data/SST-2.zip",
+        "files": {
+          "train": "train.tsv",
+          "test": "dev.tsv (official labeled dev split)"
+        },
+        "note": "test.tsv is unlabeled and unused",
+        "seed": 42
+      },
+      "label_mapping": {
+        "0": "negative",
+        "1": "positive"
+      },
+      "splits": {
+        "holdout_size_requested": 2000,
+        "holdout_size_actual": 2000,
+        "holdout_method": "per-class seeded shuffle, stratified by label",
+        "test_source": "official SST-2 dev.tsv"
+      },
+      "synthetic_source": {
+        "generation": {
+          "teacher": "Qwen/Qwen2.5-0.5B-Instruct",
+          "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+          "seed": 20261210,
+          "batch_size": 64,
+          "device": "mps",
+          "dtype": "torch.bfloat16",
+          "torch": "2.9.1",
+          "transformers": "4.57.6",
+          "params": {
+            "do_sample": true,
+            "temperature": 0.95,
+            "top_p": 1.0,
+            "top_k": 50,
+            "max_new_tokens": 40,
+            "repetition_penalty": 1.06,
+            "min_new_tokens": 4,
+            "use_cache": true
+          },
+          "system_template": "You write original excerpts from fictional newspaper movie reviews in English.",
+          "user_template": "Write exactly one original {sentiment} review excerpt for an invented {genre} film. Focus on {aspect}. Use {form} and aim for {length} words. {constraint} Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.",
+          "code_sha256": "df21dc3be0a4f2f6952fb2649818dda9954f490888cea8bc44b22ccb3ba3a288",
+          "local_sha256": {
+            "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+            "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+            "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+            "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+            "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6"
+          },
+          "examples_from_sst2": 0
+        },
+        "raw_batches_sha256": {
+          "batch-000000.json": "8f09f3a9a06f4454000991c851ebb55ec4edddb329bdb6339e6815fc79cde030",
+          "batch-000064.json": "9ad025ffb178e620b15ccdf782a5da43c4a3dc630327f342d224f907fb8b5550",
+          "batch-000128.json": "c9fcd7b4a858c8a7ea99ce4272f6385bbf2fba359e710cd608ea85925794dce3",
+          "batch-000192.json": "9e0fd46ae8820e69b21692da867895d11a71f354f6612ee84e26d363e4fa4982",
+          "batch-000256.json": "03d2a81f5c46f2f372bf83b5347cdbad61578f28bfae51503ab9340a0b1224cd",
+          "batch-000320.json": "b9f496b780098b4efeb4d0ab05350ac532740171839d85b070931a8e495396c3",
+          "batch-000384.json": "6a8e8c30652cfa3ea8cf0aac8e880e4cec0de67b1b6b0e91d658be456f5ac662",
+          "batch-000448.json": "f7a49b6c1098e5660bcff9534be29e22f3b533ed45c60c0e10f82184235edf48",
+          "batch-000512.json": "2aab5c2a25d9f6e90ebb274007a7ee686e984ec482165428a330389b2ef90ca5",
+          "batch-000576.json": "3fd1dc4927f515b0e1d2665395544e9ecb045339c96ff360be51cfa0ef042198",
+          "batch-000640.json": "483ff970e43e75d4203ae0502a2e5c725f514cbe5773da9dfaa0f2940568e4fb",
+          "batch-000704.json": "5f3ee6f936730126f8ab3c8e64636cd7cba6ce4b8e79ab55801ba53fb561192a",
+          "batch-000768.json": "949744dc738ec37df9de0cdbda447cc0600f9d6f232c48699de73ee07dcb050e",
+          "batch-000832.json": "dbfa91cc0380bdd3009cb5215bb85c8375f26bed531d4b49ca6617f680bdeca6",
+          "batch-000896.json": "919ba543526c504b691c533bdd6234d0b44b30b5c2cf5596f1cb20b970c7f03e",
+          "batch-000960.json": "82ebd1acc606cde49b64a60648bbb9a20a4a7f5152e6fa3e138c4307904d2dfa",
+          "batch-001024.json": "e66f5bf68ac94d15722ccb4bc6b28b895d61a691255bed9d904bebbc08237a7c",
+          "batch-001088.json": "b4ac636ebad9a69edb3f897e4295df64a0983ac87482145c3a32f775fdab2234",
+          "batch-001152.json": "233c88b2ddf61d14f2b6cc169586bbbd33f014afd73948dbece642bda67ed6f1",
+          "batch-001216.json": "79f026c0fd63d9d2b7fc1d6bd360f13dd55956b66d942019c048f9444b3722ef",
+          "batch-001280.json": "8a7279638871bad39580fc9afb97478dfa4ec4affe9ca458d854e34088c0f643",
+          "batch-001344.json": "ff3e2a98ec1c2a6adc40656f1e08f408377372be5c7f530bb3f4035bc9774ae7",
+          "batch-001408.json": "dcb8fe7eaa3099e9b0147310de4f523eb6eb88a221d785d14bcf4d4732af3ba6",
+          "batch-001472.json": "bf8d30e9d5b39385fb2e682bf7462141719c0828675a486683b1911ca0291cbf",
+          "batch-001536.json": "d03e3a63f0d06534521530a74f8f989761d7248de611789ef491dbec1ec33332",
+          "batch-001600.json": "2bde1195e7e6603dfc390bdd50a12d86b3d048db1c669457bc0cd3c06fbbafa9",
+          "batch-001664.json": "baf74193edbd705caf1469bd8153365af48845daa9543c17a4e92a3cd75a50b5",
+          "batch-001728.json": "d5f2b43f181a18ba8176c98d5e50ade58af4fcafa3dbf556798c332627eea44d",
+          "batch-001792.json": "4396de806bf7e07d9d462bac5bae28d8113c09925d76f1ff2cb4173d12ed4f03",
+          "batch-001856.json": "241e830a5129f32b7ef0ac1834229db2cf09d9cc6f002e1c7cfea9dfdaf743f3",
+          "batch-001920.json": "953681ab99f1b42708c77ad61de119b9b319f9009550667d15c8f2dbfacdd4e2",
+          "batch-001984.json": "c43757c42d52bc0b35bc2f4efb20b0684b23695262e02c540bb7bb9026d306f3",
+          "batch-002048.json": "05771213abb60d32a181ae391a465a0e9ec29c049f544b62147565608d748f22",
+          "batch-002112.json": "b8881028406660de591226e7bcd00004c10b230a0fe1f015a102d9ec5afac29e",
+          "batch-002176.json": "69c295d01f4251869f587abcc8c25ca0363bd735d0d40a99b73b462a0bd3c395",
+          "batch-002240.json": "489071c21292850050bcc61f721746bcbf0eb33880bf8d99d51ed4ef46742fb0",
+          "batch-002304.json": "c6331e7b803230f3c02b2b0deccddf35d68ed7a239e907771d51060e3cf90afe",
+          "batch-002368.json": "6b2452fabc48bf50851fbab0a7221dfa3124982726c834012615d621d5d52992",
+          "batch-002432.json": "5d1f25a608e27cb963a893052c85de6c5ba5389d9d3791ed8fea2ec58a4362bf",
+          "batch-002496.json": "3cf3a462eb57ff98ba7d567c85db50b246d434810d2f6b6cd877a5455df8cec6",
+          "batch-002560.json": "aadd3cdcb334119bbbcd0875b234a76569c3ad19d6bde42de10c9402d3edbbae",
+          "batch-002624.json": "42fa10b0a9db0edab8f2f79d19f99066f75cd9bf48a3b817a08e0215b377cfe2",
+          "batch-002688.json": "ee1e7fa6df8c8069c60435970622fd6d130dbe30f470fe9d728a238544ea02d2",
+          "batch-002752.json": "982aaf6546b93f2a25fb568d3ce570b6515771f0a2173d5a95567017b486a944",
+          "batch-002816.json": "8a49f3ff551a9d31cb85f1e3b069226759de1fdb9161b9a42c48060846794157",
+          "batch-002880.json": "f2d31ead92969bfa00fd1ad3830cb8353ef74237595628a7b1c7a21257c04e7b",
+          "batch-002944.json": "eb4f319346363172c1956c0bc55df1a1b4ac512997a8f8e64987118fc9ae00d2",
+          "batch-003008.json": "a47e881b1f2150c2091b82c7fa84bc18fe66c442d66a0da6c39ccaf0bed4bd90"
+        },
+        "input_splits_sha256": "56e2e1f2ff81d54bb4ab98e0337b8d08947c765391beaaff7c40667a465f192a",
+        "draws": 3072,
+        "quality_audit": {
+          "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+          "revision": "3216a57f2a0d9c45a2e6c20157c20c49fb4bf9c7",
+          "opposite_probability_threshold": 0.8,
+          "backend": "cpu",
+          "batch_size": 64,
+          "audit_code_sha256": "e514849edd476b40acb0c3caa73eb854554d5ad475047ee9cfc31a212261eae1",
+          "local_sha256": {
+            "config.json": "d2fba19997da698157196ba16f5fcb30a97a7551cef6845a0f3d743ee19c6129",
+            "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+            "pytorch_model.bin": "4d24a3e32a88ed1c4e5b789fc6644e2e767500554e954b27dccf52a8e762cbae",
+            "special_tokens_map.json": "378eb3bf733eb16e65792d7e3fda5b8a4631387ca04d2015199c4d4f22ae554d",
+            "vocab.json": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab"
+          },
+          "scope": "synthetic candidates only; retains complete prefixes before clipped continuations",
+          "note": "TweetEval predictions are a domain-mismatched screen, not ground truth; neutral rows retained",
+          "counts": {
+            "unfinished_or_unpunctuated": 250,
+            "length": 91,
+            "meta": 32,
+            "language": 49,
+            "opposite_sentiment": 104,
+            "retained": 2427,
+            "format": 119
+          },
+          "raw_batches_sha256": {
+            "batch-000000.json": "8f09f3a9a06f4454000991c851ebb55ec4edddb329bdb6339e6815fc79cde030",
+            "batch-000064.json": "9ad025ffb178e620b15ccdf782a5da43c4a3dc630327f342d224f907fb8b5550",
+            "batch-000128.json": "c9fcd7b4a858c8a7ea99ce4272f6385bbf2fba359e710cd608ea85925794dce3",
+            "batch-000192.json": "9e0fd46ae8820e69b21692da867895d11a71f354f6612ee84e26d363e4fa4982",
+            "batch-000256.json": "03d2a81f5c46f2f372bf83b5347cdbad61578f28bfae51503ab9340a0b1224cd",
+            "batch-000320.json": "b9f496b780098b4efeb4d0ab05350ac532740171839d85b070931a8e495396c3",
+            "batch-000384.json": "6a8e8c30652cfa3ea8cf0aac8e880e4cec0de67b1b6b0e91d658be456f5ac662",
+            "batch-000448.json": "f7a49b6c1098e5660bcff9534be29e22f3b533ed45c60c0e10f82184235edf48",
+            "batch-000512.json": "2aab5c2a25d9f6e90ebb274007a7ee686e984ec482165428a330389b2ef90ca5",
+            "batch-000576.json": "3fd1dc4927f515b0e1d2665395544e9ecb045339c96ff360be51cfa0ef042198",
+            "batch-000640.json": "483ff970e43e75d4203ae0502a2e5c725f514cbe5773da9dfaa0f2940568e4fb",
+            "batch-000704.json": "5f3ee6f936730126f8ab3c8e64636cd7cba6ce4b8e79ab55801ba53fb561192a",
+            "batch-000768.json": "949744dc738ec37df9de0cdbda447cc0600f9d6f232c48699de73ee07dcb050e",
+            "batch-000832.json": "dbfa91cc0380bdd3009cb5215bb85c8375f26bed531d4b49ca6617f680bdeca6",
+            "batch-000896.json": "919ba543526c504b691c533bdd6234d0b44b30b5c2cf5596f1cb20b970c7f03e",
+            "batch-000960.json": "82ebd1acc606cde49b64a60648bbb9a20a4a7f5152e6fa3e138c4307904d2dfa",
+            "batch-001024.json": "e66f5bf68ac94d15722ccb4bc6b28b895d61a691255bed9d904bebbc08237a7c",
+            "batch-001088.json": "b4ac636ebad9a69edb3f897e4295df64a0983ac87482145c3a32f775fdab2234",
+            "batch-001152.json": "233c88b2ddf61d14f2b6cc169586bbbd33f014afd73948dbece642bda67ed6f1",
+            "batch-001216.json": "79f026c0fd63d9d2b7fc1d6bd360f13dd55956b66d942019c048f9444b3722ef",
+            "batch-001280.json": "8a7279638871bad39580fc9afb97478dfa4ec4affe9ca458d854e34088c0f643",
+            "batch-001344.json": "ff3e2a98ec1c2a6adc40656f1e08f408377372be5c7f530bb3f4035bc9774ae7",
+            "batch-001408.json": "dcb8fe7eaa3099e9b0147310de4f523eb6eb88a221d785d14bcf4d4732af3ba6",
+            "batch-001472.json": "bf8d30e9d5b39385fb2e682bf7462141719c0828675a486683b1911ca0291cbf",
+            "batch-001536.json": "d03e3a63f0d06534521530a74f8f989761d7248de611789ef491dbec1ec33332",
+            "batch-001600.json": "2bde1195e7e6603dfc390bdd50a12d86b3d048db1c669457bc0cd3c06fbbafa9",
+            "batch-001664.json": "baf74193edbd705caf1469bd8153365af48845daa9543c17a4e92a3cd75a50b5",
+            "batch-001728.json": "d5f2b43f181a18ba8176c98d5e50ade58af4fcafa3dbf556798c332627eea44d",
+            "batch-001792.json": "4396de806bf7e07d9d462bac5bae28d8113c09925d76f1ff2cb4173d12ed4f03",
+            "batch-001856.json": "241e830a5129f32b7ef0ac1834229db2cf09d9cc6f002e1c7cfea9dfdaf743f3",
+            "batch-001920.json": "953681ab99f1b42708c77ad61de119b9b319f9009550667d15c8f2dbfacdd4e2",
+            "batch-001984.json": "c43757c42d52bc0b35bc2f4efb20b0684b23695262e02c540bb7bb9026d306f3",
+            "batch-002048.json": "05771213abb60d32a181ae391a465a0e9ec29c049f544b62147565608d748f22",
+            "batch-002112.json": "b8881028406660de591226e7bcd00004c10b230a0fe1f015a102d9ec5afac29e",
+            "batch-002176.json": "69c295d01f4251869f587abcc8c25ca0363bd735d0d40a99b73b462a0bd3c395",
+            "batch-002240.json": "489071c21292850050bcc61f721746bcbf0eb33880bf8d99d51ed4ef46742fb0",
+            "batch-002304.json": "c6331e7b803230f3c02b2b0deccddf35d68ed7a239e907771d51060e3cf90afe",
+            "batch-002368.json": "6b2452fabc48bf50851fbab0a7221dfa3124982726c834012615d621d5d52992",
+            "batch-002432.json": "5d1f25a608e27cb963a893052c85de6c5ba5389d9d3791ed8fea2ec58a4362bf",
+            "batch-002496.json": "3cf3a462eb57ff98ba7d567c85db50b246d434810d2f6b6cd877a5455df8cec6",
+            "batch-002560.json": "aadd3cdcb334119bbbcd0875b234a76569c3ad19d6bde42de10c9402d3edbbae",
+            "batch-002624.json": "42fa10b0a9db0edab8f2f79d19f99066f75cd9bf48a3b817a08e0215b377cfe2",
+            "batch-002688.json": "ee1e7fa6df8c8069c60435970622fd6d130dbe30f470fe9d728a238544ea02d2",
+            "batch-002752.json": "982aaf6546b93f2a25fb568d3ce570b6515771f0a2173d5a95567017b486a944",
+            "batch-002816.json": "8a49f3ff551a9d31cb85f1e3b069226759de1fdb9161b9a42c48060846794157",
+            "batch-002880.json": "f2d31ead92969bfa00fd1ad3830cb8353ef74237595628a7b1c7a21257c04e7b",
+            "batch-002944.json": "eb4f319346363172c1956c0bc55df1a1b4ac512997a8f8e64987118fc9ae00d2",
+            "batch-003008.json": "a47e881b1f2150c2091b82c7fa84bc18fe66c442d66a0da6c39ccaf0bed4bd90"
+          }
+        },
+        "complete_prefixes_recovered": 1156,
+        "counts_before_balance": {
+          "0": 1242,
+          "1": 1172
+        },
+        "rejections_by_reason": {
+          "exact_duplicate": 2,
+          "opposite_sentiment": 104,
+          "unfinished_or_unpunctuated": 250,
+          "length": 91,
+          "meta": 32,
+          "language": 49,
+          "format": 119,
+          "label_review": 11
+        },
+        "retained": 2000,
+        "requested": 2000,
+        "near_threshold": 0.85,
+        "near_similarity": "candidate-fit TF-IDF char 3–5 cosine",
+        "manual_review_items": 40,
+        "manual_review_sha256": "e2c447747135067c3d0ce4e1555ff736dd1c0d11de881c414207d740ffbe612c",
+        "negation_examples": 312,
+        "contrast_marker_examples": 316,
+        "vocabulary_types": 5809,
+        "word_tokens": 43446,
+        "length_percentiles": [
+          4.0,
+          17.0,
+          22.0,
+          27.0,
+          35.0
+        ],
+        "pool_file_sha256": "b55a1bfd100febfc775c132ae375d71ca1ec22ed58e75497c67437b060269739"
+      },
+      "fewshot_seed_exclusion": {
+        "meta_keys_inspected": [
+          "fewshot_examples",
+          "few_shot_examples",
+          "seed_examples",
+          "seeds",
+          "few_shot_seeds"
+        ],
+        "keys_found": {
+          "few_shot_provenance.examples": 6
+        },
+        "n_seed_texts": 6,
+        "removed_from_validation": 0,
+        "removed_from_real_train": 5,
+        "removed_from_test": 0,
+        "note": "seed texts removed from validation/real_train/test before cross-pool dedup; expected hits are in validation/real_train since seeds come from the SST-2 train split"
+      },
+      "filters": {
+        "dedup_key": "normalized text (lowercase, whitespace-collapsed)",
+        "conflicting_labels": "same normalized text with different labels dropped entirely",
+        "cross_pool_overlap": "priority test > validation > real_train > synthetic_train",
+        "synthetic_dropped_for_overlap": 0,
+        "synthetic_malformed_rows": 0
+      },
+      "counts": {
+        "raw_train_rows": 67349,
+        "raw_dev_rows": 872,
+        "train_conflicts_dropped": 5,
+        "dev_conflicts_dropped": 0,
+        "synth_conflicts_dropped": 0,
+        "real_train": 64968,
+        "synthetic_train": 2000,
+        "validation": 2000,
+        "test": 872,
+        "by_label": {
+          "real_train": {
+            "1": 36327,
+            "0": 28641
+          },
+          "synthetic_train": {
+            "1": 1000,
+            "0": 1000
+          },
+          "validation": {
+            "0": 1000,
+            "1": 1000
+          },
+          "test": {
+            "1": 444,
+            "0": 428
+          }
+        }
+      },
+      "length_stats_words": {
+        "real_train": {
+          "min": 1,
+          "max": 52,
+          "mean": 9.464736485654477
+        },
+        "synthetic_train": {
+          "min": 4,
+          "max": 36,
+          "mean": 21.43
+        }
+      },
+      "original_synthetic_source": {
+        "file": "data/synthetic_train.json",
+        "generator_metadata": {
+          "generator": "Devin interactive agent (SWE-2 Flash Medium) acting as the LLM inside Orchestrator session pp-4; NOT Qwen and NOT an MLX local-model run",
+          "model_note": "Generated by the agent's own language model during the session; no paid API, no external teacher model, no human annotation",
+          "method": "output-first: each example was generated with its label fixed in advance; blocks of 88 negative and 88 positive excerpts were produced separately, then deterministically shuffled (seed 20241210)",
+          "constraints": "unique invented English movie-review excerpts, 6-30 words, varied genres/aspects/lexicon, no lists, digits or labels inside text, no copying of few-shot examples",
+          "few_shot_provenance": {
+            "dataset": "stanfordnlp/sst2",
+            "config": "default",
+            "split": "train",
+            "url": "https://huggingface.co/datasets/stanfordnlp/sst2",
+            "fetch": "https://datasets-server.huggingface.co/rows?dataset=stanfordnlp%2Fsst2&config=default&split=train",
+            "examples": [
+              {
+                "hf_index": 1,
+                "label": 0,
+                "sentence": "contains no wit , only labored gags "
+              },
+              {
+                "hf_index": 2,
+                "label": 1,
+                "sentence": "that loves its characters and communicates something rather beautiful about human nature "
+              },
+              {
+                "hf_index": 5,
+                "label": 0,
+                "sentence": "that's far too tragic to merit such superficial treatment "
+              },
+              {
+                "hf_index": 6,
+                "label": 1,
+                "sentence": "demonstrates that the director of such hollywood blockbusters as patriot games can still turn out a small , personal film with an emotional wallop . "
+              },
+              {
+                "hf_index": 8,
+                "label": 0,
+                "sentence": "a depressed fifteen-year-old 's suicidal poetry "
+              },
+              {
+                "hf_index": 25,
+                "label": 1,
+                "sentence": "enriched by an imaginatively mixed cast of antic spirits "
+              }
+            ]
+          },
+          "reproducibility": "the delivered artifact is a frozen pool: this JSON is the canonical synthetic_train. Agent reruns are not guaranteed bitwise-identical; regenerate only from this file, not by re-prompting",
+          "intended_n": 160,
+          "intended_n_note": "N=160 (80/class) downstream; this pool provides 88/class so exact quotas can be met by nested sampling",
+          "generated": "2026-12-10",
+          "session": "pp-4"
+        },
+        "note": "frozen pool produced externally; see its metadata for the generator"
+      }
+    }
+  },
+  "conditions": {
+    "0": {
+      "n_seeds": 5,
+      "metrics": {
+        "train_logloss": {
+          "mean": 0.020568903347010437,
+          "std": 0.00017651109339485903
+        },
+        "val_logloss": {
+          "mean": 0.6530661724197465,
+          "std": 0.01802949504539103
+        },
+        "test_accuracy": {
+          "mean": 0.6667431192660551,
+          "std": 0.013339280755592063
+        },
+        "test_logloss": {
+          "mean": 0.648756742573853,
+          "std": 0.012853550416378161
+        },
+        "test_macro_f1": {
+          "mean": 0.6663591990304955,
+          "std": 0.013668884781701397
+        }
+      }
+    },
+    "25": {
+      "n_seeds": 5,
+      "metrics": {
+        "train_logloss": {
+          "mean": 0.020607987250238026,
+          "std": 0.0003119299543697571
+        },
+        "val_logloss": {
+          "mean": 0.67712290929942,
+          "std": 0.017160381393157766
+        },
+        "test_accuracy": {
+          "mean": 0.6529816513761468,
+          "std": 0.0052926517244102425
+        },
+        "test_logloss": {
+          "mean": 0.6600392140358344,
+          "std": 0.009718390870700385
+        },
+        "test_macro_f1": {
+          "mean": 0.6526928425434411,
+          "std": 0.005213362264329941
+        }
+      },
+      "paired_diff_vs_0pct": {
+        "train_logloss": {
+          "mean_diff": 3.908390322759289e-05,
+          "std_diff": 0.00024349050554409467,
+          "per_seed_diff": {
+            "101": 0.0003081680240899845,
+            "202": 1.992206042370978e-05,
+            "303": 0.00020132597342149491,
+            "404": -0.0003299627616850688,
+            "505": -4.033780112155938e-06
+          }
+        },
+        "val_logloss": {
+          "mean_diff": 0.024056736879673423,
+          "std_diff": 0.014117914684643353,
+          "per_seed_diff": {
+            "101": 0.03561094652561725,
+            "202": 0.0005925556060060178,
+            "303": 0.03416181490608494,
+            "404": 0.02713324375420445,
+            "505": 0.02278512360645446
+          }
+        },
+        "test_accuracy": {
+          "mean_diff": -0.013761467889908263,
+          "std_diff": 0.01510543563339393,
+          "per_seed_diff": {
+            "101": -0.03096330275229353,
+            "202": 0.00917431192660556,
+            "303": -0.012614678899082521,
+            "404": -0.022935779816513846,
+            "505": -0.011467889908256979
+          }
+        },
+        "test_logloss": {
+          "mean_diff": 0.011282471461981646,
+          "std_diff": 0.01394122336676615,
+          "per_seed_diff": {
+            "101": 0.0037979630500004635,
+            "202": -0.00022486528464438216,
+            "303": 0.032272105791773864,
+            "404": 0.01884026550559481,
+            "505": 0.0017268882471834779
+          }
+        },
+        "test_macro_f1": {
+          "mean_diff": -0.013666356487054299,
+          "std_diff": 0.015371165338783117,
+          "per_seed_diff": {
+            "101": -0.030950266475205712,
+            "202": 0.009796817826567383,
+            "303": -0.012623664673234058,
+            "404": -0.023136996265424203,
+            "505": -0.011417672847974902
+          }
+        }
+      }
+    },
+    "50": {
+      "n_seeds": 5,
+      "metrics": {
+        "train_logloss": {
+          "mean": 0.020149333517497432,
+          "std": 0.00028332919764892725
+        },
+        "val_logloss": {
+          "mean": 0.7013485031719244,
+          "std": 0.016843987431530563
+        },
+        "test_accuracy": {
+          "mean": 0.6272935779816514,
+          "std": 0.006175647714603768
+        },
+        "test_logloss": {
+          "mean": 0.6997707588921136,
+          "std": 0.02118657017468607
+        },
+        "test_macro_f1": {
+          "mean": 0.6265498484026214,
+          "std": 0.0066728379279761
+        }
+      },
+      "paired_diff_vs_0pct": {
+        "train_logloss": {
+          "mean_diff": -0.00041956982951300294,
+          "std_diff": 0.0003565362726006964,
+          "per_seed_diff": {
+            "101": -1.3011533387025792e-05,
+            "202": -5.244823699452825e-05,
+            "303": -0.0006244246962322127,
+            "404": -0.0007522424361819241,
+            "505": -0.0006557222447693238
+          }
+        },
+        "val_logloss": {
+          "mean_diff": 0.048282330752177936,
+          "std_diff": 0.019641180343502006,
+          "per_seed_diff": {
+            "101": 0.04867610634193653,
+            "202": 0.016949680914273513,
+            "303": 0.07130064335671737,
+            "404": 0.0522843999017355,
+            "505": 0.05220082324622677
+          }
+        },
+        "test_accuracy": {
+          "mean_diff": -0.03944954128440368,
+          "std_diff": 0.013775795293986457,
+          "per_seed_diff": {
+            "101": -0.06077981651376141,
+            "202": -0.022935779816513735,
+            "303": -0.0344036697247706,
+            "404": -0.037844036697247785,
+            "505": -0.041284403669724856
+          }
+        },
+        "test_logloss": {
+          "mean_diff": 0.051014016318260705,
+          "std_diff": 0.03102101451531407,
+          "per_seed_diff": {
+            "101": 0.044401407267258164,
+            "202": 0.0216505022043868,
+            "303": 0.08516289806344979,
+            "404": 0.08172239559912164,
+            "505": 0.022132878457087113
+          }
+        },
+        "test_macro_f1": {
+          "mean_diff": -0.03980935062787412,
+          "std_diff": 0.01473345667858961,
+          "per_seed_diff": {
+            "101": -0.06267070450973722,
+            "202": -0.021980512657340467,
+            "303": -0.03509058054921366,
+            "404": -0.03799808827292972,
+            "505": -0.04130686715014953
+          }
+        }
+      }
+    },
+    "75": {
+      "n_seeds": 5,
+      "metrics": {
+        "train_logloss": {
+          "mean": 0.019353825855337813,
+          "std": 0.0004044310048086694
+        },
+        "val_logloss": {
+          "mean": 0.7231858310350479,
+          "std": 0.021452677751407
+        },
+        "test_accuracy": {
+          "mean": 0.6181192660550459,
+          "std": 0.017710372948945532
+        },
+        "test_logloss": {
+          "mean": 0.7219906388304741,
+          "std": 0.025958057030514823
+        },
+        "test_macro_f1": {
+          "mean": 0.6173159161782166,
+          "std": 0.01926490237465271
+        }
+      },
+      "paired_diff_vs_0pct": {
+        "train_logloss": {
+          "mean_diff": -0.0012150774916726234,
+          "std_diff": 0.00048177584462438854,
+          "per_seed_diff": {
+            "101": -0.0011504260395100233,
+            "202": -0.00045160045145728814,
+            "303": -0.0014790793343243541,
+            "404": -0.0017343521624514566,
+            "505": -0.0012599294706199943
+          }
+        },
+        "val_logloss": {
+          "mean_diff": 0.07011965861530137,
+          "std_diff": 0.028933931210904137,
+          "per_seed_diff": {
+            "101": 0.0948274106872723,
+            "202": 0.02979532611360891,
+            "303": 0.10118561958051953,
+            "404": 0.05867145609736868,
+            "505": 0.0661184805977374
+          }
+        },
+        "test_accuracy": {
+          "mean_diff": -0.04862385321100919,
+          "std_diff": 0.027338352758001273,
+          "per_seed_diff": {
+            "101": -0.09518348623853212,
+            "202": -0.022935779816513735,
+            "303": -0.044724770642201817,
+            "404": -0.041284403669724856,
+            "505": -0.03899082568807344
+          }
+        },
+        "test_logloss": {
+          "mean_diff": 0.07323389625662113,
+          "std_diff": 0.030064389383394268,
+          "per_seed_diff": {
+            "101": 0.10789638747470676,
+            "202": 0.04086810250505346,
+            "303": 0.09104845423080743,
+            "404": 0.08375552977113998,
+            "505": 0.04260100730139804
+          }
+        },
+        "test_macro_f1": {
+          "mean_diff": -0.04904328285227886,
+          "std_diff": 0.029257153014822145,
+          "per_seed_diff": {
+            "101": -0.09900855774084916,
+            "202": -0.022033299067313328,
+            "303": -0.044757512857359516,
+            "404": -0.04132295063533531,
+            "505": -0.03809409396053698
+          }
+        }
+      }
+    },
+    "100": {
+      "n_seeds": 5,
+      "metrics": {
+        "train_logloss": {
+          "mean": 0.018401745970667453,
+          "std": 0.00025375658845963145
+        },
+        "val_logloss": {
+          "mean": 0.7669178604468669,
+          "std": 0.016191979252280598
+        },
+        "test_accuracy": {
+          "mean": 0.5947247706422019,
+          "std": 0.01859071938454993
+        },
+        "test_logloss": {
+          "mean": 0.7582666122699445,
+          "std": 0.02350047978830877
+        },
+        "test_macro_f1": {
+          "mean": 0.5927415987103787,
+          "std": 0.01840777289291112
+        }
+      },
+      "paired_diff_vs_0pct": {
+        "train_logloss": {
+          "mean_diff": -0.002167157376342985,
+          "std_diff": 0.00041392528885863253,
+          "per_seed_diff": {
+            "101": -0.0019651194942062918,
+            "202": -0.001780369423896068,
+            "303": -0.0028517343750804613,
+            "404": -0.002015160367240608,
+            "505": -0.0022234032212914943
+          }
+        },
+        "val_logloss": {
+          "mean_diff": 0.1138516880271204,
+          "std_diff": 0.025869098219614556,
+          "per_seed_diff": {
+            "101": 0.12468214835097047,
+            "202": 0.08651641371743957,
+            "303": 0.14917571964014575,
+            "404": 0.09052345512699067,
+            "505": 0.11836070330005555
+          }
+        },
+        "test_accuracy": {
+          "mean_diff": -0.07201834862385322,
+          "std_diff": 0.023353422300316923,
+          "per_seed_diff": {
+            "101": -0.10779816513761464,
+            "202": -0.07912844036697242,
+            "303": -0.047018348623853234,
+            "404": -0.06880733944954132,
+            "505": -0.05733944954128445
+          }
+        },
+        "test_logloss": {
+          "mean_diff": 0.10950986969609174,
+          "std_diff": 0.025879677768517184,
+          "per_seed_diff": {
+            "101": 0.14656834514590045,
+            "202": 0.10633027361402225,
+            "303": 0.10798378051871604,
+            "404": 0.11295374456556384,
+            "505": 0.07371320463625608
+          }
+        },
+        "test_macro_f1": {
+          "mean_diff": -0.0736176003201167,
+          "std_diff": 0.023563125575804963,
+          "per_seed_diff": {
+            "101": -0.11093156830811646,
+            "202": -0.07845337599574909,
+            "303": -0.048542351187521704,
+            "404": -0.06899374757874166,
+            "505": -0.06116695853045462
+          }
+        }
+      }
+    }
+  }
+}

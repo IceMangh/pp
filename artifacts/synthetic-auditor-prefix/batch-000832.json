@@ -1,0 +1,477 @@
+{
+  "source_sha256": "dbfa91cc0380bdd3009cb5215bb85c8375f26bed531d4b49ca6617f680bdeca6",
+  "scores": {
+    "843": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "854": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "859": {
+      "reason": "length"
+    },
+    "862": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "863": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "867": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "868": {
+      "reason": "meta"
+    },
+    "870": {
+      "reason": "format"
+    },
+    "872": {
+      "reason": "length"
+    },
+    "873": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "879": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "884": {
+      "reason": "length"
+    },
+    "832": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0037188457790762186,
+        0.028672177344560623,
+        0.9676089882850647
+      ]
+    },
+    "833": {
+      "reason": null,
+      "probabilities": [
+        0.0029482024256139994,
+        0.029027391225099564,
+        0.9680243730545044
+      ],
+      "retained_prefix": "A documentary film about the intricate dance of life offers a captivating perspective. Never before seen images and stories of diverse individuals celebrating life beautifully."
+    },
+    "834": {
+      "reason": null,
+      "probabilities": [
+        0.8494431376457214,
+        0.1396278291940689,
+        0.010928941890597343
+      ],
+      "retained_prefix": "The character portrayal was deeply moving, yet unfortunately, lacked genuine empathy."
+    },
+    "835": {
+      "reason": null,
+      "probabilities": [
+        0.03230023756623268,
+        0.7571733593940735,
+        0.21052639186382294
+      ]
+    },
+    "836": {
+      "reason": null,
+      "probabilities": [
+        0.2874426543712616,
+        0.6609534621238708,
+        0.05160384625196457
+      ]
+    },
+    "837": {
+      "reason": null,
+      "probabilities": [
+        0.016678011044859886,
+        0.06850400567054749,
+        0.9148179292678833
+      ],
+      "retained_prefix": "In sharp contrast to the slick tricks of the heist directors, the star steals the show with their fluid, comedic sleight of hand. The action is just perfect."
+    },
+    "838": {
+      "reason": null,
+      "probabilities": [
+        0.597721517086029,
+        0.353206604719162,
+        0.04907187819480896
+      ]
+    },
+    "839": {
+      "reason": null,
+      "probabilities": [
+        0.003151780692860484,
+        0.016072731465101242,
+        0.9807754755020142
+      ]
+    },
+    "840": {
+      "reason": null,
+      "probabilities": [
+        0.05906862020492554,
+        0.8942914009094238,
+        0.04663996025919914
+      ],
+      "retained_prefix": "In the dark of the screen, detective Tom Haines navigates a tense city where secrets dance in underbrush."
+    },
+    "841": {
+      "reason": null,
+      "probabilities": [
+        0.001980036264285445,
+        0.034560587257146835,
+        0.9634594321250916
+      ]
+    },
+    "842": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0069145383313298225,
+        0.034297678619623184,
+        0.9587877988815308
+      ]
+    },
+    "844": {
+      "reason": null,
+      "probabilities": [
+        0.9305447936058044,
+        0.06376318633556366,
+        0.005692023318260908
+      ]
+    },
+    "845": {
+      "reason": null,
+      "probabilities": [
+        0.0024344439152628183,
+        0.022863876074552536,
+        0.9747016429901123
+      ]
+    },
+    "846": {
+      "reason": null,
+      "probabilities": [
+        0.5771014094352722,
+        0.31155189871788025,
+        0.11134659498929977
+      ],
+      "retained_prefix": "The editing of Sean Connery's script had made my eyes tear down the whole way."
+    },
+    "847": {
+      "reason": null,
+      "probabilities": [
+        0.007310200948268175,
+        0.2676517963409424,
+        0.7250380516052246
+      ]
+    },
+    "848": {
+      "reason": null,
+      "probabilities": [
+        0.926345705986023,
+        0.06889493763446808,
+        0.004759395495057106
+      ]
+    },
+    "849": {
+      "reason": null,
+      "probabilities": [
+        0.007923123426735401,
+        0.5963444709777832,
+        0.39573240280151367
+      ],
+      "retained_prefix": "In the heart of a bustling city stood a quiet corner, where the life of street musician Jesse was born into a rich, but unassuming, neighborhood."
+    },
+    "850": {
+      "reason": null,
+      "probabilities": [
+        0.034543633460998535,
+        0.6348814964294434,
+        0.3305748701095581
+      ]
+    },
+    "851": {
+      "reason": null,
+      "probabilities": [
+        0.06723818182945251,
+        0.6357604265213013,
+        0.297001451253891
+      ]
+    },
+    "852": {
+      "reason": null,
+      "probabilities": [
+        0.9024301171302795,
+        0.09104511141777039,
+        0.006524684373289347
+      ],
+      "retained_prefix": "The young girl struggled through the dark, lonely corridors at a mental health crisis center. It was all she could handle; death became an uncountable weight bearing down on her."
+    },
+    "853": {
+      "reason": null,
+      "probabilities": [
+        0.6726127862930298,
+        0.3030897378921509,
+        0.024297507479786873
+      ]
+    },
+    "855": {
+      "reason": null,
+      "probabilities": [
+        0.0021975550334900618,
+        0.04646652936935425,
+        0.9513359069824219
+      ]
+    },
+    "856": {
+      "reason": null,
+      "probabilities": [
+        0.866229236125946,
+        0.126906156539917,
+        0.006864589173346758
+      ],
+      "retained_prefix": "The final moments showcased a dire blunder, where the protagonist's plan met with an unyielding futility. The narrative struggled to pull itself together amidst the cosmic chaos that consumed the screen."
+    },
+    "857": {
+      "reason": null,
+      "probabilities": [
+        0.005861728917807341,
+        0.24829548597335815,
+        0.7458428144454956
+      ]
+    },
+    "858": {
+      "reason": null,
+      "probabilities": [
+        0.09103551506996155,
+        0.7800886631011963,
+        0.1288757175207138
+      ],
+      "retained_prefix": "In this ghost tale film, the relentless silence that looms over our lives can be eerily amplified by the haunting melody of distant recording sessions."
+    },
+    "860": {
+      "reason": null,
+      "probabilities": [
+        0.8418763279914856,
+        0.150392085313797,
+        0.007731616031378508
+      ]
+    },
+    "861": {
+      "reason": null,
+      "probabilities": [
+        0.01991877146065235,
+        0.15125633776187897,
+        0.8288248777389526
+      ],
+      "retained_prefix": "In a delightful whirl of wit and menace, The Animated Movie takes you on a journey of hilarity as characters like Big Hero 6, Mr."
+    },
+    "864": {
+      "reason": null,
+      "probabilities": [
+        0.13127079606056213,
+        0.3739294409751892,
+        0.49479973316192627
+      ]
+    },
+    "865": {
+      "reason": null,
+      "probabilities": [
+        0.007540786173194647,
+        0.17217114567756653,
+        0.8202880620956421
+      ]
+    },
+    "866": {
+      "reason": null,
+      "probabilities": [
+        0.6893526911735535,
+        0.2876233458518982,
+        0.02302398905158043
+      ],
+      "retained_prefix": "The concluding shots of our outlaw hero were a stark reminder that his journey had been but a dream, replaced by the harsh realities of life."
+    },
+    "869": {
+      "reason": null,
+      "probabilities": [
+        0.007533438969403505,
+        0.6042001843452454,
+        0.388266384601593
+      ]
+    },
+    "871": {
+      "reason": null,
+      "probabilities": [
+        0.002113368595018983,
+        0.026534486562013626,
+        0.9713521599769592
+      ]
+    },
+    "874": {
+      "reason": null,
+      "probabilities": [
+        0.4492569863796234,
+        0.4886031746864319,
+        0.06213986501097679
+      ]
+    },
+    "875": {
+      "reason": null,
+      "probabilities": [
+        0.00235668383538723,
+        0.019360369071364403,
+        0.9782829284667969
+      ],
+      "retained_prefix": "The supporting cast of the War Drama is quite impressive. Their roles are both nuanced and fully realized, bringing depth to memorable characters."
+    },
+    "876": {
+      "reason": null,
+      "probabilities": [
+        0.8649450540542603,
+        0.12794068455696106,
+        0.007114266976714134
+      ]
+    },
+    "877": {
+      "reason": null,
+      "probabilities": [
+        0.00723892031237483,
+        0.40094730257987976,
+        0.5918137431144714
+      ]
+    },
+    "878": {
+      "reason": null,
+      "probabilities": [
+        0.9324329495429993,
+        0.0616459958255291,
+        0.0059209889732301235
+      ],
+      "retained_prefix": "The adaptation of this ghost story failed spectacularly. The dialogue was flat and mechanical, mirroring the film's pretentious tone."
+    },
+    "880": {
+      "reason": null,
+      "probabilities": [
+        0.015426642261445522,
+        0.9138640761375427,
+        0.07070932537317276
+      ],
+      "retained_prefix": "Opening scenes often set the tone, so consider the tension developing within its characters."
+    },
+    "881": {
+      "reason": null,
+      "probabilities": [
+        0.012688610702753067,
+        0.3717004656791687,
+        0.6156108975410461
+      ]
+    },
+    "882": {
+      "reason": null,
+      "probabilities": [
+        0.022947542369365692,
+        0.3345940411090851,
+        0.642458438873291
+      ],
+      "retained_prefix": "In \"Mourning a Boy,\" the film masterfully weaves friendship into the fabric of the story, but few aspects mirror the genuine depth and warmth that should inhabit it."
+    },
+    "883": {
+      "reason": null,
+      "probabilities": [
+        0.005597142968326807,
+        0.014385753311216831,
+        0.9800170660018921
+      ],
+      "retained_prefix": "Never had you ever felt so alive! The ending of this poignant coming-of-age drama blew me away. No more secrets or regrets, just one big, proud celebration."
+    },
+    "885": {
+      "reason": null,
+      "probabilities": [
+        0.008551948703825474,
+        0.06140588968992233,
+        0.9300421476364136
+      ],
+      "retained_prefix": "This animated marvel brilliantly weaves fantastical dialogues into a timeless, emotional story. Each creature speaks in a language that brings joy and sorrow to those it cares for."
+    },
+    "886": {
+      "reason": null,
+      "probabilities": [
+        0.5382227897644043,
+        0.44035768508911133,
+        0.021419569849967957
+      ]
+    },
+    "887": {
+      "reason": null,
+      "probabilities": [
+        0.01455728430300951,
+        0.07493358105421066,
+        0.9105091094970703
+      ]
+    },
+    "888": {
+      "reason": null,
+      "probabilities": [
+        0.8533750176429749,
+        0.13943155109882355,
+        0.007193481083959341
+      ],
+      "retained_prefix": "The dialogue lacked emotional depth and conveyed no personal connection. The storyline seemed more focused on the plot than the characters' development."
+    },
+    "889": {
+      "reason": null,
+      "probabilities": [
+        0.00258104270324111,
+        0.029553186148405075,
+        0.9678657650947571
+      ]
+    },
+    "890": {
+      "reason": null,
+      "probabilities": [
+        0.8576357960700989,
+        0.13414423167705536,
+        0.008219997398555279
+      ],
+      "retained_prefix": "Every minute’s silence was no escape from the trenches of the conflict. The screen’s life dwindled, allowing no sound where a human voice should be heard."
+    },
+    "891": {
+      "reason": null,
+      "probabilities": [
+        0.7646244168281555,
+        0.2238365262746811,
+        0.011539076454937458
+      ]
+    },
+    "892": {
+      "reason": null,
+      "probabilities": [
+        0.8661138415336609,
+        0.12626558542251587,
+        0.007620612625032663
+      ]
+    },
+    "893": {
+      "reason": null,
+      "probabilities": [
+        0.41626647114753723,
+        0.5382305383682251,
+        0.04550298675894737
+      ]
+    },
+    "894": {
+      "reason": null,
+      "probabilities": [
+        0.8996331095695496,
+        0.0948212668299675,
+        0.005545618943870068
+      ]
+    },
+    "895": {
+      "reason": null,
+      "probabilities": [
+        0.013640865683555603,
+        0.21280182898044586,
+        0.7735572457313538
+      ],
+      "retained_prefix": "In this poignant satiric journey, the filmmakers delve into the intricate nuances of grief, crafting a visually striking visual narrative that leaves viewers breathless after each poignant sequence."
+    }
+  }
+}

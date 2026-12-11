@@ -1,0 +1,486 @@
+{
+  "source_sha256": "5d1f25a608e27cb963a893052c85de6c5ba5389d9d3791ed8fea2ec58a4362bf",
+  "scores": {
+    "2434": {
+      "reason": "format"
+    },
+    "2436": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2447": {
+      "reason": "meta"
+    },
+    "2455": {
+      "reason": "language"
+    },
+    "2460": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2463": {
+      "reason": "format"
+    },
+    "2475": {
+      "reason": "language"
+    },
+    "2476": {
+      "reason": "format"
+    },
+    "2478": {
+      "reason": "format"
+    },
+    "2483": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2490": {
+      "reason": "format"
+    },
+    "2432": {
+      "reason": null,
+      "probabilities": [
+        0.81009441614151,
+        0.17427588999271393,
+        0.01562967523932457
+      ]
+    },
+    "2433": {
+      "reason": null,
+      "probabilities": [
+        0.005621322430670261,
+        0.08035498112440109,
+        0.9140236973762512
+      ],
+      "retained_prefix": "In this atmospheric blend of whimsy and heart, the lead's charmingly mischievous presence unifies the ensemble with equal deftness."
+    },
+    "2435": {
+      "reason": null,
+      "probabilities": [
+        0.002544659422710538,
+        0.02198430709540844,
+        0.975471019744873
+      ],
+      "retained_prefix": "Charming cinematography by [Director's Name] envelops every frame, transporting viewers into breathtaking landscapes that capture both beauty and drama."
+    },
+    "2437": {
+      "reason": null,
+      "probabilities": [
+        0.0023962552659213543,
+        0.020664652809500694,
+        0.9769391417503357
+      ]
+    },
+    "2438": {
+      "reason": null,
+      "probabilities": [
+        0.7617454528808594,
+        0.22900110483169556,
+        0.009253516793251038
+      ]
+    },
+    "2439": {
+      "reason": null,
+      "probabilities": [
+        0.01475267019122839,
+        0.12820301949977875,
+        0.8570443391799927
+      ]
+    },
+    "2440": {
+      "reason": null,
+      "probabilities": [
+        0.8810133934020996,
+        0.11000963300466537,
+        0.00897692609578371
+      ]
+    },
+    "2441": {
+      "reason": null,
+      "probabilities": [
+        0.18704137206077576,
+        0.535308301448822,
+        0.27765029668807983
+      ]
+    },
+    "2442": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.00571393920108676,
+        0.18628016114234924,
+        0.8080058693885803
+      ],
+      "retained_prefix": "As the camera slowly trailed over the soft, smooth edges of the river, the director’s intent was to capture a mesmerizing moment of peaceful tranquility."
+    },
+    "2443": {
+      "reason": null,
+      "probabilities": [
+        0.6506589651107788,
+        0.3300006091594696,
+        0.019340435042977333
+      ]
+    },
+    "2444": {
+      "reason": null,
+      "probabilities": [
+        0.7982800602912903,
+        0.19258305430412292,
+        0.009136919863522053
+      ]
+    },
+    "2445": {
+      "reason": null,
+      "probabilities": [
+        0.00695834681391716,
+        0.434453547000885,
+        0.5585880875587463
+      ],
+      "retained_prefix": "Take a high-level look at this inventive tale of the future where an alien probe sends humanity shipping out via intergalactic space station."
+    },
+    "2446": {
+      "reason": null,
+      "probabilities": [
+        0.4335416555404663,
+        0.5446306467056274,
+        0.021827753633260727
+      ],
+      "retained_prefix": "The director’s choice to juxtapose stark contrasts between characters—his character’s psychological arc and his comedic journey—effectively shapes the narrative."
+    },
+    "2448": {
+      "reason": null,
+      "probabilities": [
+        0.17828477919101715,
+        0.7113528847694397,
+        0.11036235839128494
+      ],
+      "retained_prefix": "The detective's story was plodding without zest, strutting like a lumbering horse."
+    },
+    "2449": {
+      "reason": null,
+      "probabilities": [
+        0.0029946586582809687,
+        0.012392986565828323,
+        0.9846124053001404
+      ]
+    },
+    "2450": {
+      "reason": null,
+      "probabilities": [
+        0.4485427141189575,
+        0.4902511537075043,
+        0.06120608001947403
+      ]
+    },
+    "2451": {
+      "reason": null,
+      "probabilities": [
+        0.025050517171621323,
+        0.5562899708747864,
+        0.4186594486236572
+      ]
+    },
+    "2452": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.020093079656362534,
+        0.16145868599414825,
+        0.8184481859207153
+      ]
+    },
+    "2453": {
+      "reason": null,
+      "probabilities": [
+        0.018055152148008347,
+        0.5414185523986816,
+        0.4405263066291809
+      ],
+      "retained_prefix": "Director manages to create characters who feel like living things under close scrutiny, much like young protagonists do within their own dramas."
+    },
+    "2454": {
+      "reason": null,
+      "probabilities": [
+        0.6702405214309692,
+        0.3146781623363495,
+        0.015081298537552357
+      ],
+      "retained_prefix": "The film's ensemble of voice-overs, which serves as a constant reminder of the characters' personalities while appearing to play them, is rather distracting."
+    },
+    "2456": {
+      "reason": null,
+      "probabilities": [
+        0.8906143307685852,
+        0.10221312195062637,
+        0.007172629702836275
+      ]
+    },
+    "2457": {
+      "reason": null,
+      "probabilities": [
+        0.0054616779088974,
+        0.22466707229614258,
+        0.7698712348937988
+      ],
+      "retained_prefix": "In this innovative documentary, the screen captures the nuances of human communication in real life, bringing a deeply humanistic approach to understanding social dynamics."
+    },
+    "2458": {
+      "reason": null,
+      "probabilities": [
+        0.9145282506942749,
+        0.07836034148931503,
+        0.007111391518265009
+      ]
+    },
+    "2459": {
+      "reason": null,
+      "probabilities": [
+        0.014064952731132507,
+        0.1058407723903656,
+        0.8800942897796631
+      ]
+    },
+    "2461": {
+      "reason": null,
+      "probabilities": [
+        0.004777664318680763,
+        0.06041814386844635,
+        0.9348042607307434
+      ],
+      "retained_prefix": "For that captivating historical drama, this film breathes new life into history, painting vivid images and emotions that truly transport the audience to that time and place."
+    },
+    "2462": {
+      "reason": null,
+      "probabilities": [
+        0.03782534599304199,
+        0.27129191160202026,
+        0.690882682800293
+      ],
+      "retained_prefix": "The lush green trees and crystal-clear blue waters of the Serengeti presented a breathtaking scene of nature's might, but the reality was often harsher than the film depicted."
+    },
+    "2464": {
+      "reason": null,
+      "probabilities": [
+        0.5442402362823486,
+        0.36828604340553284,
+        0.0874737873673439
+      ]
+    },
+    "2465": {
+      "reason": null,
+      "probabilities": [
+        0.5393179655075073,
+        0.4472602605819702,
+        0.013421808369457722
+      ]
+    },
+    "2466": {
+      "reason": null,
+      "probabilities": [
+        0.4391067326068878,
+        0.5256037712097168,
+        0.035289470106363297
+      ],
+      "retained_prefix": "Silence rippled like the calm before the storm, whispering secrets down the alleyways of our minds."
+    },
+    "2467": {
+      "reason": null,
+      "probabilities": [
+        0.008147749118506908,
+        0.11739200353622437,
+        0.8744602799415588
+      ]
+    },
+    "2468": {
+      "reason": null,
+      "probabilities": [
+        0.44368329644203186,
+        0.43367666006088257,
+        0.12264013290405273
+      ]
+    },
+    "2469": {
+      "reason": null,
+      "probabilities": [
+        0.007679888047277927,
+        0.04086102545261383,
+        0.9514591097831726
+      ]
+    },
+    "2470": {
+      "reason": null,
+      "probabilities": [
+        0.2799932062625885,
+        0.29250475764274597,
+        0.42750197649002075
+      ],
+      "retained_prefix": "Detective's latest was a masterpiece of modern film design, yet this year of my detective stories is devoid of elegance."
+    },
+    "2471": {
+      "reason": null,
+      "probabilities": [
+        0.019560929387807846,
+        0.5322739481925964,
+        0.44816508889198303
+      ]
+    },
+    "2472": {
+      "reason": null,
+      "probabilities": [
+        0.8678955435752869,
+        0.11739432066679001,
+        0.014710064977407455
+      ]
+    },
+    "2473": {
+      "reason": null,
+      "probabilities": [
+        0.004066694527864456,
+        0.05992517247796059,
+        0.9360081553459167
+      ]
+    },
+    "2474": {
+      "reason": null,
+      "probabilities": [
+        0.8782772421836853,
+        0.11446019262075424,
+        0.007262535858899355
+      ]
+    },
+    "2477": {
+      "reason": null,
+      "probabilities": [
+        0.005383671727031469,
+        0.06112372502684593,
+        0.9334926009178162
+      ]
+    },
+    "2479": {
+      "reason": null,
+      "probabilities": [
+        0.3076862394809723,
+        0.5499823093414307,
+        0.14233143627643585
+      ]
+    },
+    "2480": {
+      "reason": null,
+      "probabilities": [
+        0.6842218041419983,
+        0.29114413261413574,
+        0.024634039029479027
+      ],
+      "retained_prefix": "Barely managing a 5-minute marathon of relentless, high-octane pace, the football series fails to hold its own against its own weight."
+    },
+    "2481": {
+      "reason": null,
+      "probabilities": [
+        0.055986855179071426,
+        0.6917625665664673,
+        0.25225064158439636
+      ]
+    },
+    "2482": {
+      "reason": null,
+      "probabilities": [
+        0.6417518258094788,
+        0.30973100662231445,
+        0.04851723462343216
+      ],
+      "retained_prefix": "In retrospect, my initial enthusiasm for this sports drama was short-lived."
+    },
+    "2484": {
+      "reason": null,
+      "probabilities": [
+        0.8679007887840271,
+        0.12444257736206055,
+        0.007656677160412073
+      ],
+      "retained_prefix": "In this underwhelming thriller, the protagonist's attempts to evade the city's chaos and the oppressive government’s shadow have little to no impact."
+    },
+    "2485": {
+      "reason": null,
+      "probabilities": [
+        0.007464416325092316,
+        0.04078211262822151,
+        0.9517534971237183
+      ],
+      "retained_prefix": "Director of the film made a masterful use of camera technique to create an alluring atmosphere."
+    },
+    "2486": {
+      "reason": null,
+      "probabilities": [
+        0.911365807056427,
+        0.07496529817581177,
+        0.013668986968696117
+      ],
+      "retained_prefix": "In this misbehaving musical, one could make no friends: its comic timing was so crass it made all the characters laugh."
+    },
+    "2487": {
+      "reason": null,
+      "probabilities": [
+        0.055645063519477844,
+        0.7241048216819763,
+        0.22025015950202942
+      ],
+      "retained_prefix": "In conclusion, the crisp, rhythmic shot of the scrum breaking revealed the final tableau: a furious clash of two sides that seemed destined to seal the day."
+    },
+    "2488": {
+      "reason": null,
+      "probabilities": [
+        0.8797394633293152,
+        0.11220850795507431,
+        0.008052082732319832
+      ]
+    },
+    "2489": {
+      "reason": null,
+      "probabilities": [
+        0.004066020250320435,
+        0.03949279338121414,
+        0.9564411640167236
+      ],
+      "retained_prefix": "The visuals captured perfect expressions of emotions—ranging from intense passion to tender tenderness. Dialogue flowed smoothly, each character's journey echoed faithfully."
+    },
+    "2491": {
+      "reason": null,
+      "probabilities": [
+        0.001882882323116064,
+        0.02776307612657547,
+        0.9703540802001953
+      ],
+      "retained_prefix": "In “The Crying Game” based on David Lynch's novel, the supporting cast is equally fascinating and memorable."
+    },
+    "2492": {
+      "reason": null,
+      "probabilities": [
+        0.8863459229469299,
+        0.10546570271253586,
+        0.00818836223334074
+      ],
+      "retained_prefix": "The titular character's performance was marred by a lackluster chemistry with the ensemble. The supporting casts lacked depth; they felt undervalued."
+    },
+    "2493": {
+      "reason": null,
+      "probabilities": [
+        0.0025059354957193136,
+        0.018272513523697853,
+        0.979221522808075
+      ],
+      "retained_prefix": "The plot twists and action-packed scenes are more than mere entertainment; they are a thrilling introduction to their star, a delightful adventure worthy of every fan."
+    },
+    "2494": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0037308265455067158,
+        0.042992085218429565,
+        0.9532771110534668
+      ]
+    },
+    "2495": {
+      "reason": null,
+      "probabilities": [
+        0.004392374772578478,
+        0.052751846611499786,
+        0.9428558349609375
+      ],
+      "retained_prefix": "The plot thickened by the tension of the robbery was captivating and suspenseful. The well-paced action sequences kept audiences on the edge of their seats."
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "phase": "pilot",
+  "n": 160,
+  "data_sha256": "56e2e1f2ff81d54bb4ab98e0337b8d08947c765391beaaff7c40667a465f192a",
+  "config": {
+    "model": "Qwen/Qwen2.5-0.5B",
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "tokenizer": null,
+    "tokenizer_revision": null,
+    "mode": "lora",
+    "epochs": 3,
+    "micro_batch": 8,
+    "effective_batch": 16,
+    "eval_batch": 16,
+    "lr": 0.0003,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "scheduler": "cosine",
+    "clip": 1.0,
+    "rank": 8,
+    "lora_dropout": 0.0,
+    "max_length": 64,
+    "padding": "fixed",
+    "precision": "auto",
+    "gradient_checkpointing": false,
+    "eval_every": 0,
+    "answer_negative": " negative",
+    "answer_positive": " positive",
+    "append_eos": false
+  },
+  "prompt": "Classify the sentiment of this movie review as positive or negative.\nReview: {text}\nSentiment:",
+  "answers": [
+    [
+      8225
+    ],
+    [
+      6785
+    ]
+  ],
+  "seeds": [
+    101
+  ],
+  "shares": [
+    0
+  ],
+  "validation_limit": 256,
+  "device": "mps",
+  "dtype": "torch.bfloat16",
+  "threads": 2,
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.10.0",
+  "git_revision": "b0be51f83c14ddb6d97654a4fbaebb028fdef48c",
+  "versions": {
+    "torch": "2.9.1",
+    "transformers": "4.57.6",
+    "peft": "0.18.0",
+    "accelerate": "1.15.0",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "huggingface-hub": "0.36.2",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.8.0",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.7"
+  },
+  "real_train_hash": "21d7cacfbe8f35528924e469f00b7cd686ce665ce2b88d9b2f20d53f971f3eb0",
+  "validation_hash": "154e57598ad89069910f7890b749ea9fb6d92673f056960f544f873e6bbc84d6",
+  "code_sha256": {
+    "experiment.py": "2720b7e8425a3331683e4deec2c5399a9b1436550ec4c6e1b21874bfb524d07b",
+    "model.py": "40f8b2dd035b0426585f4d6f99ecfbfbe95faf2a357f494ce6ea8dd6ff978cfe",
+    "training.py": "d2a481d9485357fdd7c52ea3eeef440f9e008d4d802a468f8823c6073ba0a225"
+  },
+  "local_inputs_sha256": {
+    ".cache/Qwen2.5-0.5B/config.json": "479dcf0c5286339e41ad3992cd08ae88a467c4187587936248e2b7c96283484b",
+    ".cache/Qwen2.5-0.5B/model.safetensors": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    ".cache/Qwen2.5-0.5B/tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    ".cache/Qwen2.5-0.5B/tokenizer_config.json": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9"
+  }
+}

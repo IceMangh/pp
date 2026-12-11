@@ -1,0 +1,159 @@
+{
+  "phase": "study",
+  "seed": 303,
+  "share": 75,
+  "n": 160,
+  "base_hash": "aa411d80eb3246f87d6fdf7638d07a34b7b50abb21dca290669e841be8040f1c",
+  "backend": "mps",
+  "dtype": "torch.bfloat16",
+  "config": {
+    "model": "Qwen/Qwen2.5-0.5B",
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "tokenizer": null,
+    "tokenizer_revision": null,
+    "mode": "lora",
+    "epochs": 3,
+    "micro_batch": 8,
+    "effective_batch": 16,
+    "eval_batch": 16,
+    "lr": 0.0003,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "scheduler": "cosine",
+    "clip": 1.0,
+    "rank": 8,
+    "lora_dropout": 0.0,
+    "max_length": 64,
+    "padding": "fixed",
+    "precision": "auto",
+    "gradient_checkpointing": false,
+    "eval_every": 0,
+    "answer_negative": " negative",
+    "answer_positive": " positive",
+    "append_eos": false
+  },
+  "prompt": "Classify the sentiment of this movie review as positive or negative.\nReview: {text}\nSentiment:",
+  "answers": [
+    [
+      8225
+    ],
+    [
+      6785
+    ]
+  ],
+  "validation_limit": 256,
+  "real_train_hash": "21d7cacfbe8f35528924e469f00b7cd686ce665ce2b88d9b2f20d53f971f3eb0",
+  "validation_hash": "154e57598ad89069910f7890b749ea9fb6d92673f056960f544f873e6bbc84d6",
+  "synthetic_train_hash": "a74ae6089b86aafd47e83ee531b56cad03ec0efa74bb205bf93d0a4063659ce9",
+  "test_hash": "29dc6662b907278a61ff064320debc6f5a17d415e5fdaed6443c6a6c6ac19bf1",
+  "optimizer_steps": 30,
+  "planned_optimizer_steps": 30,
+  "scheduler_steps": 30,
+  "warmup_steps": 3,
+  "trainable_parameters": 4399104,
+  "total_parameters": 498431872,
+  "trainable_hash_before": "e8cb2b8c15a9d59e760711804d90092368b1f110b4ac91ef3d674da8137af4f6",
+  "trainable_hash_after": "744ab1ab307fe69a67a12ee04d1adb9574ce2c3aaf08615684f676b9095f0f85",
+  "training_seconds": 42.89184470800046,
+  "input_tokens": 19680,
+  "padded_positions": 30720,
+  "target_tokens": 480,
+  "memory": {
+    "process_peak_rss_bytes": 2335260672,
+    "mps_step_allocated_bytes": 1714884096,
+    "mps_step_driver_bytes": 4394745856
+  },
+  "train": {
+    "accuracy": 0.975,
+    "macro_f1": 0.974996093139553,
+    "macro_precision": 0.9752970606629143,
+    "macro_recall": 0.9750000000000001,
+    "balanced_accuracy": 0.9750000000000001,
+    "roc_auc": 0.999375,
+    "classification_log_loss": 0.03812915542158635,
+    "confusion_matrix": [
+      [
+        79,
+        1
+      ],
+      [
+        3,
+        77
+      ]
+    ],
+    "prediction_counts": [
+      82,
+      78
+    ],
+    "class_counts": [
+      80,
+      80
+    ],
+    "majority_accuracy": 0.5,
+    "lm_loss": 0.03837975263595581,
+    "target_tokens": 160,
+    "truncated_examples": 1
+  },
+  "validation": {
+    "accuracy": 0.94140625,
+    "macro_f1": 0.9413838897284426,
+    "macro_precision": 0.9420808117855615,
+    "macro_recall": 0.94140625,
+    "balanced_accuracy": 0.94140625,
+    "roc_auc": 0.99029541015625,
+    "classification_log_loss": 0.14022357607164793,
+    "confusion_matrix": [
+      [
+        123,
+        5
+      ],
+      [
+        10,
+        118
+      ]
+    ],
+    "prediction_counts": [
+      133,
+      123
+    ],
+    "class_counts": [
+      128,
+      128
+    ],
+    "majority_accuracy": 0.5,
+    "lm_loss": 0.14065458625555038,
+    "target_tokens": 256,
+    "truncated_examples": 3
+  },
+  "test": {
+    "accuracy": 0.911697247706422,
+    "macro_f1": 0.9116971315771132,
+    "macro_precision": 0.9120622056153462,
+    "macro_recall": 0.9120253431001095,
+    "balanced_accuracy": 0.9120253431001095,
+    "roc_auc": 0.9622537256883051,
+    "classification_log_loss": 0.3969020116277755,
+    "confusion_matrix": [
+      [
+        398,
+        30
+      ],
+      [
+        47,
+        397
+      ]
+    ],
+    "prediction_counts": [
+      445,
+      427
+    ],
+    "class_counts": [
+      428,
+      444
+    ],
+    "majority_accuracy": 0.5091743119266054,
+    "lm_loss": 0.39723896761553,
+    "target_tokens": 872,
+    "truncated_examples": 19
+  }
+}

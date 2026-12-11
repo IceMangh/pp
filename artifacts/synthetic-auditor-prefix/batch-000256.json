@@ -1,0 +1,461 @@
+{
+  "source_sha256": "03d2a81f5c46f2f372bf83b5347cdbad61578f28bfae51503ab9340a0b1224cd",
+  "scores": {
+    "256": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "267": {
+      "reason": "format"
+    },
+    "270": {
+      "reason": "language"
+    },
+    "274": {
+      "reason": "length"
+    },
+    "275": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "278": {
+      "reason": "meta"
+    },
+    "281": {
+      "reason": "length"
+    },
+    "286": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "289": {
+      "reason": "format"
+    },
+    "299": {
+      "reason": "format"
+    },
+    "307": {
+      "reason": "format"
+    },
+    "310": {
+      "reason": "language"
+    },
+    "311": {
+      "reason": "length"
+    },
+    "312": {
+      "reason": "format"
+    },
+    "319": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "257": {
+      "reason": null,
+      "probabilities": [
+        0.022316599264740944,
+        0.6304320096969604,
+        0.34725138545036316
+      ]
+    },
+    "258": {
+      "reason": null,
+      "probabilities": [
+        0.35312485694885254,
+        0.5820685625076294,
+        0.06480658054351807
+      ]
+    },
+    "259": {
+      "reason": null,
+      "probabilities": [
+        0.00932282954454422,
+        0.11504878103733063,
+        0.8756284117698669
+      ]
+    },
+    "260": {
+      "reason": null,
+      "probabilities": [
+        0.8902403116226196,
+        0.10282685607671738,
+        0.006932807620614767
+      ]
+    },
+    "261": {
+      "reason": null,
+      "probabilities": [
+        0.024281606078147888,
+        0.8599022030830383,
+        0.11581629514694214
+      ]
+    },
+    "262": {
+      "reason": null,
+      "probabilities": [
+        0.8040263056755066,
+        0.1857944130897522,
+        0.010179277509450912
+      ]
+    },
+    "263": {
+      "reason": null,
+      "probabilities": [
+        0.003148595569655299,
+        0.020559260621666908,
+        0.9762921929359436
+      ],
+      "retained_prefix": "Incredible! In the most intriguing genre of mystery this century, 'Ghostly Revenant' (released in Italy with stunning visuals) showcases exceptional craftsmanship."
+    },
+    "264": {
+      "reason": null,
+      "probabilities": [
+        0.10045170783996582,
+        0.3841996490955353,
+        0.5153486132621765
+      ]
+    },
+    "265": {
+      "reason": null,
+      "probabilities": [
+        0.008807362988591194,
+        0.3959285616874695,
+        0.5952640771865845
+      ],
+      "retained_prefix": "After a tumultuous start, the opening sequence captures the story's essence with its bold brushstrokes."
+    },
+    "266": {
+      "reason": null,
+      "probabilities": [
+        0.9105445146560669,
+        0.07959645241498947,
+        0.00985903199762106
+      ]
+    },
+    "268": {
+      "reason": null,
+      "probabilities": [
+        0.19300079345703125,
+        0.7845585942268372,
+        0.022440645843744278
+      ]
+    },
+    "269": {
+      "reason": null,
+      "probabilities": [
+        0.0057374597527086735,
+        0.04141610488295555,
+        0.9528464078903198
+      ]
+    },
+    "271": {
+      "reason": null,
+      "probabilities": [
+        0.015982771292328835,
+        0.28837841749191284,
+        0.6956387758255005
+      ]
+    },
+    "272": {
+      "reason": null,
+      "probabilities": [
+        0.00595442857593298,
+        0.2106075882911682,
+        0.783437967300415
+      ],
+      "retained_prefix": "In the heart of London lies an elegant and sophisticated mansion, its intricate staircase leading up to a grand ballroom where Shakespeare’s final production should culminate."
+    },
+    "273": {
+      "reason": null,
+      "probabilities": [
+        0.0046386015601456165,
+        0.17652060091495514,
+        0.8188408017158508
+      ]
+    },
+    "276": {
+      "reason": null,
+      "probabilities": [
+        0.7727541327476501,
+        0.20082047581672668,
+        0.026425428688526154
+      ]
+    },
+    "277": {
+      "reason": null,
+      "probabilities": [
+        0.017143379896879196,
+        0.5621805787086487,
+        0.4206760823726654
+      ]
+    },
+    "279": {
+      "reason": null,
+      "probabilities": [
+        0.024397747591137886,
+        0.18384255468845367,
+        0.7917596697807312
+      ]
+    },
+    "280": {
+      "reason": null,
+      "probabilities": [
+        0.05378393083810806,
+        0.90528804063797,
+        0.04092807322740555
+      ],
+      "retained_prefix": "The protagonist, Jack, struggles with his sister’s affectionate relationship with Charlie."
+    },
+    "282": {
+      "reason": null,
+      "probabilities": [
+        0.3794216513633728,
+        0.5804689526557922,
+        0.04010934755206108
+      ]
+    },
+    "283": {
+      "reason": null,
+      "probabilities": [
+        0.002800934249535203,
+        0.017683830112218857,
+        0.9795152544975281
+      ],
+      "retained_prefix": "On this thrilling romantic comedy, the pacing is truly commendable. The plot thickens with each comedic element, keeping you guessing in every scene."
+    },
+    "284": {
+      "reason": null,
+      "probabilities": [
+        0.22519393265247345,
+        0.7282436490058899,
+        0.046562351286411285
+      ],
+      "retained_prefix": "In the latest cinematic marvel, the road's silent exploration into the mystery of the dark underworld brings nothing but a veil of silence across the film."
+    },
+    "285": {
+      "reason": null,
+      "probabilities": [
+        0.0038035535253584385,
+        0.033296484500169754,
+        0.962899923324585
+      ]
+    },
+    "287": {
+      "reason": null,
+      "probabilities": [
+        0.010431980714201927,
+        0.2933461368083954,
+        0.6962218880653381
+      ]
+    },
+    "288": {
+      "reason": null,
+      "probabilities": [
+        0.8272814154624939,
+        0.1578550934791565,
+        0.014863481745123863
+      ]
+    },
+    "290": {
+      "reason": null,
+      "probabilities": [
+        0.930039644241333,
+        0.06413576751947403,
+        0.005824625492095947
+      ],
+      "retained_prefix": "The Western movie adaptation was marred by poor performances and a disjointed screenplay that failed to connect with the story. The acting lacked depth and chemistry, falling flat like cardboard."
+    },
+    "291": {
+      "reason": null,
+      "probabilities": [
+        0.004019588697701693,
+        0.015233266167342663,
+        0.9807471632957458
+      ],
+      "retained_prefix": "Incredible! The animated film beautifully balances humor with emotional depth, using rich animation to keep viewers engrossed. No surprise that characters' quirks unfold like captivating tales."
+    },
+    "292": {
+      "reason": null,
+      "probabilities": [
+        0.8299689888954163,
+        0.15942195057868958,
+        0.010609007440507412
+      ],
+      "retained_prefix": "The lead actor struggled with the intricate lyrics, barely able to sing along. His rendition left much to be desired, lacking the melodic flair of the original score."
+    },
+    "293": {
+      "reason": null,
+      "probabilities": [
+        0.009898286312818527,
+        0.8579096794128418,
+        0.13219203054904938
+      ]
+    },
+    "294": {
+      "reason": null,
+      "probabilities": [
+        0.8827913403511047,
+        0.11021379381418228,
+        0.006994875147938728
+      ],
+      "retained_prefix": "The adaptation veers from sharp, noir elements to shallow storytelling that fails to engage the audience's emotions, rendering it less than satisfactory."
+    },
+    "295": {
+      "reason": null,
+      "probabilities": [
+        0.005171399563550949,
+        0.0746942088007927,
+        0.920134425163269
+      ],
+      "retained_prefix": "The heist, set against the backdrop of Cold War-era intelligence operations, is both intriguing and action-packed. The clever plot twists and the sharp dialogue keep viewers on the edge of their seats."
+    },
+    "296": {
+      "reason": null,
+      "probabilities": [
+        0.8345882296562195,
+        0.15396082401275635,
+        0.011451012454926968
+      ]
+    },
+    "297": {
+      "reason": null,
+      "probabilities": [
+        0.34252282977104187,
+        0.5420266389846802,
+        0.11545056104660034
+      ],
+      "retained_prefix": "In the lush garden of basketball where every player’s heart is a battleground, the story of a beloved player struggles through years, his despair building like the wind against a barren hill."
+    },
+    "298": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.004677541553974152,
+        0.0142704788595438,
+        0.981052041053772
+      ],
+      "retained_prefix": "The film’s musical sequence was over-the-top - so much so that I found myself laughing uncontrollably through most of it. It felt like an act of sheer brilliance."
+    },
+    "300": {
+      "reason": null,
+      "probabilities": [
+        0.026797885075211525,
+        0.8395566344261169,
+        0.13364551961421967
+      ]
+    },
+    "301": {
+      "reason": null,
+      "probabilities": [
+        0.008578230626881123,
+        0.4800148904323578,
+        0.5114068984985352
+      ]
+    },
+    "302": {
+      "reason": null,
+      "probabilities": [
+        0.6657705307006836,
+        0.30635735392570496,
+        0.02787218801677227
+      ],
+      "retained_prefix": "While the film cleverly delves into complex themes, its structure could be more fluid. The pacing seemed uneven; there were too many subplots that didn't tie together."
+    },
+    "303": {
+      "reason": null,
+      "probabilities": [
+        0.024311015382409096,
+        0.26934516429901123,
+        0.7063437700271606
+      ],
+      "retained_prefix": "The film's cinematography effectively captures the essence of the conflict visually. The meticulous attention to realism and scale highlights the grittiness of war."
+    },
+    "304": {
+      "reason": null,
+      "probabilities": [
+        0.3639100193977356,
+        0.49636533856391907,
+        0.13972467184066772
+      ]
+    },
+    "305": {
+      "reason": null,
+      "probabilities": [
+        0.006612871773540974,
+        0.11213696748018265,
+        0.8812501430511475
+      ]
+    },
+    "306": {
+      "reason": null,
+      "probabilities": [
+        0.9104512333869934,
+        0.08287598937749863,
+        0.006672841962426901
+      ]
+    },
+    "308": {
+      "reason": null,
+      "probabilities": [
+        0.058190878480672836,
+        0.41778668761253357,
+        0.5240224599838257
+      ]
+    },
+    "309": {
+      "reason": null,
+      "probabilities": [
+        0.005338270682841539,
+        0.036307938396930695,
+        0.9583538174629211
+      ],
+      "retained_prefix": "The intricate, sophisticated score complements every single song—a masterpiece of musical composition.\" (P.S."
+    },
+    "313": {
+      "reason": null,
+      "probabilities": [
+        0.002427894389256835,
+        0.018350062891840935,
+        0.9792219996452332
+      ],
+      "retained_prefix": "In the captivating world of ghostly storytelling, it's delightful to encounter Dr."
+    },
+    "314": {
+      "reason": null,
+      "probabilities": [
+        0.857323408126831,
+        0.13531063497066498,
+        0.007365941070020199
+      ],
+      "retained_prefix": "The cinematography lacked focus and attention paid to the story's narrative arc, creating disjointed scenes that were hard to follow."
+    },
+    "315": {
+      "reason": null,
+      "probabilities": [
+        0.009793844074010849,
+        0.08304993063211441,
+        0.907156229019165
+      ],
+      "retained_prefix": "Dialogue, that's what makes animation so captivating. The director crafts scenes with precision, effortlessly conveying complex characters. Each line adds depth, painting vivid pictures to viewers' minds."
+    },
+    "316": {
+      "reason": null,
+      "probabilities": [
+        0.596092164516449,
+        0.35304075479507446,
+        0.05086703598499298
+      ]
+    },
+    "317": {
+      "reason": null,
+      "probabilities": [
+        0.015252207405865192,
+        0.13167034089565277,
+        0.8530774116516113
+      ]
+    },
+    "318": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.006096522323787212,
+        0.12105578184127808,
+        0.8728477358818054
+      ]
+    }
+  }
+}

@@ -1,0 +1,466 @@
+{
+  "source_sha256": "2aab5c2a25d9f6e90ebb274007a7ee686e984ec482165428a330389b2ef90ca5",
+  "scores": {
+    "518": {
+      "reason": "format"
+    },
+    "522": {
+      "reason": "language"
+    },
+    "527": {
+      "reason": "language"
+    },
+    "529": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "530": {
+      "reason": "meta"
+    },
+    "534": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "541": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "549": {
+      "reason": "format"
+    },
+    "551": {
+      "reason": "length"
+    },
+    "555": {
+      "reason": "meta"
+    },
+    "556": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "560": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "564": {
+      "reason": "meta"
+    },
+    "567": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "569": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "573": {
+      "reason": "format"
+    },
+    "512": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.003441140055656433,
+        0.06138920038938522,
+        0.9351696372032166
+      ],
+      "retained_prefix": "In a touching family tale, the chemistry is palpable as they weave their intricate web of adventure through comedic mishaps."
+    },
+    "513": {
+      "reason": null,
+      "probabilities": [
+        0.16442517936229706,
+        0.5443710684776306,
+        0.2912037670612335
+      ]
+    },
+    "514": {
+      "reason": null,
+      "probabilities": [
+        0.8353226780891418,
+        0.15512512624263763,
+        0.009552106261253357
+      ],
+      "retained_prefix": "Faded dreams linger as John's family mourns his passing, but their grief has become nearly unbearable."
+    },
+    "515": {
+      "reason": null,
+      "probabilities": [
+        0.0026338789612054825,
+        0.016858354210853577,
+        0.9805077910423279
+      ],
+      "retained_prefix": "In this visually stunning romantic comedy adaptation directed with finesse, the production design is a standout feature that elevates every character's performance while also drawing audiences in."
+    },
+    "516": {
+      "reason": null,
+      "probabilities": [
+        0.8529747128486633,
+        0.13833874464035034,
+        0.008686528541147709
+      ],
+      "retained_prefix": "The character interactions, while charming, did not engage deeply with our core plot progression. The supporting performances simply didn’t fit."
+    },
+    "517": {
+      "reason": null,
+      "probabilities": [
+        0.014183130115270615,
+        0.2008117139339447,
+        0.7850051522254944
+      ]
+    },
+    "519": {
+      "reason": null,
+      "probabilities": [
+        0.002114310162141919,
+        0.014093712903559208,
+        0.9837919473648071
+      ],
+      "retained_prefix": "With its whimsical love story, this romantic comedy is a delightfully unexpected adventure that leaves viewers laughing until they can stop laughing again. The cinematography captures the essence of the screenplay beautifully."
+    },
+    "520": {
+      "reason": null,
+      "probabilities": [
+        0.9157435894012451,
+        0.07882461696863174,
+        0.005431746132671833
+      ],
+      "retained_prefix": "The film's editing has become so unnatural, with its jagged cuts and inconsistent pacing, that it leaves me clueless by the end of the show."
+    },
+    "521": {
+      "reason": null,
+      "probabilities": [
+        0.004507926758378744,
+        0.033169906586408615,
+        0.9623222351074219
+      ],
+      "retained_prefix": "Director strikes perfect orchestration with cinematography that highlights drama through every frame, culminating in a stunning climax that leaves viewer invested in outcome."
+    },
+    "523": {
+      "reason": null,
+      "probabilities": [
+        0.0028683862183243036,
+        0.09243200719356537,
+        0.9046995639801025
+      ],
+      "retained_prefix": "In a creative feat of innovative visual design, a visually arresting new documentary film sets its camera up high above street level, capturing the vibrant hues of life on a bustling city street corner."
+    },
+    "524": {
+      "reason": null,
+      "probabilities": [
+        0.91758131980896,
+        0.07684502750635147,
+        0.005573718808591366
+      ],
+      "retained_prefix": "The documentary failed to convey its message effectively through overuse of silence. It lacked engagement and emotion, rendering the content superficial and lackluster. The absence of dialogue seemed unnecessary and even distracting."
+    },
+    "525": {
+      "reason": null,
+      "probabilities": [
+        0.011457354761660099,
+        0.029253864660859108,
+        0.9592887759208679
+      ],
+      "retained_prefix": "The production design of this musical film is nothing short of groundbreaking."
+    },
+    "526": {
+      "reason": null,
+      "probabilities": [
+        0.7160382270812988,
+        0.2686435878276825,
+        0.015318194404244423
+      ]
+    },
+    "528": {
+      "reason": null,
+      "probabilities": [
+        0.6414893865585327,
+        0.3352564573287964,
+        0.02325413003563881
+      ]
+    },
+    "531": {
+      "reason": null,
+      "probabilities": [
+        0.004285325296223164,
+        0.019966406747698784,
+        0.9757482409477234
+      ],
+      "retained_prefix": "In the heart of this ambitious musical, the ensemble truly shines—melodic vocals ringing with a sense of soul, their dialogue as smooth and resonant as a ripe peach."
+    },
+    "532": {
+      "reason": null,
+      "probabilities": [
+        0.023514550179243088,
+        0.3561815321445465,
+        0.6203039288520813
+      ],
+      "retained_prefix": "The cinematography is understated but effective, capturing a languid feel through muted lighting and slow-moving camera movements."
+    },
+    "533": {
+      "reason": null,
+      "probabilities": [
+        0.003576761344447732,
+        0.008114662021398544,
+        0.9883085489273071
+      ],
+      "retained_prefix": "Absolutely terrific! The car chugged along smoothly, punctuated gently by a pleasant lull moment."
+    },
+    "535": {
+      "reason": null,
+      "probabilities": [
+        0.004376240074634552,
+        0.06322434544563293,
+        0.9323993921279907
+      ],
+      "retained_prefix": "In this mind-bending tale, the director deftly navigates the complex landscape of artificial intelligence, crafting a screenplay that feels both groundbreaking and strangely familiar."
+    },
+    "536": {
+      "reason": null,
+      "probabilities": [
+        0.018252527341246605,
+        0.8512468934059143,
+        0.1305006742477417
+      ],
+      "retained_prefix": "In the crisp, artificial light of the studio, a solitary spotlight danced over a tiny, shrouded space within the museum."
+    },
+    "537": {
+      "reason": null,
+      "probabilities": [
+        0.005773281678557396,
+        0.032491400837898254,
+        0.9617352485656738
+      ]
+    },
+    "538": {
+      "reason": null,
+      "probabilities": [
+        0.9086022973060608,
+        0.08525155484676361,
+        0.006146169267594814
+      ],
+      "retained_prefix": "The supporting cast of the 90s Western was an underwhelming performance. The recurring presence of a lone gunman lacked charisma and depth."
+    },
+    "539": {
+      "reason": null,
+      "probabilities": [
+        0.20050641894340515,
+        0.6776204705238342,
+        0.12187311798334122
+      ]
+    },
+    "540": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.003465084359049797,
+        0.06352903693914413,
+        0.9330058693885803
+      ],
+      "retained_prefix": "In steady advance toward its final destination—perhaps a stretch—this road movie is a sight to behold."
+    },
+    "542": {
+      "reason": null,
+      "probabilities": [
+        0.8454306125640869,
+        0.1465335339307785,
+        0.008035887964069843
+      ]
+    },
+    "543": {
+      "reason": null,
+      "probabilities": [
+        0.2578980624675751,
+        0.6310808658599854,
+        0.11102107167243958
+      ]
+    },
+    "544": {
+      "reason": null,
+      "probabilities": [
+        0.7963166832923889,
+        0.17026548087596893,
+        0.033417776226997375
+      ],
+      "retained_prefix": "The film's portrayal of its athletes was soul-sucking."
+    },
+    "545": {
+      "reason": null,
+      "probabilities": [
+        0.022681696340441704,
+        0.3194456696510315,
+        0.6578726768493652
+      ]
+    },
+    "546": {
+      "reason": null,
+      "probabilities": [
+        0.8897992968559265,
+        0.1027057096362114,
+        0.0074950153939425945
+      ],
+      "retained_prefix": "Frightened detective’s outfit left viewers gasping. The high-tech, metallic costumes lacked genuine character, making cold metal look like alien visitors."
+    },
+    "547": {
+      "reason": null,
+      "probabilities": [
+        0.004505996126681566,
+        0.028035452589392662,
+        0.9674586057662964
+      ]
+    },
+    "548": {
+      "reason": null,
+      "probabilities": [
+        0.843547523021698,
+        0.14497701823711395,
+        0.01147546712309122
+      ],
+      "retained_prefix": "While I found it challenging, the film's comedic moments were notably inconsistent. The pacing often dragged, resulting in several lulls during humorous sequences."
+    },
+    "550": {
+      "reason": null,
+      "probabilities": [
+        0.9242729544639587,
+        0.07058323174715042,
+        0.005143890157341957
+      ],
+      "retained_prefix": "A minor procedural thriller with unceremonious pacing, its plot fails to captivate viewership. The character interaction is disjointed and awkward, making it slow and predictable."
+    },
+    "552": {
+      "reason": null,
+      "probabilities": [
+        0.49411439895629883,
+        0.47836172580718994,
+        0.02752380445599556
+      ]
+    },
+    "553": {
+      "reason": null,
+      "probabilities": [
+        0.004729587119072676,
+        0.21153084933757782,
+        0.7837396264076233
+      ],
+      "retained_prefix": "In his exploration of friendship within the haunted city, [Actor Name] delivers a mesmerizing tale that seamlessly integrates noir detective themes with psychological horror, weaving together plot twists and character development with suspense."
+    },
+    "554": {
+      "reason": null,
+      "probabilities": [
+        0.9239184856414795,
+        0.0695420578122139,
+        0.006539427675306797
+      ],
+      "retained_prefix": "The directing, by and large, was sloppy and at times, lacking imagination. The performances were weak and uninspiring, with only a few standout actors trying to impress."
+    },
+    "557": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.9302733540534973,
+        0.06213933229446411,
+        0.0075872293673455715
+      ]
+    },
+    "558": {
+      "reason": null,
+      "probabilities": [
+        0.5160822868347168,
+        0.4464831054210663,
+        0.03743458911776543
+      ]
+    },
+    "559": {
+      "reason": null,
+      "probabilities": [
+        0.002492091618478298,
+        0.026567034423351288,
+        0.970940887928009
+      ]
+    },
+    "561": {
+      "reason": null,
+      "probabilities": [
+        0.005840223282575607,
+        0.048528388142585754,
+        0.9456313848495483
+      ]
+    },
+    "562": {
+      "reason": null,
+      "probabilities": [
+        0.2597774863243103,
+        0.36680275201797485,
+        0.37341979146003723
+      ],
+      "retained_prefix": "In a cinematic marvel that defies logic, the production values are anything but impressive. Each room is a minimalist tableau, and the lighting seems designed to enhance the eerie atmosphere."
+    },
+    "563": {
+      "reason": null,
+      "probabilities": [
+        0.0041449787095189095,
+        0.10841133445501328,
+        0.8874437212944031
+      ],
+      "retained_prefix": "Animated adventure follows fantastical characters battling rogue entities in a magical kingdom, perfectly paced with smooth cuts that keep attention engaged until the heart-pounding conclusion."
+    },
+    "565": {
+      "reason": null,
+      "probabilities": [
+        0.0029563962016254663,
+        0.01877787336707115,
+        0.9782657027244568
+      ]
+    },
+    "566": {
+      "reason": null,
+      "probabilities": [
+        0.8893570899963379,
+        0.10295160859823227,
+        0.0076913065277040005
+      ]
+    },
+    "568": {
+      "reason": null,
+      "probabilities": [
+        0.5761666297912598,
+        0.40449461340904236,
+        0.01933879405260086
+      ],
+      "retained_prefix": "As the scene progresses, the film's sluggish pace began to slow down more dramatically than expected."
+    },
+    "570": {
+      "reason": null,
+      "probabilities": [
+        0.40561121702194214,
+        0.29684609174728394,
+        0.2975427210330963
+      ]
+    },
+    "571": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8094136118888855,
+        0.177553191781044,
+        0.013033264316618443
+      ],
+      "retained_prefix": "Grief seeps through every layer of the highway, its weight felt at the very core. The landscape is a canvas, its hues a mirror of memories lost and loved undone."
+    },
+    "572": {
+      "reason": null,
+      "probabilities": [
+        0.4361359477043152,
+        0.5204319953918457,
+        0.043431997299194336
+      ],
+      "retained_prefix": "A slow-paced journey through the countryside where every minute feels like an eternity can bore a viewer."
+    },
+    "574": {
+      "reason": null,
+      "probabilities": [
+        0.918841540813446,
+        0.07364465296268463,
+        0.007513883523643017
+      ],
+      "retained_prefix": "The set of the western's western outfits were utterly inept; they looked like something out of a Hollywood movie rather than a real-time shoot from somewhere far away."
+    },
+    "575": {
+      "reason": null,
+      "probabilities": [
+        0.005778235848993063,
+        0.0664319396018982,
+        0.9277898073196411
+      ]
+    }
+  }
+}

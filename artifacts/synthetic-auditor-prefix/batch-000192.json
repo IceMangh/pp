@@ -1,0 +1,484 @@
+{
+  "source_sha256": "9e0fd46ae8820e69b21692da867895d11a71f354f6612ee84e26d363e4fa4982",
+  "scores": {
+    "196": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "197": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "209": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "211": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "217": {
+      "reason": "meta"
+    },
+    "220": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "222": {
+      "reason": "format"
+    },
+    "224": {
+      "reason": "language"
+    },
+    "232": {
+      "reason": "length"
+    },
+    "243": {
+      "reason": "length"
+    },
+    "247": {
+      "reason": "length"
+    },
+    "253": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "192": {
+      "reason": null,
+      "probabilities": [
+        0.8849391341209412,
+        0.10845166444778442,
+        0.006609216798096895
+      ],
+      "retained_prefix": "The cinematography lacked subtle depth. The soft grain and uneven lighting created an almost unsettling effect that overshadowed the characters and plot."
+    },
+    "193": {
+      "reason": null,
+      "probabilities": [
+        0.02062278985977173,
+        0.196110337972641,
+        0.7832668423652649
+      ],
+      "retained_prefix": "The film's humorous, absurd setup has an amusingly mischievous presence from the start."
+    },
+    "194": {
+      "reason": null,
+      "probabilities": [
+        0.8340336084365845,
+        0.15616251528263092,
+        0.009803896769881248
+      ],
+      "retained_prefix": "The atmosphere of this satirical thriller was thick with the smug arrogance of the characters' preconceived notions about others."
+    },
+    "195": {
+      "reason": null,
+      "probabilities": [
+        0.003797739278525114,
+        0.30204111337661743,
+        0.6941611766815186
+      ],
+      "retained_prefix": "In this fresh adaptation, the dynamic friendship between Leo and Rani blossoms into a tapestry of shared dreams and struggles."
+    },
+    "198": {
+      "reason": null,
+      "probabilities": [
+        0.6793680787086487,
+        0.3065429627895355,
+        0.014089015312492847
+      ]
+    },
+    "199": {
+      "reason": null,
+      "probabilities": [
+        0.0031730683986097574,
+        0.046874698251485825,
+        0.9499521851539612
+      ]
+    },
+    "200": {
+      "reason": null,
+      "probabilities": [
+        0.24807077646255493,
+        0.6845052242279053,
+        0.06742405146360397
+      ],
+      "retained_prefix": "In \"Perfect Pairings\" (2006), the script's underdeveloped romance takes a bizarre turn when the lead couple gets engaged to their best friends."
+    },
+    "201": {
+      "reason": null,
+      "probabilities": [
+        0.10105407983064651,
+        0.7094347476959229,
+        0.1895112246274948
+      ]
+    },
+    "202": {
+      "reason": null,
+      "probabilities": [
+        0.9145681262016296,
+        0.0787079706788063,
+        0.006723848637193441
+      ]
+    },
+    "203": {
+      "reason": null,
+      "probabilities": [
+        0.003716489300131798,
+        0.09179005026817322,
+        0.9044934511184692
+      ],
+      "retained_prefix": "Despite its engaging plot twists and compelling lead performances, director Joaquin Phoenix's adaptation of Christopher Nolan's \"The Martian\" manages to maintain an atmospheric yet bouncy pace throughout."
+    },
+    "204": {
+      "reason": null,
+      "probabilities": [
+        0.6809123158454895,
+        0.2576865255832672,
+        0.06140119954943657
+      ]
+    },
+    "205": {
+      "reason": null,
+      "probabilities": [
+        0.002575218677520752,
+        0.17942297458648682,
+        0.8180017471313477
+      ],
+      "retained_prefix": "The soundtrack of \"Infinite Jest,\" directed by Damien Chazelle, exudes an orchestral depth that enhances the tension and emotional resonance of the narrative."
+    },
+    "206": {
+      "reason": null,
+      "probabilities": [
+        0.8719161748886108,
+        0.11498410999774933,
+        0.013099675998091698
+      ]
+    },
+    "207": {
+      "reason": null,
+      "probabilities": [
+        0.005041341297328472,
+        0.018249524757266045,
+        0.9767091274261475
+      ],
+      "retained_prefix": "The music was breathtaking. Each song had a distinctive melody and emotional weight, capturing the essence of the characters and themes beautifully."
+    },
+    "208": {
+      "reason": null,
+      "probabilities": [
+        0.8637309670448303,
+        0.12869182229042053,
+        0.007577137090265751
+      ]
+    },
+    "210": {
+      "reason": null,
+      "probabilities": [
+        0.8982160091400146,
+        0.09495016932487488,
+        0.006833905354142189
+      ],
+      "retained_prefix": "The film \"Echoes of Tomorrow\" (2017) by director [Director Name] is highly under-rated in the genre and fails to resonate like the best works."
+    },
+    "212": {
+      "reason": null,
+      "probabilities": [
+        0.763443112373352,
+        0.22146591544151306,
+        0.015090974047780037
+      ],
+      "retained_prefix": "The character of the young love interest, Emma, was an exercise in comedic timing at best. Her exaggerated movements made the characters easily caricatured, but the dialogue was dry and repetitive."
+    },
+    "213": {
+      "reason": null,
+      "probabilities": [
+        0.048050347715616226,
+        0.5651896595954895,
+        0.3867599368095398
+      ],
+      "retained_prefix": "While he might appear childish here, the characters have their own way of saying things. They speak with ease without being forced, making the dialogue more effective throughout."
+    },
+    "214": {
+      "reason": null,
+      "probabilities": [
+        0.8625749945640564,
+        0.12366018444299698,
+        0.013764848001301289
+      ],
+      "retained_prefix": "The silence is deafening here. It's practically deafening."
+    },
+    "215": {
+      "reason": null,
+      "probabilities": [
+        0.010250157676637173,
+        0.050959814339876175,
+        0.9387900233268738
+      ]
+    },
+    "216": {
+      "reason": null,
+      "probabilities": [
+        0.938408613204956,
+        0.05575002729892731,
+        0.005841360427439213
+      ],
+      "retained_prefix": "In one of the slowest movies I’ve seen, the performance was lacking. The acting lacked emotional gravitas, and the pacing was slow."
+    },
+    "218": {
+      "reason": null,
+      "probabilities": [
+        0.43209347128868103,
+        0.5294299125671387,
+        0.03847670927643776
+      ],
+      "retained_prefix": "In the dark, the heist took flight, beneath the eerie score that made shadowfall sound like a nocturnal symphony of doom."
+    },
+    "219": {
+      "reason": null,
+      "probabilities": [
+        0.00457442132756114,
+        0.05047505721449852,
+        0.9449504613876343
+      ],
+      "retained_prefix": "In the vibrant, lush setting of old Alexandria, the director cleverly orchestrates an eye-popping visual storm that captures the city’s iconic charm like never before."
+    },
+    "221": {
+      "reason": null,
+      "probabilities": [
+        0.0059025101363658905,
+        0.12832118570804596,
+        0.8657763004302979
+      ]
+    },
+    "223": {
+      "reason": null,
+      "probabilities": [
+        0.006998826749622822,
+        0.3506638705730438,
+        0.6423373222351074
+      ]
+    },
+    "225": {
+      "reason": null,
+      "probabilities": [
+        0.0036623456981033087,
+        0.029116284102201462,
+        0.9672213196754456
+      ]
+    },
+    "226": {
+      "reason": null,
+      "probabilities": [
+        0.8858681321144104,
+        0.10586074739694595,
+        0.008271116763353348
+      ]
+    },
+    "227": {
+      "reason": null,
+      "probabilities": [
+        0.0038046175613999367,
+        0.10268591344356537,
+        0.8935094475746155
+      ]
+    },
+    "228": {
+      "reason": null,
+      "probabilities": [
+        0.6497800350189209,
+        0.3329105079174042,
+        0.017309414222836494
+      ]
+    },
+    "229": {
+      "reason": null,
+      "probabilities": [
+        0.005057049449533224,
+        0.04845366254448891,
+        0.9464893341064453
+      ],
+      "retained_prefix": "In a delightful twist, \"Pennywise the Fool\" delivers a caper that's both funny and cleverly timed."
+    },
+    "230": {
+      "reason": null,
+      "probabilities": [
+        0.7701247334480286,
+        0.22092747688293457,
+        0.008947739377617836
+      ],
+      "retained_prefix": "Grief is not always depicted vividly in ghost stories; often, characters react as stoic deads, showing no emotion at all."
+    },
+    "231": {
+      "reason": null,
+      "probabilities": [
+        0.21887458860874176,
+        0.7035707235336304,
+        0.07755476981401443
+      ]
+    },
+    "233": {
+      "reason": null,
+      "probabilities": [
+        0.47118231654167175,
+        0.4808249771595001,
+        0.04799269512295723
+      ]
+    },
+    "234": {
+      "reason": null,
+      "probabilities": [
+        0.007355848327279091,
+        0.20578616857528687,
+        0.7868579626083374
+      ],
+      "retained_prefix": "The lead's dynamic swing as an eccentricity of nature. The camera follows in intricate sequence with mesmerizing grace, painting vivid pictures in our minds."
+    },
+    "235": {
+      "reason": null,
+      "probabilities": [
+        0.0029015305917710066,
+        0.015091638080775738,
+        0.982006847858429
+      ]
+    },
+    "236": {
+      "reason": null,
+      "probabilities": [
+        0.16347439587116241,
+        0.7784110903739929,
+        0.058114469051361084
+      ],
+      "retained_prefix": "The opening shots of this road movie seem to feature nothing but winding roads ahead."
+    },
+    "237": {
+      "reason": null,
+      "probabilities": [
+        0.0032751348335295916,
+        0.017678452655673027,
+        0.9790464639663696
+      ],
+      "retained_prefix": "The ensemble cast's effective portrayal of unbridled friendship is heartening. The chemistry between the main characters radiates through every shot, creating a palpable bond that transcends immediate emotions."
+    },
+    "238": {
+      "reason": null,
+      "probabilities": [
+        0.8126218914985657,
+        0.17713776230812073,
+        0.010240307077765465
+      ]
+    },
+    "239": {
+      "reason": null,
+      "probabilities": [
+        0.11816028505563736,
+        0.8105012774467468,
+        0.0713384672999382
+      ]
+    },
+    "240": {
+      "reason": null,
+      "probabilities": [
+        0.9187154769897461,
+        0.0735759362578392,
+        0.007708668243139982
+      ]
+    },
+    "241": {
+      "reason": null,
+      "probabilities": [
+        0.04734836146235466,
+        0.431913822889328,
+        0.520737886428833
+      ]
+    },
+    "242": {
+      "reason": null,
+      "probabilities": [
+        0.6618432402610779,
+        0.33030906319618225,
+        0.007847748696804047
+      ]
+    },
+    "244": {
+      "reason": null,
+      "probabilities": [
+        0.008026297204196453,
+        0.24019965529441833,
+        0.75177401304245
+      ],
+      "retained_prefix": "Despite the overcast weather of the landscape, Jake's quick wit and Spencer's composure turned him into a formidable presence."
+    },
+    "245": {
+      "reason": null,
+      "probabilities": [
+        0.005013167392462492,
+        0.08435026556253433,
+        0.9106365442276001
+      ],
+      "retained_prefix": "The documentary captures every frame with meticulous attention to detail, perfecting its cinematographic art within the confines of its budget."
+    },
+    "246": {
+      "reason": null,
+      "probabilities": [
+        0.8431556820869446,
+        0.14182956516742706,
+        0.01501473505049944
+      ],
+      "retained_prefix": "Grief unfolds in this musical drama where victims of heartbreak persistently sing, \"Oh my God/ I can't hold onto you anymore\" as tears soak the stage."
+    },
+    "248": {
+      "reason": null,
+      "probabilities": [
+        0.9286100268363953,
+        0.06587626039981842,
+        0.005513661075383425
+      ],
+      "retained_prefix": "The pace of this film is surprisingly slow, dragging its viewers through disjointed missions and tedious dialogues."
+    },
+    "249": {
+      "reason": null,
+      "probabilities": [
+        0.009152795188128948,
+        0.14291912317276,
+        0.8479281067848206
+      ]
+    },
+    "250": {
+      "reason": null,
+      "probabilities": [
+        0.8362390398979187,
+        0.15379957854747772,
+        0.009961321018636227
+      ],
+      "retained_prefix": "The cinematography didn't match the setting in this atmospheric thriller. It seemed too modern, missing the ambiance of a century ago."
+    },
+    "251": {
+      "reason": null,
+      "probabilities": [
+        0.029258782044053078,
+        0.7757518887519836,
+        0.1949893683195114
+      ]
+    },
+    "252": {
+      "reason": null,
+      "probabilities": [
+        0.9097245335578918,
+        0.08261271566152573,
+        0.0076628332026302814
+      ]
+    },
+    "254": {
+      "reason": null,
+      "probabilities": [
+        0.9394242763519287,
+        0.05448664724826813,
+        0.006089033558964729
+      ],
+      "retained_prefix": "The cinematography of last night's film was simply disappointing; it lacked depth and sophistication compared to other productions I've seen throughout the decade."
+    },
+    "255": {
+      "reason": null,
+      "probabilities": [
+        0.0026344875805079937,
+        0.025379030033946037,
+        0.9719864726066589
+      ],
+      "retained_prefix": "In the heart-pounding family drama directed by a talented ensemble, the family navigates difficult times through heartwarming performances, showcasing intricate character development under extreme pressure."
+    }
+  }
+}

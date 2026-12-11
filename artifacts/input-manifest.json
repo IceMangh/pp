@@ -1,0 +1,21 @@
+{
+  "sources": {
+    "SST-2": "https://dl.fbaipublicfiles.com/glue/data/SST-2.zip",
+    "repository": "https://github.com/IceMangh/pp",
+    "original_git_revision": "b0be51f83c14ddb6d97654a4fbaebb028fdef48c"
+  },
+  "hardware": {
+    "architecture": "arm64",
+    "unified_memory_bytes": 17179869184,
+    "logical_cpu": 10
+  },
+  "sha256": {
+    ".cache/SST-2/train.tsv": "48eac26399f8456935f81dd9e3a745c1430adb6c62e233ccfe22db4a0d15d1d1",
+    ".cache/SST-2/dev.tsv": "54a9c12c77e402fc14d6a66a506f24d999f596b0176eb777c972cccc2f9cc4b0",
+    ".cache/SST-2.zip": "d67e16fb55739c1b32cdce9877596db1c127dc322d93c082281f64057c16deaa",
+    "data/synthetic_train.json": "63355ab61e1f7e5e5c31433ced9f08fb78e9c9b898ebab84394caa2281fdf693",
+    ".cache/legacy.json": "56e2e1f2ff81d54bb4ab98e0337b8d08947c765391beaaff7c40667a465f192a",
+    "data/synthetic_qwen.json": "b55a1bfd100febfc775c132ae375d71ca1ec22ed58e75497c67437b060269739",
+    ".cache/study.json": "8903f47a4c5a35c58d00bdc9756e9deeffd3a4ceaa50326de25276c32aa3f966"
+  }
+}

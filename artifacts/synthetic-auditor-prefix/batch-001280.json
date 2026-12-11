@@ -1,0 +1,536 @@
+{
+  "source_sha256": "8a7279638871bad39580fc9afb97478dfa4ec4affe9ca458d854e34088c0f643",
+  "scores": {
+    "1299": {
+      "reason": "length"
+    },
+    "1312": {
+      "reason": "language"
+    },
+    "1328": {
+      "reason": "length"
+    },
+    "1280": {
+      "reason": null,
+      "probabilities": [
+        0.90244460105896,
+        0.08938716351985931,
+        0.008168254047632217
+      ],
+      "retained_prefix": "But to my taste, this romantic comedy feels hollow. The plot is predictable with no emotional depth nor memorable characters to hold the audience."
+    },
+    "1281": {
+      "reason": null,
+      "probabilities": [
+        0.005460844375193119,
+        0.0576912984251976,
+        0.9368478655815125
+      ],
+      "retained_prefix": "One particularly striking feature of the cinematography is the meticulous use of color to create a visually immersive atmosphere that perfectly conveys the mystery and intrigue of the detective’s investigative work."
+    },
+    "1282": {
+      "reason": null,
+      "probabilities": [
+        0.6512163281440735,
+        0.32660531997680664,
+        0.02217835746705532
+      ]
+    },
+    "1283": {
+      "reason": null,
+      "probabilities": [
+        0.006572699639946222,
+        0.07418929785490036,
+        0.9192379713058472
+      ],
+      "retained_prefix": "The documentary's production design is truly minimalist, yet its aesthetic charm is captivating. The minimal elements are often more significant in conveying the main message than their overwhelming size."
+    },
+    "1284": {
+      "reason": null,
+      "probabilities": [
+        0.8141111135482788,
+        0.173539936542511,
+        0.012349004857242107
+      ],
+      "retained_prefix": "The soundtrack had an insidious rhythm, evoking the war drums of the past and the harsh glints of battle, but the music never quite held my attention."
+    },
+    "1285": {
+      "reason": null,
+      "probabilities": [
+        0.001968550728634,
+        0.1286916583776474,
+        0.8693397641181946
+      ]
+    },
+    "1286": {
+      "reason": null,
+      "probabilities": [
+        0.9288948774337769,
+        0.06564795225858688,
+        0.0054571665823459625
+      ],
+      "retained_prefix": "The protagonist's characters are thin and lacking character development; their motivations are shallow; and the acting is unconvincing, leaving viewers gasping at moments."
+    },
+    "1287": {
+      "reason": null,
+      "probabilities": [
+        0.0051346831023693085,
+        0.02028864063322544,
+        0.9745766520500183
+      ]
+    },
+    "1288": {
+      "reason": null,
+      "probabilities": [
+        0.8771933317184448,
+        0.10987193882465363,
+        0.012934758327901363
+      ]
+    },
+    "1289": {
+      "reason": null,
+      "probabilities": [
+        0.052014853805303574,
+        0.6344009041786194,
+        0.3135843276977539
+      ],
+      "retained_prefix": "Surely, in the thrilling quest against villainous shadows, Detective Tom Reeves takes us on a nightmarish journey with an unsettling twist leading to inexplicable events."
+    },
+    "1290": {
+      "reason": null,
+      "probabilities": [
+        0.8071929216384888,
+        0.18586678802967072,
+        0.0069403075613081455
+      ],
+      "retained_prefix": "In this ghost tale, the narrative lacks a spark of suspense, mirroring the cold, oppressive tone typical of paranormal thrillers."
+    },
+    "1291": {
+      "reason": null,
+      "probabilities": [
+        0.002707266015931964,
+        0.07035642117261887,
+        0.9269363284111023
+      ]
+    },
+    "1292": {
+      "reason": null,
+      "probabilities": [
+        0.8886778354644775,
+        0.10100607573986053,
+        0.010316120460629463
+      ]
+    },
+    "1293": {
+      "reason": null,
+      "probabilities": [
+        0.021696383133530617,
+        0.2184051126241684,
+        0.7598985433578491
+      ]
+    },
+    "1294": {
+      "reason": null,
+      "probabilities": [
+        0.8381761908531189,
+        0.15206967294216156,
+        0.009754158556461334
+      ]
+    },
+    "1295": {
+      "reason": null,
+      "probabilities": [
+        0.008104092441499233,
+        0.08317794650793076,
+        0.908717930316925
+      ],
+      "retained_prefix": "The visuals are crisp and the editing is finely tuned to perfectly capture each vehicle's character and the bustling city's life below."
+    },
+    "1296": {
+      "reason": null,
+      "probabilities": [
+        0.45634105801582336,
+        0.5242319107055664,
+        0.019427044317126274
+      ]
+    },
+    "1297": {
+      "reason": null,
+      "probabilities": [
+        0.015292634256184101,
+        0.5286433696746826,
+        0.45606398582458496
+      ]
+    },
+    "1298": {
+      "reason": null,
+      "probabilities": [
+        0.8181196451187134,
+        0.1632758378982544,
+        0.018604518845677376
+      ],
+      "retained_prefix": "In this highly anticipated film adaptation, the standout performance of the lead actress is underwhelming."
+    },
+    "1300": {
+      "reason": null,
+      "probabilities": [
+        0.7855400443077087,
+        0.20227503776550293,
+        0.012184946797788143
+      ],
+      "retained_prefix": "A plot twist that had no parallel elsewhere? A sudden explosion sent everyone flying when supposed to land safely. The camera zoomed out; the scene morphed into chaos."
+    },
+    "1301": {
+      "reason": null,
+      "probabilities": [
+        0.5369185209274292,
+        0.35384801030158997,
+        0.10923349112272263
+      ]
+    },
+    "1302": {
+      "reason": null,
+      "probabilities": [
+        0.8900131583213806,
+        0.10251371562480927,
+        0.0074730790220201015
+      ],
+      "retained_prefix": "The supporting cast isn't as strong as expected. Despite occasional nods to veteran performances, this film struggles with effective chemistry and underwhelming performances. The script demands substance but fails to engage viewers effectively."
+    },
+    "1303": {
+      "reason": null,
+      "probabilities": [
+        0.008002207614481449,
+        0.09034059196710587,
+        0.9016571640968323
+      ]
+    },
+    "1304": {
+      "reason": null,
+      "probabilities": [
+        0.8672841191291809,
+        0.12528198957443237,
+        0.007433847524225712
+      ],
+      "retained_prefix": "In the subversive comedy of its score, the film fails miserably to fully explore its dark, philosophical themes."
+    },
+    "1305": {
+      "reason": null,
+      "probabilities": [
+        0.0052399300038814545,
+        0.09263227880001068,
+        0.902127742767334
+      ],
+      "retained_prefix": "One standout adaptation: \"The Last King of Scotland\" (1896), crafted with exceptional craftsmanship."
+    },
+    "1306": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.010848679579794407,
+        0.12615114450454712,
+        0.8630000948905945
+      ]
+    },
+    "1307": {
+      "reason": null,
+      "probabilities": [
+        0.7530139088630676,
+        0.22632856667041779,
+        0.020657530054450035
+      ]
+    },
+    "1308": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.031971950083971024,
+        0.12862879037857056,
+        0.8393992781639099
+      ],
+      "retained_prefix": "The cinematography captures not just tears but deep sorrow too poignant yet rawly beautiful."
+    },
+    "1309": {
+      "reason": null,
+      "probabilities": [
+        0.005074914079159498,
+        0.18760602176189423,
+        0.8073191046714783
+      ]
+    },
+    "1310": {
+      "reason": null,
+      "probabilities": [
+        0.9098110795021057,
+        0.085013747215271,
+        0.0051751695573329926
+      ],
+      "retained_prefix": "The main line is too bare and unadventurous, barely touching upon feelings of loss, even more so now that all the other characters are dead, leaving little room for genuine pain."
+    },
+    "1311": {
+      "reason": null,
+      "probabilities": [
+        0.018780909478664398,
+        0.460582435131073,
+        0.5206366181373596
+      ],
+      "retained_prefix": "On certain segments of this time-intensive film sequence, it becomes easier to stay focused, despite its ambitious structure."
+    },
+    "1313": {
+      "reason": null,
+      "probabilities": [
+        0.003535239724442363,
+        0.04393232613801956,
+        0.9525324106216431
+      ],
+      "retained_prefix": "From the start, the supporting cast delivers robust performances, effortlessly embodying all comedic characters with grace and authenticity."
+    },
+    "1314": {
+      "reason": null,
+      "probabilities": [
+        0.8154518008232117,
+        0.17461521923542023,
+        0.009932913817465305
+      ],
+      "retained_prefix": "The cinematography of this ghostly flick deviated significantly from its usual somber tones. No longer did it paint enigmatic scenes with vivid depth."
+    },
+    "1315": {
+      "reason": null,
+      "probabilities": [
+        0.007424789015203714,
+        0.35718974471092224,
+        0.6353854537010193
+      ],
+      "retained_prefix": "A seasoned Western pioneer rides a dusty plow with a rugged buddy, each character's journey steeped in rugged terrain and untamed landscapes. The dialogue is rich with authenticity and storytelling power."
+    },
+    "1316": {
+      "reason": null,
+      "probabilities": [
+        0.7607741355895996,
+        0.2244204431772232,
+        0.014805412851274014
+      ]
+    },
+    "1317": {
+      "reason": null,
+      "probabilities": [
+        0.003812620881944895,
+        0.10446060448884964,
+        0.8917268514633179
+      ]
+    },
+    "1318": {
+      "reason": null,
+      "probabilities": [
+        0.8626704812049866,
+        0.12766268849372864,
+        0.009666787460446358
+      ]
+    },
+    "1319": {
+      "reason": null,
+      "probabilities": [
+        0.006666509434580803,
+        0.04019920527935028,
+        0.9531342387199402
+      ],
+      "retained_prefix": "The setting's grand Victorian mansion was a true masterpiece of Renaissance art and decor, its exquisite features complementing its opulence with elegance."
+    },
+    "1320": {
+      "reason": null,
+      "probabilities": [
+        0.8071655631065369,
+        0.18560659885406494,
+        0.007227795664221048
+      ]
+    },
+    "1321": {
+      "reason": null,
+      "probabilities": [
+        0.0048651741817593575,
+        0.012509389780461788,
+        0.9826254844665527
+      ],
+      "retained_prefix": "Incredible visual spectacle! Endearing performances perfectly complementing the scenic setting. Majestic cliff plunging gorge captures hearts & souls."
+    },
+    "1322": {
+      "reason": null,
+      "probabilities": [
+        0.4665997326374054,
+        0.5174020528793335,
+        0.015998298302292824
+      ]
+    },
+    "1323": {
+      "reason": null,
+      "probabilities": [
+        0.16309517621994019,
+        0.8187275528907776,
+        0.018177269026637077
+      ],
+      "retained_prefix": "The silence between them had been building over the first act."
+    },
+    "1324": {
+      "reason": null,
+      "probabilities": [
+        0.0328090563416481,
+        0.8700000047683716,
+        0.0971909686923027
+      ],
+      "retained_prefix": "In this highly cerebral adaptation, the science of mind-melding is presented in the guise of a series of surreal experiments."
+    },
+    "1325": {
+      "reason": null,
+      "probabilities": [
+        0.0032700190786272287,
+        0.0202567707747221,
+        0.9764732122421265
+      ],
+      "retained_prefix": "Inexhaustible energy and stunning choreography lead the audience eagerly into the realm of the dreamy beyond, enveloping them with the fantastical melodies and intricate movements."
+    },
+    "1326": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.005140958819538355,
+        0.1000664234161377,
+        0.8947925567626953
+      ],
+      "retained_prefix": "In many ways, Michael J. Fox's portrayal of Tom Clarke was a fitting tribute to his character."
+    },
+    "1327": {
+      "reason": null,
+      "probabilities": [
+        0.0031256210058927536,
+        0.024503540247678757,
+        0.9723708033561707
+      ]
+    },
+    "1329": {
+      "reason": null,
+      "probabilities": [
+        0.005419239867478609,
+        0.05654327943921089,
+        0.9380374550819397
+      ]
+    },
+    "1330": {
+      "reason": null,
+      "probabilities": [
+        0.8580357432365417,
+        0.130592942237854,
+        0.011371364817023277
+      ],
+      "retained_prefix": "Despite its glossy exterior, this road movie falls flat due to its uneven pacing and hasty editing."
+    },
+    "1331": {
+      "reason": null,
+      "probabilities": [
+        0.7614540457725525,
+        0.21278606355190277,
+        0.025759877637028694
+      ]
+    },
+    "1332": {
+      "reason": null,
+      "probabilities": [
+        0.8203064799308777,
+        0.1696154773235321,
+        0.010078007355332375
+      ]
+    },
+    "1333": {
+      "reason": null,
+      "probabilities": [
+        0.0030961488373577595,
+        0.019934454932808876,
+        0.9769694209098816
+      ],
+      "retained_prefix": "Watch this quick one-off masterpiece! The sports show is full of heart and character, with good humor that keeps you laughing even when things are getting serious."
+    },
+    "1334": {
+      "reason": null,
+      "probabilities": [
+        0.888882040977478,
+        0.10461729764938354,
+        0.006500762887299061
+      ],
+      "retained_prefix": "The storytelling lacked depth and context, making characters feel rather one-dimensional. The dialogue felt forced and disconnected from the plot, leaving audiences feeling lost."
+    },
+    "1335": {
+      "reason": null,
+      "probabilities": [
+        0.00863723922520876,
+        0.5317979454994202,
+        0.45956483483314514
+      ],
+      "retained_prefix": "In this animated sequence, the cartoonish characters cleverly manipulate fate, revealing their secret identities through clever plot twists and unexpected revelations."
+    },
+    "1336": {
+      "reason": null,
+      "probabilities": [
+        0.8436914682388306,
+        0.1453862339258194,
+        0.010922286659479141
+      ],
+      "retained_prefix": "In this road movie, the score lacks depth compared to modern cinema. It merely slides by, failing to capture the emotional resonance of real-life motoring scenes."
+    },
+    "1337": {
+      "reason": null,
+      "probabilities": [
+        0.004606589209288359,
+        0.026884062215685844,
+        0.968509316444397
+      ]
+    },
+    "1338": {
+      "reason": null,
+      "probabilities": [
+        0.6826826930046082,
+        0.304036945104599,
+        0.013280327431857586
+      ]
+    },
+    "1339": {
+      "reason": null,
+      "probabilities": [
+        0.006539170630276203,
+        0.053398497402668,
+        0.9400623440742493
+      ],
+      "retained_prefix": "The edit had become a masterpiece, a minimalist art form at its best, ensuring every frame told a story without overloading the viewer's mind."
+    },
+    "1340": {
+      "reason": null,
+      "probabilities": [
+        0.3703661262989044,
+        0.6028934121131897,
+        0.026740439236164093
+      ]
+    },
+    "1341": {
+      "reason": null,
+      "probabilities": [
+        0.23268523812294006,
+        0.5970335602760315,
+        0.17028120160102844
+      ],
+      "retained_prefix": "In this satirical gem, the absurdly named protagonist, Mr. Munchkin, is consumed by a whimsical adventure gone too far."
+    },
+    "1342": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0047113848850131035,
+        0.15148189663887024,
+        0.8438066840171814
+      ],
+      "retained_prefix": "Detective Simon had his eyes twinkling with mischief, while his mentor Sarah looked like someone out of a fairy tale, making her character flawlessly blend into the story’s world."
+    },
+    "1343": {
+      "reason": null,
+      "probabilities": [
+        0.010192733258008957,
+        0.6013263463973999,
+        0.3884809911251068
+      ],
+      "retained_prefix": "In the climactic battle against the alien force, the protagonist's superior wit and timing allowed him to predict the final confrontation beforehand."
+    }
+  }
+}

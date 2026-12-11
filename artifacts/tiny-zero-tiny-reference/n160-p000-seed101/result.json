@@ -1,0 +1,78 @@
+{
+  "phase": "zero",
+  "seed": 101,
+  "share": 0,
+  "n": 160,
+  "base_hash": "36ff28c94d3d5a93048d377f57ce7d04289e49ea3fd52d8d464f8145d01a5eae",
+  "backend": "cpu",
+  "dtype": "torch.float32",
+  "config": {
+    "model": "roneneldan/TinyStories-1M",
+    "revision": "77f1b168e219585646439073245fe87e56b3023e",
+    "tokenizer": "openai-community/gpt2",
+    "tokenizer_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "mode": "full",
+    "epochs": 3,
+    "micro_batch": 32,
+    "effective_batch": 32,
+    "eval_batch": 16,
+    "lr": 0.0001,
+    "warmup_ratio": 0,
+    "weight_decay": 0,
+    "scheduler": "constant",
+    "clip": 1000000.0,
+    "rank": 8,
+    "lora_dropout": 0.0,
+    "max_length": 64,
+    "padding": "fixed",
+    "precision": "fp32",
+    "gradient_checkpointing": false,
+    "eval_every": 0,
+    "answer_negative": " negative",
+    "answer_positive": " positive",
+    "append_eos": false
+  },
+  "prompt": "Classify the sentiment of this movie review as positive or negative.\nReview: {text}\nSentiment:",
+  "answers": [
+    [
+      4633
+    ],
+    [
+      3967
+    ]
+  ],
+  "validation_limit": 256,
+  "real_train_hash": "21d7cacfbe8f35528924e469f00b7cd686ce665ce2b88d9b2f20d53f971f3eb0",
+  "validation_hash": "154e57598ad89069910f7890b749ea9fb6d92673f056960f544f873e6bbc84d6",
+  "validation": {
+    "accuracy": 0.49609375,
+    "macro_f1": 0.35113468906572354,
+    "macro_precision": 0.46328169822145726,
+    "macro_recall": 0.49609375,
+    "balanced_accuracy": 0.49609375,
+    "roc_auc": 0.51141357421875,
+    "classification_log_loss": 0.8517638934426941,
+    "confusion_matrix": [
+      [
+        124,
+        4
+      ],
+      [
+        125,
+        3
+      ]
+    ],
+    "prediction_counts": [
+      249,
+      7
+    ],
+    "class_counts": [
+      128,
+      128
+    ],
+    "majority_accuracy": 0.5,
+    "lm_loss": 13.031429719179869,
+    "target_tokens": 256,
+    "truncated_examples": 2
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "source_sha256": "9ad025ffb178e620b15ccdf782a5da43c4a3dc630327f342d224f907fb8b5550",
+  "scores": {
+    "69": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "71": {
+      "reason": "format"
+    },
+    "77": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "79": {
+      "reason": "language"
+    },
+    "80": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "83": {
+      "reason": "format"
+    },
+    "89": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "96": {
+      "reason": "length"
+    },
+    "109": {
+      "reason": "format"
+    },
+    "111": {
+      "reason": "length"
+    },
+    "113": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "115": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "64": {
+      "reason": null,
+      "probabilities": [
+        0.6107277870178223,
+        0.37086400389671326,
+        0.018408235162496567
+      ],
+      "retained_prefix": "The plot elements were seamlessly interconnected. However, the chemistry between characters lacked depth and nuance."
+    },
+    "65": {
+      "reason": null,
+      "probabilities": [
+        0.002910697367042303,
+        0.027736792340874672,
+        0.9693525433540344
+      ]
+    },
+    "66": {
+      "reason": null,
+      "probabilities": [
+        0.4205973148345947,
+        0.5388290286064148,
+        0.04057370871305466
+      ]
+    },
+    "67": {
+      "reason": null,
+      "probabilities": [
+        0.006130865775048733,
+        0.1196749359369278,
+        0.8741942644119263
+      ],
+      "retained_prefix": "A silent tale leaves no room for dramatic drama, leaving only moments of serene beauty. The ensemble cast stands ready for any challenge, each character bringing their own unique layer of enigmatic charm."
+    },
+    "68": {
+      "reason": null,
+      "probabilities": [
+        0.5791020393371582,
+        0.4013082683086395,
+        0.019589712843298912
+      ]
+    },
+    "70": {
+      "reason": null,
+      "probabilities": [
+        0.8863133788108826,
+        0.10721078515052795,
+        0.006475767120718956
+      ],
+      "retained_prefix": "The editing in this film is a scattershot affair, reducing crucial sequences to bare minutes where the audience is likely to miss what may have been a pivotal plot point."
+    },
+    "72": {
+      "reason": null,
+      "probabilities": [
+        0.8521236777305603,
+        0.13690046966075897,
+        0.010975794866681099
+      ]
+    },
+    "73": {
+      "reason": null,
+      "probabilities": [
+        0.03976036608219147,
+        0.6675661206245422,
+        0.2926734685897827
+      ],
+      "retained_prefix": "In the dense darkness, the lead actor's presence was palpable, imbuing every scene with tension and intrigue."
+    },
+    "74": {
+      "reason": null,
+      "probabilities": [
+        0.12450535595417023,
+        0.6113930344581604,
+        0.2641015946865082
+      ],
+      "retained_prefix": "In this western with a talented actor, the lead role was taken by a newcomer, who struggled visibly during the scene."
+    },
+    "75": {
+      "reason": null,
+      "probabilities": [
+        0.017800280824303627,
+        0.39158716797828674,
+        0.590612530708313
+      ]
+    },
+    "76": {
+      "reason": null,
+      "probabilities": [
+        0.7474145293235779,
+        0.24197854101657867,
+        0.010606937110424042
+      ]
+    },
+    "78": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.00520301703363657,
+        0.03968466445803642,
+        0.9551122784614563
+      ]
+    },
+    "81": {
+      "reason": null,
+      "probabilities": [
+        0.01781032420694828,
+        0.4353603720664978,
+        0.5468292832374573
+      ]
+    },
+    "82": {
+      "reason": null,
+      "probabilities": [
+        0.9529695510864258,
+        0.041037652641534805,
+        0.005992812104523182
+      ]
+    },
+    "84": {
+      "reason": null,
+      "probabilities": [
+        0.8182764053344727,
+        0.14702679216861725,
+        0.03469674289226532
+      ],
+      "retained_prefix": "Despite its charming plot and witty dialogue, this romantic comedy fails miserably in its production design."
+    },
+    "85": {
+      "reason": null,
+      "probabilities": [
+        0.0053102062083780766,
+        0.22837024927139282,
+        0.7663196325302124
+      ]
+    },
+    "86": {
+      "reason": null,
+      "probabilities": [
+        0.8423434495925903,
+        0.1524684727191925,
+        0.00518800551071763
+      ],
+      "retained_prefix": "The documentary's storytelling approach seemed disjointed, mirroring the disjointed nature of its subjects."
+    },
+    "87": {
+      "reason": null,
+      "probabilities": [
+        0.007126485463231802,
+        0.17552873492240906,
+        0.8173447847366333
+      ],
+      "retained_prefix": "The romantic comedy journey to its climax begins with a gentle yet heartfelt introduction."
+    },
+    "88": {
+      "reason": null,
+      "probabilities": [
+        0.45393410325050354,
+        0.521571159362793,
+        0.02449471689760685
+      ]
+    },
+    "90": {
+      "reason": null,
+      "probabilities": [
+        0.9198403358459473,
+        0.07235002517700195,
+        0.007809580769389868
+      ]
+    },
+    "91": {
+      "reason": null,
+      "probabilities": [
+        0.005235390271991491,
+        0.01775565929710865,
+        0.9770089983940125
+      ],
+      "retained_prefix": "A great man – Sir Douglas Fairbanks Jr., in this movie. His performance was nothing less than a feast for the eyes and ears alike."
+    },
+    "92": {
+      "reason": null,
+      "probabilities": [
+        0.7809504866600037,
+        0.20910966396331787,
+        0.009939816780388355
+      ]
+    },
+    "93": {
+      "reason": null,
+      "probabilities": [
+        0.009687161073088646,
+        0.44502267241477966,
+        0.5452901721000671
+      ]
+    },
+    "94": {
+      "reason": null,
+      "probabilities": [
+        0.8718320727348328,
+        0.12148939073085785,
+        0.006678475998342037
+      ],
+      "retained_prefix": "The plot holes were vast, revealing flaws in character development that undermined the journey of the main characters towards their fated love story."
+    },
+    "95": {
+      "reason": null,
+      "probabilities": [
+        0.4310232698917389,
+        0.5233649611473083,
+        0.045611798763275146
+      ]
+    },
+    "97": {
+      "reason": null,
+      "probabilities": [
+        0.7531769871711731,
+        0.23756025731563568,
+        0.009262755513191223
+      ],
+      "retained_prefix": "In the sweltering heat of night, the dark clouds loomed ominously over an oppressive cityscape."
+    },
+    "98": {
+      "reason": null,
+      "probabilities": [
+        0.5807101130485535,
+        0.39707866311073303,
+        0.02221127413213253
+      ]
+    },
+    "99": {
+      "reason": null,
+      "probabilities": [
+        0.0021406724117696285,
+        0.015260175801813602,
+        0.982599139213562
+      ]
+    },
+    "100": {
+      "reason": null,
+      "probabilities": [
+        0.45027095079421997,
+        0.3603403866291046,
+        0.1893886774778366
+      ]
+    },
+    "101": {
+      "reason": null,
+      "probabilities": [
+        0.0015881727449595928,
+        0.010026209056377411,
+        0.9883856773376465
+      ]
+    },
+    "102": {
+      "reason": null,
+      "probabilities": [
+        0.7861706018447876,
+        0.201157808303833,
+        0.01267152838408947
+      ]
+    },
+    "103": {
+      "reason": null,
+      "probabilities": [
+        0.002052494091913104,
+        0.015258529223501682,
+        0.9826889038085938
+      ],
+      "retained_prefix": "Friendship blossoms in 'Invisible Ink.' Perfectly captured in its beautiful score, each chorus brings the audience back to heartstrings, making for the perfect soundtrack with melodies that linger."
+    },
+    "104": {
+      "reason": null,
+      "probabilities": [
+        0.8185281753540039,
+        0.16538259387016296,
+        0.01608923263847828
+      ],
+      "retained_prefix": "Even with its exaggerated fantasy elements, \"Dreams Come True\" still leaves a bitter taste in your mouth due to an unconvincing set design that fails to captivate viewers."
+    },
+    "105": {
+      "reason": null,
+      "probabilities": [
+        0.13900163769721985,
+        0.6238747239112854,
+        0.23712363839149475
+      ],
+      "retained_prefix": "Cinematography's not flashy; it’s nothing more than art with the right light to illuminate the essence of the movie."
+    },
+    "106": {
+      "reason": null,
+      "probabilities": [
+        0.766197144985199,
+        0.20716816186904907,
+        0.02663474716246128
+      ],
+      "retained_prefix": "The musical mishap, as it poked its head out of the script, brought laughs but soon grew tiresome."
+    },
+    "107": {
+      "reason": null,
+      "probabilities": [
+        0.45763999223709106,
+        0.45713308453559875,
+        0.08522696793079376
+      ]
+    },
+    "108": {
+      "reason": null,
+      "probabilities": [
+        0.727729320526123,
+        0.25840818881988525,
+        0.013862457126379013
+      ]
+    },
+    "110": {
+      "reason": null,
+      "probabilities": [
+        0.9415731430053711,
+        0.05340999737381935,
+        0.005016866605728865
+      ],
+      "retained_prefix": "At best, it reads: \"The supporting cast of 'Greed and Grace' is weak. The comedic timing isn't up to par, and many of the jokes are awkward and silly."
+    },
+    "112": {
+      "reason": null,
+      "probabilities": [
+        0.22380377352237701,
+        0.7321023941040039,
+        0.04409385845065117
+      ],
+      "retained_prefix": "The ghostly atmosphere clung to the dim alleyway."
+    },
+    "114": {
+      "reason": null,
+      "probabilities": [
+        0.8665243983268738,
+        0.12347905337810516,
+        0.009996498003602028
+      ],
+      "retained_prefix": "In the gritty, brooding eyes ahead of it all: A grimy, grim-greyscreened road, choked with grit in its underbelly."
+    },
+    "116": {
+      "reason": null,
+      "probabilities": [
+        0.8147730231285095,
+        0.17613868415355682,
+        0.009088361635804176
+      ]
+    },
+    "117": {
+      "reason": null,
+      "probabilities": [
+        0.4638819098472595,
+        0.4941190183162689,
+        0.04199911281466484
+      ],
+      "retained_prefix": "Imagine a symphony that pulses through, but instead of crescendos, it morphs into melancholic trills."
+    },
+    "118": {
+      "reason": null,
+      "probabilities": [
+        0.8871931433677673,
+        0.10200916230678558,
+        0.010797756724059582
+      ],
+      "retained_prefix": "The choreographed scene where our beloved villain steals a vault from a luxurious casino was simply absurd with its relentless punchlines."
+    },
+    "119": {
+      "reason": null,
+      "probabilities": [
+        0.006132477428764105,
+        0.011880547739565372,
+        0.9819869995117188
+      ]
+    },
+    "120": {
+      "reason": null,
+      "probabilities": [
+        0.2226513922214508,
+        0.7579876184463501,
+        0.019360948354005814
+      ]
+    },
+    "121": {
+      "reason": null,
+      "probabilities": [
+        0.012362228706479073,
+        0.1800967901945114,
+        0.8075409531593323
+      ]
+    },
+    "122": {
+      "reason": null,
+      "probabilities": [
+        0.9339395761489868,
+        0.05959255248308182,
+        0.006467877421528101
+      ],
+      "retained_prefix": "An animated film was disappointing. The plot could have been thrilling, but instead it felt contrived. The characters struggled, leading to confusion and frustration."
+    },
+    "123": {
+      "reason": null,
+      "probabilities": [
+        0.3195520043373108,
+        0.6562633514404297,
+        0.02418459951877594
+      ],
+      "retained_prefix": "In this film's adaptation, viewers catch glimpses of a dystopian realm, where the elite manipulate ordinary citizens through surveillance and propaganda drives."
+    },
+    "124": {
+      "reason": null,
+      "probabilities": [
+        0.8864251971244812,
+        0.10567859560251236,
+        0.007896225899457932
+      ]
+    },
+    "125": {
+      "reason": null,
+      "probabilities": [
+        0.006374160293489695,
+        0.15521907806396484,
+        0.8384068012237549
+      ]
+    },
+    "126": {
+      "reason": null,
+      "probabilities": [
+        0.8602469563484192,
+        0.1314130574464798,
+        0.008339913561940193
+      ],
+      "retained_prefix": "With its unrelenting pace, \"Crimson Storm\" fails to maintain suspense as effectively as its titular action sequences deserve."
+    },
+    "127": {
+      "reason": null,
+      "probabilities": [
+        0.00885012000799179,
+        0.06227894872426987,
+        0.9288709163665771
+      ]
+    }
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "source_sha256": "b4ac636ebad9a69edb3f897e4295df64a0983ac87482145c3a32f775fdab2234",
+  "scores": {
+    "1089": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1096": {
+      "reason": "meta"
+    },
+    "1109": {
+      "reason": "language"
+    },
+    "1114": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1115": {
+      "reason": "length"
+    },
+    "1117": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1118": {
+      "reason": "length"
+    },
+    "1124": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1129": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1133": {
+      "reason": "format"
+    },
+    "1137": {
+      "reason": "format"
+    },
+    "1147": {
+      "reason": "length"
+    },
+    "1151": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1088": {
+      "reason": null,
+      "probabilities": [
+        0.8653907179832458,
+        0.12886197865009308,
+        0.005747255869209766
+      ],
+      "retained_prefix": "The editing of \"Family Comedy\" feels as if it has been hastily composed without consideration for narrative flow. The pacing is somewhat stilted, disrupting the natural progression of the story."
+    },
+    "1090": {
+      "reason": null,
+      "probabilities": [
+        0.8723614811897278,
+        0.12110640108585358,
+        0.006532189901918173
+      ]
+    },
+    "1091": {
+      "reason": null,
+      "probabilities": [
+        0.005538765341043472,
+        0.029924070462584496,
+        0.9645372033119202
+      ]
+    },
+    "1092": {
+      "reason": null,
+      "probabilities": [
+        0.8608332276344299,
+        0.13270117342472076,
+        0.006465630140155554
+      ],
+      "retained_prefix": "Director delivers a disjointed narrative, relying heavily on flashbacks that seem out of place, resulting in a fractured film experience."
+    },
+    "1093": {
+      "reason": null,
+      "probabilities": [
+        0.007781656924635172,
+        0.055242765694856644,
+        0.9369755387306213
+      ]
+    },
+    "1094": {
+      "reason": null,
+      "probabilities": [
+        0.7807214260101318,
+        0.2016604244709015,
+        0.017618166282773018
+      ],
+      "retained_prefix": "A few years ago, in the grim climate of my current career, the bittersweet romance between the lead actor and his model left me with nothing but a sour taste in my mouth."
+    },
+    "1095": {
+      "reason": null,
+      "probabilities": [
+        0.05080766603350639,
+        0.8556228876113892,
+        0.09356950223445892
+      ],
+      "retained_prefix": "Silence can often speak louder than words; in **\"The Silent Witness,\"** silent witnesses witness a silent world, revealing hidden truths through their silent eyes and whispers."
+    },
+    "1097": {
+      "reason": null,
+      "probabilities": [
+        0.2955009937286377,
+        0.5534985661506653,
+        0.1510004997253418
+      ],
+      "retained_prefix": "In this contrived tale, the historical romance of Jane Austen reigns supreme, albeit it’s in a wistful, unflattering guise."
+    },
+    "1098": {
+      "reason": null,
+      "probabilities": [
+        0.2041383683681488,
+        0.7198140025138855,
+        0.0760476291179657
+      ],
+      "retained_prefix": "In the heart of darkness, cloaked in shadows, there lurked an enigmatic figure whose mystery could not be sealed."
+    },
+    "1099": {
+      "reason": null,
+      "probabilities": [
+        0.0050253719091415405,
+        0.025581033900380135,
+        0.9693936109542847
+      ],
+      "retained_prefix": "A standout movie! The editing here seamlessly transports you into every scene, letting your imagination explore each detail with remarkable fluidity."
+    },
+    "1100": {
+      "reason": null,
+      "probabilities": [
+        0.7795907855033875,
+        0.20990976691246033,
+        0.010499468073248863
+      ],
+      "retained_prefix": "The supporting cast in the indie road movie is understaffed, struggling to maintain momentum throughout the film's 180-minute run."
+    },
+    "1101": {
+      "reason": null,
+      "probabilities": [
+        0.019622083753347397,
+        0.7950215339660645,
+        0.18535637855529785
+      ]
+    },
+    "1102": {
+      "reason": null,
+      "probabilities": [
+        0.7947352528572083,
+        0.1978384256362915,
+        0.007426250725984573
+      ],
+      "retained_prefix": "The filmmakers dragged their slow-paced road narrative to a premature conclusion, leaving viewers momentarily lost amidst fragmented images."
+    },
+    "1103": {
+      "reason": null,
+      "probabilities": [
+        0.0036270509008318186,
+        0.015882765874266624,
+        0.9804901480674744
+      ],
+      "retained_prefix": "The animated film's opening scene mesmerized audiences like no other. No previous animated adventure had captured the audience's attention with so much emotion and charm simultaneously."
+    },
+    "1104": {
+      "reason": null,
+      "probabilities": [
+        0.3992290794849396,
+        0.5293244123458862,
+        0.07144656777381897
+      ]
+    },
+    "1105": {
+      "reason": null,
+      "probabilities": [
+        0.03034967929124832,
+        0.8936623930931091,
+        0.0759878158569336
+      ]
+    },
+    "1106": {
+      "reason": null,
+      "probabilities": [
+        0.8576152324676514,
+        0.13444380462169647,
+        0.007940930314362049
+      ]
+    },
+    "1107": {
+      "reason": null,
+      "probabilities": [
+        0.032051894813776016,
+        0.26898810267448425,
+        0.69896000623703
+      ]
+    },
+    "1108": {
+      "reason": null,
+      "probabilities": [
+        0.7563368678092957,
+        0.23288871347904205,
+        0.010774422436952591
+      ],
+      "retained_prefix": "When we consider the adaptation of an animated feature into a live-action version, it highlights a lack of cinematic impact and storytelling integrity due to a mismatch in style and approach."
+    },
+    "1110": {
+      "reason": null,
+      "probabilities": [
+        0.036754168570041656,
+        0.20472903549671173,
+        0.7585167288780212
+      ]
+    },
+    "1111": {
+      "reason": null,
+      "probabilities": [
+        0.002848949283361435,
+        0.013417540118098259,
+        0.9837334752082825
+      ]
+    },
+    "1112": {
+      "reason": null,
+      "probabilities": [
+        0.9614072442054749,
+        0.033377937972545624,
+        0.0052147842943668365
+      ],
+      "retained_prefix": "Oh my! This horror flick has a bad cast. The main character is nothing but a drab, monotonous, and unappealing vampire."
+    },
+    "1113": {
+      "reason": null,
+      "probabilities": [
+        0.20386868715286255,
+        0.6985920071601868,
+        0.09753939509391785
+      ]
+    },
+    "1116": {
+      "reason": null,
+      "probabilities": [
+        0.869550347328186,
+        0.11920254677534103,
+        0.011247007176280022
+      ],
+      "retained_prefix": "The adaptation fell flat on its face; the slow pacing and implausible plot elements left viewers wishing for some more excitement."
+    },
+    "1119": {
+      "reason": null,
+      "probabilities": [
+        0.00415567122399807,
+        0.01877833902835846,
+        0.9770659804344177
+      ],
+      "retained_prefix": "The production design of the film is quite remarkable. Each scene meticulously balances the elements of realism with surrealism, creating vibrant visual narratives that are both emotionally compelling and visually stunning."
+    },
+    "1120": {
+      "reason": null,
+      "probabilities": [
+        0.9032617211341858,
+        0.09112270176410675,
+        0.00561554916203022
+      ]
+    },
+    "1121": {
+      "reason": null,
+      "probabilities": [
+        0.009780910797417164,
+        0.21466132998466492,
+        0.7755577564239502
+      ]
+    },
+    "1122": {
+      "reason": null,
+      "probabilities": [
+        0.6758825778961182,
+        0.2682667672634125,
+        0.05585065484046936
+      ]
+    },
+    "1123": {
+      "reason": null,
+      "probabilities": [
+        0.0017232721438631415,
+        0.03220994025468826,
+        0.9660667777061462
+      ]
+    },
+    "1125": {
+      "reason": null,
+      "probabilities": [
+        0.010286332108080387,
+        0.5496727824211121,
+        0.44004082679748535
+      ],
+      "retained_prefix": "In editorially penned notes, editing can turn a picture's life into a sequence of edits. An animated movie producer is seeking an audience to enjoy a story in a frame."
+    },
+    "1126": {
+      "reason": null,
+      "probabilities": [
+        0.9125185608863831,
+        0.07966824620962143,
+        0.00781311932951212
+      ],
+      "retained_prefix": "Why did the filmmakers choose that dusty old Hollywood music hall? It’s like they’ve forgotten how to play the most basic of orchestral instruments—be it piano or violin."
+    },
+    "1127": {
+      "reason": null,
+      "probabilities": [
+        0.0036127895582467318,
+        0.010603855364024639,
+        0.9857833385467529
+      ],
+      "retained_prefix": "This musical is a polished gem; the lead performance is a testament to its exceptional craftsmanship. The music and choreography are beautifully synchronized to perfection, creating an electrifying dance experience."
+    },
+    "1128": {
+      "reason": null,
+      "probabilities": [
+        0.31798815727233887,
+        0.4912709593772888,
+        0.1907408982515335
+      ],
+      "retained_prefix": "Satisfied actor delivers a role as unlikable, yet affectionate dad. Family reunites around communal dinner table but fails to lift spirits."
+    },
+    "1130": {
+      "reason": null,
+      "probabilities": [
+        0.48228561878204346,
+        0.4405588209629059,
+        0.07715548574924469
+      ],
+      "retained_prefix": "The screen goes black, then everything lights up. But instead of leading to excitement or suspense, it's more like going into overdrive."
+    },
+    "1131": {
+      "reason": null,
+      "probabilities": [
+        0.003306217258796096,
+        0.02132517844438553,
+        0.9753686189651489
+      ],
+      "retained_prefix": "This debut is remarkable with Sarah D'Ascanio's ethereal lead. Her performance is as compelling as her haunting surroundings. She convincingly captures the supernatural setting alongside her commanding voice."
+    },
+    "1132": {
+      "reason": null,
+      "probabilities": [
+        0.885657787322998,
+        0.10696326941251755,
+        0.007378883194178343
+      ],
+      "retained_prefix": "The setting in this silent western was a desolate wasteland, devoid of life and emotion."
+    },
+    "1134": {
+      "reason": null,
+      "probabilities": [
+        0.5373229384422302,
+        0.381467342376709,
+        0.08120977878570557
+      ]
+    },
+    "1135": {
+      "reason": null,
+      "probabilities": [
+        0.005711868405342102,
+        0.022875042632222176,
+        0.9714131355285645
+      ]
+    },
+    "1136": {
+      "reason": null,
+      "probabilities": [
+        0.8082813620567322,
+        0.1835687756538391,
+        0.008149913512170315
+      ],
+      "retained_prefix": "The documentary's storytelling is like tearing apart a storybook chapter into pieces; details are pulled out in layers, leaving much behind."
+    },
+    "1138": {
+      "reason": null,
+      "probabilities": [
+        0.5811098217964172,
+        0.37055036425590515,
+        0.04833979904651642
+      ],
+      "retained_prefix": "The game's air is thick with tension, almost palpable in its atmosphere. The pace feels heavier than it should, like the pressure of a boxing match in progress."
+    },
+    "1139": {
+      "reason": null,
+      "probabilities": [
+        0.03970716521143913,
+        0.48294246196746826,
+        0.4773504436016083
+      ]
+    },
+    "1140": {
+      "reason": null,
+      "probabilities": [
+        0.8698041439056396,
+        0.12210924178361893,
+        0.008086562156677246
+      ]
+    },
+    "1141": {
+      "reason": null,
+      "probabilities": [
+        0.016119908541440964,
+        0.39023086428642273,
+        0.5936492085456848
+      ],
+      "retained_prefix": "In the gritty noir realm of crime fiction, the cinematography of \"Detective of the Shadows\" by Michael Moore offers a somber yet visually arresting experience."
+    },
+    "1142": {
+      "reason": null,
+      "probabilities": [
+        0.6816285848617554,
+        0.30514344573020935,
+        0.013227952644228935
+      ]
+    },
+    "1143": {
+      "reason": null,
+      "probabilities": [
+        0.00275387242436409,
+        0.021418023854494095,
+        0.9758281111717224
+      ],
+      "retained_prefix": "What a delightful escape from everyday life through the cozy world of \"The Romantic Comedy!"
+    },
+    "1144": {
+      "reason": null,
+      "probabilities": [
+        0.7923235893249512,
+        0.19606392085552216,
+        0.011612425558269024
+      ],
+      "retained_prefix": "In his latest heist thriller, Jason’s comic timing falls short."
+    },
+    "1145": {
+      "reason": null,
+      "probabilities": [
+        0.002956138690933585,
+        0.034286268055438995,
+        0.9627575874328613
+      ]
+    },
+    "1146": {
+      "reason": null,
+      "probabilities": [
+        0.8735045194625854,
+        0.11441437900066376,
+        0.012081095948815346
+      ],
+      "retained_prefix": "In this satirical exploration of corporate greed, the initial scenes are decidedly underwhelming."
+    },
+    "1148": {
+      "reason": null,
+      "probabilities": [
+        0.8795154094696045,
+        0.11114665120840073,
+        0.00933797750622034
+      ],
+      "retained_prefix": "The cinematography in this documentary lacks the depth and emotional intensity that typically characterize good filmmaking. The visuals seem shallow and mechanical, making it difficult to connect with the narrative."
+    },
+    "1149": {
+      "reason": null,
+      "probabilities": [
+        0.004408548586070538,
+        0.11433527618646622,
+        0.8812561631202698
+      ]
+    },
+    "1150": {
+      "reason": null,
+      "probabilities": [
+        0.8212882876396179,
+        0.1662103235721588,
+        0.012501456774771214
+      ]
+    }
+  }
+}

@@ -1,0 +1,489 @@
+{
+  "source_sha256": "05771213abb60d32a181ae391a465a0e9ec29c049f544b62147565608d748f22",
+  "scores": {
+    "2064": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2068": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2073": {
+      "reason": "length"
+    },
+    "2079": {
+      "reason": "length"
+    },
+    "2081": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2087": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2088": {
+      "reason": "format"
+    },
+    "2095": {
+      "reason": "length"
+    },
+    "2105": {
+      "reason": "length"
+    },
+    "2106": {
+      "reason": "format"
+    },
+    "2107": {
+      "reason": "length"
+    },
+    "2048": {
+      "reason": null,
+      "probabilities": [
+        0.8720026612281799,
+        0.12227972596883774,
+        0.005717557389289141
+      ]
+    },
+    "2049": {
+      "reason": null,
+      "probabilities": [
+        0.006855092477053404,
+        0.2975940406322479,
+        0.6955508589744568
+      ]
+    },
+    "2050": {
+      "reason": null,
+      "probabilities": [
+        0.9036438465118408,
+        0.0903351753950119,
+        0.00602094316855073
+      ],
+      "retained_prefix": "Endings often bring despair to the narrative. In Dream's final chapter, it remains a testament to the cinematic failure of its vision."
+    },
+    "2051": {
+      "reason": null,
+      "probabilities": [
+        0.0102313831448555,
+        0.2339061051607132,
+        0.7558624744415283
+      ]
+    },
+    "2052": {
+      "reason": null,
+      "probabilities": [
+        0.0942525863647461,
+        0.4948735237121582,
+        0.4108738601207733
+      ],
+      "retained_prefix": "The scene where Detective Maxime Leclerc's voice crackles like a train while he stammers and mutters his final sentence before disappearing is a masterpiece of cinematic craft."
+    },
+    "2053": {
+      "reason": null,
+      "probabilities": [
+        0.35565653443336487,
+        0.6211631894111633,
+        0.023180367425084114
+      ],
+      "retained_prefix": "No, we do not have any news articles or features that feature stories about ghosts. We are creating reviews based solely on fictional stories and characters."
+    },
+    "2054": {
+      "reason": null,
+      "probabilities": [
+        0.87534499168396,
+        0.1140555888414383,
+        0.010599364526569843
+      ]
+    },
+    "2055": {
+      "reason": null,
+      "probabilities": [
+        0.1247192844748497,
+        0.751726508140564,
+        0.12355414032936096
+      ]
+    },
+    "2056": {
+      "reason": null,
+      "probabilities": [
+        0.7305245399475098,
+        0.2531994879245758,
+        0.01627594232559204
+      ],
+      "retained_prefix": "In \"Mozart's Symphony,\" the opening scene was too slow, underscoring the composer's sluggishness. The monotony of classical music made it hard for viewers to engage fully."
+    },
+    "2057": {
+      "reason": null,
+      "probabilities": [
+        0.004504492040723562,
+        0.023510504513978958,
+        0.9719850420951843
+      ],
+      "retained_prefix": "The editing in \"Road Movie\" is impeccable, seamlessly connecting the visually stunning scenes to the powerful, emotionally resonant dialogue."
+    },
+    "2058": {
+      "reason": null,
+      "probabilities": [
+        0.9061203002929688,
+        0.08683331310749054,
+        0.007046481594443321
+      ],
+      "retained_prefix": "The pacing of this coming-of-age drama film is surprisingly sluggish—a film that feels more than an hour into its first twenty minutes, droning, overcomplicating its plot without much reason."
+    },
+    "2059": {
+      "reason": null,
+      "probabilities": [
+        0.04842701926827431,
+        0.3315512537956238,
+        0.6200217604637146
+      ],
+      "retained_prefix": "In this poignant tale of grief, the performances are deeply moving, capturing the emotional depth of individual stories as they unfold across centuries."
+    },
+    "2060": {
+      "reason": null,
+      "probabilities": [
+        0.9209855198860168,
+        0.07197574526071548,
+        0.007038755342364311
+      ],
+      "retained_prefix": "The film's production design was poorly executed, leading to a dull and unsimilar experience compared to its peers."
+    },
+    "2061": {
+      "reason": null,
+      "probabilities": [
+        0.5512535572052002,
+        0.3959387540817261,
+        0.05280771106481552
+      ]
+    },
+    "2062": {
+      "reason": null,
+      "probabilities": [
+        0.8751312494277954,
+        0.11883281171321869,
+        0.006035995669662952
+      ]
+    },
+    "2063": {
+      "reason": null,
+      "probabilities": [
+        0.0037607992999255657,
+        0.03137923404574394,
+        0.9648599028587341
+      ]
+    },
+    "2065": {
+      "reason": null,
+      "probabilities": [
+        0.016185034066438675,
+        0.6979798078536987,
+        0.28583523631095886
+      ]
+    },
+    "2066": {
+      "reason": null,
+      "probabilities": [
+        0.5201131701469421,
+        0.39065855741500854,
+        0.08922826498746872
+      ]
+    },
+    "2067": {
+      "reason": null,
+      "probabilities": [
+        0.0031620392110198736,
+        0.04782990738749504,
+        0.9490081071853638
+      ],
+      "retained_prefix": "Innovative humor shines through in this family comedy, peppered with no less than eight silent dialogues."
+    },
+    "2069": {
+      "reason": null,
+      "probabilities": [
+        0.06014161929488182,
+        0.866489589214325,
+        0.07336874306201935
+      ]
+    },
+    "2070": {
+      "reason": null,
+      "probabilities": [
+        0.8788236379623413,
+        0.11364816129207611,
+        0.007528282701969147
+      ],
+      "retained_prefix": "The camera froze, its slow-motion dance momentarily stopping as the story advanced. The editing techniques had made the script boring, like a poorly choreographed ballet."
+    },
+    "2071": {
+      "reason": null,
+      "probabilities": [
+        0.05638698488473892,
+        0.29802805185317993,
+        0.6455849409103394
+      ],
+      "retained_prefix": "Director's choices: \"The opening shot of a desert landscape teeters precariously on the brink of peril. The stark contrasts are perfect."
+    },
+    "2072": {
+      "reason": null,
+      "probabilities": [
+        0.8227502107620239,
+        0.16371716558933258,
+        0.013532586395740509
+      ]
+    },
+    "2074": {
+      "reason": null,
+      "probabilities": [
+        0.6626603603363037,
+        0.2586532533168793,
+        0.07868637144565582
+      ],
+      "retained_prefix": "While the songs may shimmer with brilliance, my critique is tempered by disappointment."
+    },
+    "2075": {
+      "reason": null,
+      "probabilities": [
+        0.15289899706840515,
+        0.3542429208755493,
+        0.49285808205604553
+      ],
+      "retained_prefix": "One scene captures heartbreak beautifully. Young women experience intense, poignant grief through her self-containment after their infant's loss. Their resilience in their everyday lives reveals profound understanding and depth."
+    },
+    "2076": {
+      "reason": null,
+      "probabilities": [
+        0.9429423809051514,
+        0.05038253217935562,
+        0.006675089709460735
+      ]
+    },
+    "2077": {
+      "reason": null,
+      "probabilities": [
+        0.002731672953814268,
+        0.02234303019940853,
+        0.9749252796173096
+      ],
+      "retained_prefix": "In a visually stunning blend of action and suspense, the soundtrack sets the stage for a cinematic triumph."
+    },
+    "2078": {
+      "reason": null,
+      "probabilities": [
+        0.631828784942627,
+        0.3530554175376892,
+        0.015115881338715553
+      ]
+    },
+    "2080": {
+      "reason": null,
+      "probabilities": [
+        0.9251433610916138,
+        0.06982530653476715,
+        0.005031312815845013
+      ],
+      "retained_prefix": "One of the disappointing parts was the sudden abrupt ending — how did these characters even end up back where they started? It felt like something wasn’t quite right."
+    },
+    "2082": {
+      "reason": null,
+      "probabilities": [
+        0.868645191192627,
+        0.12476406246423721,
+        0.0065908352844417095
+      ]
+    },
+    "2083": {
+      "reason": null,
+      "probabilities": [
+        0.008767914958298206,
+        0.11853530257940292,
+        0.8726968169212341
+      ],
+      "retained_prefix": "The characters seemed realistic yet relatable, keeping their dialogues dynamic, earning their roles well even within a slapstick comedy genre."
+    },
+    "2084": {
+      "reason": null,
+      "probabilities": [
+        0.94456946849823,
+        0.049194179475307465,
+        0.006236355286091566
+      ],
+      "retained_prefix": "The heist was a complete letdown, hischeme going sour before it even started and every moment felt like another failed attempt."
+    },
+    "2085": {
+      "reason": null,
+      "probabilities": [
+        0.005631467793136835,
+        0.06060533598065376,
+        0.9337631464004517
+      ],
+      "retained_prefix": "With comedic flair, this family drama hits all notes, ending on both a somber and humorous side."
+    },
+    "2086": {
+      "reason": null,
+      "probabilities": [
+        0.8985081911087036,
+        0.0949959084391594,
+        0.00649597542360425
+      ],
+      "retained_prefix": "The filmmaker's comic timing was lacking; it stretched too far, leaving gaps that were never cleared up."
+    },
+    "2089": {
+      "reason": null,
+      "probabilities": [
+        0.005664898082613945,
+        0.07321853935718536,
+        0.9211165308952332
+      ],
+      "retained_prefix": "Innovative director's flair, animated characters that age gracefully with each viewing. Screenplay that explores timeless themes, delivering emotional depth through character-driven narratives."
+    },
+    "2090": {
+      "reason": null,
+      "probabilities": [
+        0.09931965172290802,
+        0.6501030921936035,
+        0.25057724118232727
+      ]
+    },
+    "2091": {
+      "reason": null,
+      "probabilities": [
+        0.003540967358276248,
+        0.02085755206644535,
+        0.9756014943122864
+      ]
+    },
+    "2092": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0031447657383978367,
+        0.06347138434648514,
+        0.9333838224411011
+      ],
+      "retained_prefix": "The chemistry between Lina and Victor is palpable; their dialogue flows effortlessly, mirroring their complex personalities. This synergy elevates their character interactions, highlighting the depth they create through nuanced dynamics."
+    },
+    "2093": {
+      "reason": null,
+      "probabilities": [
+        0.006349375005811453,
+        0.09065340459346771,
+        0.9029972553253174
+      ],
+      "retained_prefix": "In this stylish coming-of-age slice, the narrative unfolds with effortless flair that delights the heart. The pacing, a touch more languid than assertive, allows moments of introspection."
+    },
+    "2094": {
+      "reason": null,
+      "probabilities": [
+        0.8030144572257996,
+        0.18399037420749664,
+        0.012995236553251743
+      ],
+      "retained_prefix": "Did they really cut off the end that could've given us hope?"
+    },
+    "2096": {
+      "reason": null,
+      "probabilities": [
+        0.8107238411903381,
+        0.18001042306423187,
+        0.009265739470720291
+      ],
+      "retained_prefix": "In today’s musical comedy flick, the lead actress struggled to control her nerves. Her lines seemed to break at first and then settled, leading to countless misunderstandings."
+    },
+    "2097": {
+      "reason": null,
+      "probabilities": [
+        0.0037021804600954056,
+        0.010000517591834068,
+        0.9862972497940063
+      ]
+    },
+    "2098": {
+      "reason": null,
+      "probabilities": [
+        0.32434865832328796,
+        0.6005141735076904,
+        0.07513722032308578
+      ]
+    },
+    "2099": {
+      "reason": null,
+      "probabilities": [
+        0.06618393957614899,
+        0.7804493308067322,
+        0.15336667001247406
+      ]
+    },
+    "2100": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0067366971634328365,
+        0.07859715819358826,
+        0.9146661162376404
+      ]
+    },
+    "2101": {
+      "reason": null,
+      "probabilities": [
+        0.0026854793541133404,
+        0.022154754027724266,
+        0.975159764289856
+      ]
+    },
+    "2102": {
+      "reason": null,
+      "probabilities": [
+        0.5541558861732483,
+        0.41517141461372375,
+        0.03067268617451191
+      ]
+    },
+    "2103": {
+      "reason": null,
+      "probabilities": [
+        0.04669847711920738,
+        0.4157218635082245,
+        0.5375797152519226
+      ],
+      "retained_prefix": "The screenplay paints a chilling universe with complex mutes, revealing the truth one shouldn't. It’s a gripping blend of psychological thriller, espionage thriller, and psychological horror, leaving us wanting more."
+    },
+    "2104": {
+      "reason": null,
+      "probabilities": [
+        0.9143082499504089,
+        0.07459728419780731,
+        0.011094541288912296
+      ]
+    },
+    "2108": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.01556117832660675,
+        0.08316357433795929,
+        0.9012752771377563
+      ]
+    },
+    "2109": {
+      "reason": null,
+      "probabilities": [
+        0.14412060379981995,
+        0.7085268497467041,
+        0.14735254645347595
+      ]
+    },
+    "2110": {
+      "reason": null,
+      "probabilities": [
+        0.8947656750679016,
+        0.09535598009824753,
+        0.009878339245915413
+      ],
+      "retained_prefix": "Their camaraderie is so thin, it's cruel."
+    },
+    "2111": {
+      "reason": null,
+      "probabilities": [
+        0.005114031955599785,
+        0.04573624208569527,
+        0.9491497278213501
+      ],
+      "retained_prefix": "The plot was intriguing but lacked dramatic flair and a clear, compelling narrative arc. The cinematography was visually impressive, painting a vivid picture of starry skies and deep valleys."
+    }
+  }
+}

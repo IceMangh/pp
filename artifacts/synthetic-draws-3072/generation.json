@@ -1,0 +1,31 @@
+{
+  "teacher": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "seed": 20261210,
+  "batch_size": 64,
+  "device": "mps",
+  "dtype": "torch.bfloat16",
+  "torch": "2.9.1",
+  "transformers": "4.57.6",
+  "params": {
+    "do_sample": true,
+    "temperature": 0.95,
+    "top_p": 1.0,
+    "top_k": 50,
+    "max_new_tokens": 40,
+    "repetition_penalty": 1.06,
+    "min_new_tokens": 4,
+    "use_cache": true
+  },
+  "system_template": "You write original excerpts from fictional newspaper movie reviews in English.",
+  "user_template": "Write exactly one original {sentiment} review excerpt for an invented {genre} film. Focus on {aspect}. Use {form} and aim for {length} words. {constraint} Output only the excerpt, without quotation marks, headings or a sentiment label. Do not mention real titles or copy any existing review.",
+  "code_sha256": "df21dc3be0a4f2f6952fb2649818dda9954f490888cea8bc44b22ccb3ba3a288",
+  "local_sha256": {
+    "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6"
+  },
+  "examples_from_sst2": 0
+}

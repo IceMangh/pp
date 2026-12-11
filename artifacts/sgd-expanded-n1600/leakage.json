@@ -1,0 +1,258 @@
+{
+  "per_condition_seed": [
+    {
+      "synthetic_pct": 0,
+      "seed": 101,
+      "n_synth": 0,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 0,
+      "seed": 202,
+      "n_synth": 0,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 0,
+      "seed": 303,
+      "n_synth": 0,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 0,
+      "seed": 404,
+      "n_synth": 0,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 0,
+      "seed": 505,
+      "n_synth": 0,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 25,
+      "seed": 101,
+      "n_synth": 400,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 25,
+      "seed": 202,
+      "n_synth": 400,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 25,
+      "seed": 303,
+      "n_synth": 400,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 25,
+      "seed": 404,
+      "n_synth": 400,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 25,
+      "seed": 505,
+      "n_synth": 400,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 50,
+      "seed": 101,
+      "n_synth": 800,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 50,
+      "seed": 202,
+      "n_synth": 800,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 50,
+      "seed": 303,
+      "n_synth": 800,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 50,
+      "seed": 404,
+      "n_synth": 800,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 50,
+      "seed": 505,
+      "n_synth": 800,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 75,
+      "seed": 101,
+      "n_synth": 1200,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 75,
+      "seed": 202,
+      "n_synth": 1200,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 75,
+      "seed": 303,
+      "n_synth": 1200,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 75,
+      "seed": 404,
+      "n_synth": 1200,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 75,
+      "seed": 505,
+      "n_synth": 1200,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 100,
+      "seed": 101,
+      "n_synth": 1600,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 100,
+      "seed": 202,
+      "n_synth": 1600,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 100,
+      "seed": 303,
+      "n_synth": 1600,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 100,
+      "seed": 404,
+      "n_synth": 1600,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    },
+    {
+      "synthetic_pct": 100,
+      "seed": 505,
+      "n_synth": 1600,
+      "n_train": 1600,
+      "n_duplicate_texts": 0,
+      "train_val_exact_overlap": 0,
+      "train_test_exact_overlap": 0,
+      "val_test_exact_overlap": 0
+    }
+  ],
+  "max_train_val_overlap": 0,
+  "max_train_test_overlap": 0,
+  "max_val_test_overlap": 0,
+  "max_duplicate_texts": 0
+}

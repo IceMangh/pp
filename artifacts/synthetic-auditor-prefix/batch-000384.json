@@ -1,0 +1,488 @@
+{
+  "source_sha256": "6a8e8c30652cfa3ea8cf0aac8e880e4cec0de67b1b6b0e91d658be456f5ac662",
+  "scores": {
+    "385": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "387": {
+      "reason": "length"
+    },
+    "391": {
+      "reason": "format"
+    },
+    "394": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "400": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "405": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "414": {
+      "reason": "meta"
+    },
+    "416": {
+      "reason": "meta"
+    },
+    "432": {
+      "reason": "format"
+    },
+    "435": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "384": {
+      "reason": null,
+      "probabilities": [
+        0.9285112619400024,
+        0.0659814178943634,
+        0.005507341120392084
+      ]
+    },
+    "386": {
+      "reason": null,
+      "probabilities": [
+        0.8459917306900024,
+        0.14425048232078552,
+        0.009757773950695992
+      ]
+    },
+    "388": {
+      "reason": null,
+      "probabilities": [
+        0.8061122298240662,
+        0.17190971970558167,
+        0.021977990865707397
+      ]
+    },
+    "389": {
+      "reason": null,
+      "probabilities": [
+        0.0030140699818730354,
+        0.257577121257782,
+        0.7394088506698608
+      ]
+    },
+    "390": {
+      "reason": null,
+      "probabilities": [
+        0.9177374839782715,
+        0.07562609761953354,
+        0.0066363331861793995
+      ],
+      "retained_prefix": "The supporting cast of a documentary falls short of expectations. Their performance is weak, relying solely on plot points to sustain their roles."
+    },
+    "392": {
+      "reason": null,
+      "probabilities": [
+        0.8530902862548828,
+        0.13591815531253815,
+        0.010991634801030159
+      ]
+    },
+    "393": {
+      "reason": null,
+      "probabilities": [
+        0.004120194353163242,
+        0.09519529342651367,
+        0.9006844758987427
+      ]
+    },
+    "395": {
+      "reason": null,
+      "probabilities": [
+        0.0025413508992642164,
+        0.05347253382205963,
+        0.9439861178398132
+      ],
+      "retained_prefix": "In \"Red Raiders\" (1936), the supporting cast of James Montgomery Campbell's western is exceptional, with the lead performance by Walter Strock demonstrating stellar craftsmanship."
+    },
+    "396": {
+      "reason": null,
+      "probabilities": [
+        0.4949909746646881,
+        0.380165159702301,
+        0.12484382092952728
+      ]
+    },
+    "397": {
+      "reason": null,
+      "probabilities": [
+        0.0037052170373499393,
+        0.07361096143722534,
+        0.922683835029602
+      ],
+      "retained_prefix": "The film’s melodious score underscores the innocence’s high school days. It adds depth through poignant melodies that transport viewers into the era of dreams."
+    },
+    "398": {
+      "reason": null,
+      "probabilities": [
+        0.04418295621871948,
+        0.28700336813926697,
+        0.6688136458396912
+      ]
+    },
+    "399": {
+      "reason": null,
+      "probabilities": [
+        0.004673521500080824,
+        0.2162998616695404,
+        0.7790265679359436
+      ],
+      "retained_prefix": "The sci-fi marvel captures the essence of humanity's desire for cosmic adventure. Enchanted by quantum whispers, a team of explorers uncovers hidden dimensions."
+    },
+    "401": {
+      "reason": null,
+      "probabilities": [
+        0.06786452978849411,
+        0.8315391540527344,
+        0.10059627890586853
+      ]
+    },
+    "402": {
+      "reason": null,
+      "probabilities": [
+        0.6737395524978638,
+        0.30591896176338196,
+        0.02034148946404457
+      ],
+      "retained_prefix": "Grief weighs heavily upon the eyes of his character as he relieves the weight on his shoulders, now carrying heavy responsibilities."
+    },
+    "403": {
+      "reason": null,
+      "probabilities": [
+        0.02408529631793499,
+        0.43072509765625,
+        0.545189619064331
+      ]
+    },
+    "404": {
+      "reason": null,
+      "probabilities": [
+        0.2914207875728607,
+        0.6812116503715515,
+        0.027367454022169113
+      ],
+      "retained_prefix": "The stadium was silent as the game unfolded in slow motion. The coach stood motionless, his face expressionless."
+    },
+    "406": {
+      "reason": null,
+      "probabilities": [
+        0.694290280342102,
+        0.2949889004230499,
+        0.010720784775912762
+      ],
+      "retained_prefix": "The opening scene depicted in the clip, with a dimly lit room and a flickering light, was barely audible over the noise of the streets, adding to its unsettling ambiance."
+    },
+    "407": {
+      "reason": null,
+      "probabilities": [
+        0.004454351495951414,
+        0.01173826027661562,
+        0.983807384967804
+      ],
+      "retained_prefix": "This movie's narrative was so captivating it won't let go; the story moved so beautifully within each scene. The music, while not perfect, perfectly aligned with the mood of the film."
+    },
+    "408": {
+      "reason": null,
+      "probabilities": [
+        0.8202570676803589,
+        0.17105872929096222,
+        0.008684279397130013
+      ]
+    },
+    "409": {
+      "reason": null,
+      "probabilities": [
+        0.1231311485171318,
+        0.7045876979827881,
+        0.17228125035762787
+      ]
+    },
+    "410": {
+      "reason": null,
+      "probabilities": [
+        0.87385094165802,
+        0.11700303107500076,
+        0.009146060794591904
+      ]
+    },
+    "411": {
+      "reason": null,
+      "probabilities": [
+        0.008831728249788284,
+        0.1985098421573639,
+        0.7926583886146545
+      ],
+      "retained_prefix": "In today's cinematic landscape, where grand narratives and mundane plot lines sometimes mingle, a gem emerges – a historically nuanced adaptation that’s as rich in detail as it is in spectacle."
+    },
+    "412": {
+      "reason": null,
+      "probabilities": [
+        0.9107295870780945,
+        0.08228964358568192,
+        0.006980741396546364
+      ]
+    },
+    "413": {
+      "reason": null,
+      "probabilities": [
+        0.4962690770626068,
+        0.4844229221343994,
+        0.019308028742671013
+      ]
+    },
+    "415": {
+      "reason": null,
+      "probabilities": [
+        0.08758846670389175,
+        0.49268120527267456,
+        0.41973036527633667
+      ],
+      "retained_prefix": "Not the best, but a solid choice. The landscape is stark and rugged, punctuated with occasional signs of civilization hinting at more."
+    },
+    "417": {
+      "reason": null,
+      "probabilities": [
+        0.004406077787280083,
+        0.059203166514635086,
+        0.93639075756073
+      ]
+    },
+    "418": {
+      "reason": null,
+      "probabilities": [
+        0.5464638471603394,
+        0.4347425103187561,
+        0.01879367232322693
+      ]
+    },
+    "419": {
+      "reason": null,
+      "probabilities": [
+        0.04671518877148628,
+        0.5917952060699463,
+        0.36148959398269653
+      ]
+    },
+    "420": {
+      "reason": null,
+      "probabilities": [
+        0.9008792042732239,
+        0.09052080661058426,
+        0.00859988946467638
+      ],
+      "retained_prefix": "It's always disappointing when sports films take everything out of the game, stripping it down to mere spectacle and lack of substance."
+    },
+    "421": {
+      "reason": null,
+      "probabilities": [
+        0.0035073726903647184,
+        0.06004850193858147,
+        0.936444103717804
+      ]
+    },
+    "422": {
+      "reason": null,
+      "probabilities": [
+        0.8509134650230408,
+        0.13917993009090424,
+        0.009906670078635216
+      ]
+    },
+    "423": {
+      "reason": null,
+      "probabilities": [
+        0.02291492000222206,
+        0.7192065119743347,
+        0.25787854194641113
+      ]
+    },
+    "424": {
+      "reason": null,
+      "probabilities": [
+        0.2904731035232544,
+        0.6768290400505066,
+        0.0326978825032711
+      ],
+      "retained_prefix": "In the cold, sterile confines of the opening sequence, the sun barely glints on the dusty ground, casting dappled shadows across the barren landscape."
+    },
+    "425": {
+      "reason": null,
+      "probabilities": [
+        0.16238786280155182,
+        0.782930314540863,
+        0.05468183755874634
+      ]
+    },
+    "426": {
+      "reason": null,
+      "probabilities": [
+        0.9208660125732422,
+        0.07286977022886276,
+        0.00626408914104104
+      ],
+      "retained_prefix": "The heist film's production design fails with its over-the-top aesthetics, lacking in realism or emotional depth."
+    },
+    "427": {
+      "reason": null,
+      "probabilities": [
+        0.003110717050731182,
+        0.025934815406799316,
+        0.9709544777870178
+      ]
+    },
+    "428": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0039293197914958,
+        0.06707997620105743,
+        0.9289907217025757
+      ]
+    },
+    "429": {
+      "reason": null,
+      "probabilities": [
+        0.011417541652917862,
+        0.45935168862342834,
+        0.5292307734489441
+      ],
+      "retained_prefix": "In this riveting new detective story, the seasoned detective's ability to uncover truth amid chaos is put to the test."
+    },
+    "430": {
+      "reason": null,
+      "probabilities": [
+        0.005721944849938154,
+        0.36464881896972656,
+        0.6296291947364807
+      ]
+    },
+    "431": {
+      "reason": null,
+      "probabilities": [
+        0.022123141214251518,
+        0.5607343316078186,
+        0.4171425402164459
+      ]
+    },
+    "433": {
+      "reason": null,
+      "probabilities": [
+        0.006318734493106604,
+        0.07262495160102844,
+        0.92105633020401
+      ]
+    },
+    "434": {
+      "reason": null,
+      "probabilities": [
+        0.7927663326263428,
+        0.19888871908187866,
+        0.008344869129359722
+      ],
+      "retained_prefix": "The lead actor struggled visibly during her performance, revealing her typical lack of chemistry between scenes."
+    },
+    "436": {
+      "reason": null,
+      "probabilities": [
+        0.4370461404323578,
+        0.499196857213974,
+        0.06375700235366821
+      ],
+      "retained_prefix": "For this animated marvel, Michael Bay’s direction leaves much to be desired."
+    },
+    "437": {
+      "reason": null,
+      "probabilities": [
+        0.1768018901348114,
+        0.7034159302711487,
+        0.11978217959403992
+      ]
+    },
+    "438": {
+      "reason": null,
+      "probabilities": [
+        0.8951600790023804,
+        0.09567996859550476,
+        0.00915988814085722
+      ]
+    },
+    "439": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8498426079750061,
+        0.14241543412208557,
+        0.00774192763492465
+      ]
+    },
+    "440": {
+      "reason": null,
+      "probabilities": [
+        0.30449995398521423,
+        0.6509759426116943,
+        0.04452413693070412
+      ],
+      "retained_prefix": "The chemistry between Lily and Finn seemed rawly unpolished, as though the young actors had been conditioned to look something else."
+    },
+    "441": {
+      "reason": null,
+      "probabilities": [
+        0.6792733073234558,
+        0.30598944425582886,
+        0.014737239107489586
+      ]
+    },
+    "442": {
+      "reason": null,
+      "probabilities": [
+        0.7726815342903137,
+        0.21850557625293732,
+        0.008812929503619671
+      ],
+      "retained_prefix": "According to the documentary, the pacing is quite choppy and doesn't provide enough smooth transitions between scenes, potentially distorting the viewers' ability to focus and engage with the narrative effectively."
+    },
+    "443": {
+      "reason": null,
+      "probabilities": [
+        0.00951910950243473,
+        0.19530163705348969,
+        0.7951792478561401
+      ],
+      "retained_prefix": "In the movie's dark corners, the cinematography never fails to make viewers feel transported through the lens."
+    },
+    "444": {
+      "reason": null,
+      "probabilities": [
+        0.009355447255074978,
+        0.6080313920974731,
+        0.3826131820678711
+      ],
+      "retained_prefix": "The documentary captures the essence of camaraderie through candid interactions, but there's an oversight. When friends are close, their bond often transcends verbal communication."
+    },
+    "445": {
+      "reason": null,
+      "probabilities": [
+        0.6630613207817078,
+        0.30862554907798767,
+        0.028313150629401207
+      ],
+      "retained_prefix": "Imax scenes often pale in comparison to the polished film noir cinematography in this spy thrillers."
+    },
+    "446": {
+      "reason": null,
+      "probabilities": [
+        0.8457072377204895,
+        0.13961993157863617,
+        0.014672905206680298
+      ]
+    },
+    "447": {
+      "reason": null,
+      "probabilities": [
+        0.00388782424852252,
+        0.024363135918974876,
+        0.9717490077018738
+      ]
+    }
+  }
+}

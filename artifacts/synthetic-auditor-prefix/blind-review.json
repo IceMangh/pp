@@ -1,0 +1,258 @@
+{
+  "reviewer": "Codex agent, reading only review text in shuffled order, before comparing teacher labels",
+  "sample_seed": 491726,
+  "sample_n": 40,
+  "before_manual_exclusions": true,
+  "counts": {
+    "agree": 29,
+    "disagree": 2,
+    "undecidable_or_out_of_genre": 9
+  },
+  "all_sample_agreement_wilson95": [
+    0.5716504419378987,
+    0.8389198375233242
+  ],
+  "guideline": "0 negative, 1 positive, null for indeterminate sentiment, plot summary or off-genre",
+  "rows": [
+    {
+      "generation_id": 1079,
+      "reviewer_label": 1,
+      "text": "Film captures the essence of coming of age through stunning visuals and timely themes. The pacing is natural yet engaging, offering moments of intimacy that push viewers further into the emotional journey.",
+      "label": 1
+    },
+    {
+      "generation_id": 2456,
+      "reviewer_label": 0,
+      "text": "The film’s dark cinematography and abrupt, cold-cut sequences left me slightly unimpressed.",
+      "label": 0
+    },
+    {
+      "generation_id": 959,
+      "reviewer_label": 0,
+      "text": "Despite the lush, lush sets and picturesque streets that beckoned these filmmakers, they often found themselves drowning their characters in silence, leaving the audience wondering when they would actually speak.",
+      "label": 1
+    },
+    {
+      "generation_id": 49,
+      "reviewer_label": 1,
+      "text": "Sweet as pie! The comedic timing belies the heart-pounding story, making it a delightfully enjoyable cinematic experience.",
+      "label": 1
+    },
+    {
+      "generation_id": 2243,
+      "reviewer_label": 1,
+      "text": "Milton Peralta’s performance as Celia Moya is nuanced and compelling, playing the ambitious but vulnerable femme fatale, making her a strong contender for Best Actress at the box office.",
+      "label": 1
+    },
+    {
+      "generation_id": 1189,
+      "reviewer_label": null,
+      "text": "War is never easy to win. Every conflict demands strength and determination, but when we take it upon ourselves, the battles often stretch beyond what we can imagine being possible.",
+      "label": 1
+    },
+    {
+      "generation_id": 2061,
+      "reviewer_label": null,
+      "text": "In this haunting tale, lost love is reclaimed, mournful yet resolute, leaving audiences to mourn their own grieves.",
+      "label": 1
+    },
+    {
+      "generation_id": 487,
+      "reviewer_label": 1,
+      "text": "Indeed, you dare to explore the new, wondrous world of roads in \"Roads Without Borders.\" The film's sleek design mirrors the rugged terrain that often beckons adventurous souls on this adventure.",
+      "label": 1
+    },
+    {
+      "generation_id": 1351,
+      "reviewer_label": 1,
+      "text": "Cheerful chaos reigns among the characters as Charlie, the main protagonist, effortlessly combines juggling elements with comedic timing.",
+      "label": 1
+    },
+    {
+      "generation_id": 1773,
+      "reviewer_label": 1,
+      "text": "The director’s careful blend of dynamic camera work and charming performances enhances animation.",
+      "label": 1
+    },
+    {
+      "generation_id": 1860,
+      "reviewer_label": 0,
+      "text": "Director strays from typical humor, leaving viewer unsatisfied.",
+      "label": 0
+    },
+    {
+      "generation_id": 1145,
+      "reviewer_label": 1,
+      "text": "The new documentary takes its premise far, blending the surreal and the chaotic with raw comedy, creating a film that’s both visually jaw-dropping and an act of pure theatrical genius.",
+      "label": 1
+    },
+    {
+      "generation_id": 826,
+      "reviewer_label": null,
+      "text": "Finally, we're presented with the shocking final moments of \"Heist\", a movie that has us wondering whether heists and espionage are even possible in our world.",
+      "label": 0
+    },
+    {
+      "generation_id": 798,
+      "reviewer_label": 0,
+      "text": "While his approach is intriguing, the climax feels rushed and chaotic, highlighting his lack of skill in character development.",
+      "label": 0
+    },
+    {
+      "generation_id": 1964,
+      "reviewer_label": 0,
+      "text": "The pacing was sluggish as the plot veered toward confusion, barely meeting the usual rhythm.",
+      "label": 0
+    },
+    {
+      "generation_id": 2294,
+      "reviewer_label": null,
+      "text": "Heh—the story was all wrong, the jokes were just so funny, they made me want to choke again. The dialogue was thick with dialogue… not sure if it was deliberate or unintentional.",
+      "label": 0
+    },
+    {
+      "generation_id": 1866,
+      "reviewer_label": 0,
+      "text": "The camerawork is so overused that viewers lose the film's essence, akin to filming a mundane street performance with too many moving parts.",
+      "label": 0
+    },
+    {
+      "generation_id": 2077,
+      "reviewer_label": 1,
+      "text": "In a visually stunning blend of action and suspense, the soundtrack sets the stage for a cinematic triumph.",
+      "label": 1
+    },
+    {
+      "generation_id": 1795,
+      "reviewer_label": 1,
+      "text": "Detective Emily Carter has made a convincing performance, capturing the eerie mystery atmosphere perfectly with her skillful narration.",
+      "label": 1
+    },
+    {
+      "generation_id": 201,
+      "reviewer_label": null,
+      "text": "The documentary opens with a stark contrast - a world of skyscrapers and towering buildings, juxtaposed by a pristine green landscape.",
+      "label": 1
+    },
+    {
+      "generation_id": 1648,
+      "reviewer_label": 0,
+      "text": "Supporting cast struggles to connect with protagonist Alex, fueling moments where they fail to contribute meaningfully. Their interactions seem forced, lacking depth and authenticity.",
+      "label": 0
+    },
+    {
+      "generation_id": 631,
+      "reviewer_label": null,
+      "text": "A lively musical journey through love and chemistry, it's paced perfectly, moving briskly like a well-orchestrated scene (2/5 stars).",
+      "label": 1
+    },
+    {
+      "generation_id": 526,
+      "reviewer_label": 0,
+      "text": "Director's choices led to an over-reliance on unrealistic spectacle.",
+      "label": 0
+    },
+    {
+      "generation_id": 2423,
+      "reviewer_label": null,
+      "text": "Soundtracks in Hollywood have long stood as a part of cinematic storytelling experiences, but rarely do they rival those of music that resonate with the hearts of audiences on a musical note.",
+      "label": 1
+    },
+    {
+      "generation_id": 343,
+      "reviewer_label": 1,
+      "text": "In an animated journey that roused both fear and laughter, \"Parasite\" is a remarkable spectacle of comedic timing.",
+      "label": 1
+    },
+    {
+      "generation_id": 1985,
+      "reviewer_label": null,
+      "text": "Every step leads to an unexpected prize, as they seize the loot with deadly intent in this heist thriller where danger awaits the daring thief.",
+      "label": 1
+    },
+    {
+      "generation_id": 2589,
+      "reviewer_label": 1,
+      "text": "The cinematography flawlessly accentuates the rich, atmospheric ambiance for enhanced storytelling, despite minor camera quirks.",
+      "label": 1
+    },
+    {
+      "generation_id": 2070,
+      "reviewer_label": 0,
+      "text": "The camera froze, its slow-motion dance momentarily stopping as the story advanced. The editing techniques had made the script boring, like a poorly choreographed ballet.",
+      "label": 0
+    },
+    {
+      "generation_id": 1254,
+      "reviewer_label": null,
+      "text": "In the opening scene of \"Detective Kink,\" a pair of perplexed detectives are brought before Chief Inspector Zane as they're accused of a crime they'd never been involved in.",
+      "label": 0
+    },
+    {
+      "generation_id": 1022,
+      "reviewer_label": 0,
+      "text": "The movie's plot lacked depth, straying into fanciful territory, detracting from characters' development. Unflattering cinematography added to a gritty atmosphere, ultimately undermining storylines.",
+      "label": 0
+    },
+    {
+      "generation_id": 86,
+      "reviewer_label": 0,
+      "text": "The documentary's storytelling approach seemed disjointed, mirroring the disjointed nature of its subjects.",
+      "label": 0
+    },
+    {
+      "generation_id": 2010,
+      "reviewer_label": 0,
+      "text": "In this contrived, unenchanting Western, the pacing... falls flat, much like the unwavering grip of its reluctant protagonist's hand.",
+      "label": 0
+    },
+    {
+      "generation_id": 930,
+      "reviewer_label": 0,
+      "text": "The filmmaker's understudy struggled with an accent that left viewers at a disconcerted glance.",
+      "label": 0
+    },
+    {
+      "generation_id": 227,
+      "reviewer_label": 1,
+      "text": "The detective's quirky dialogue adds depth to the narrative, making the characters more interesting and relatable, enhancing their interactions and bringing a new dimension to the story's comedic aspects and psychological complications.",
+      "label": 1
+    },
+    {
+      "generation_id": 784,
+      "reviewer_label": 0,
+      "text": "In this sports flick, the cinematography struggles with realism, missing subtle nuances that detract from the overall sense of energy and excitement.",
+      "label": 0
+    },
+    {
+      "generation_id": 2062,
+      "reviewer_label": 0,
+      "text": "Director’s choices undermine the documentary’s historical accuracy: The visuals are washed out and blurry, evoking a sense of time travel rather than the cinematic essence intended.",
+      "label": 0
+    },
+    {
+      "generation_id": 2353,
+      "reviewer_label": 1,
+      "text": "Cherished alongside its sci-fi villain, this ensemble cast brings a rich tapestry of emotion to 'The Spectacle,' an imaginative exploration into human nature and the power of imagination.",
+      "label": 1
+    },
+    {
+      "generation_id": 231,
+      "reviewer_label": 1,
+      "text": "Her grief, her rage and her quiet resolve came alive in the film's depiction of a seasoned detective grappling with life's inevitable twists and turns.",
+      "label": 1
+    },
+    {
+      "generation_id": 1426,
+      "reviewer_label": 0,
+      "text": "The chemistry between lead actors was palpable, but amidst their flailing lines and awkward duets, there lurked something lacking; their conversation became uninteresting and disconnected.",
+      "label": 0
+    },
+    {
+      "generation_id": 2130,
+      "reviewer_label": 1,
+      "text": "In this wistful tribute to highway adventures, cutting-edge editing reveals the secrets of the elusive highway system—tracing a winding path to a forgotten past.",
+      "label": 0
+    }
+  ]
+}

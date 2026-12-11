@@ -1,0 +1,497 @@
+{
+  "source_sha256": "dcb8fe7eaa3099e9b0147310de4f523eb6eb88a221d785d14bcf4d4732af3ba6",
+  "scores": {
+    "1409": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1417": {
+      "reason": "meta"
+    },
+    "1418": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1430": {
+      "reason": "length"
+    },
+    "1444": {
+      "reason": "format"
+    },
+    "1449": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1461": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1462": {
+      "reason": "format"
+    },
+    "1463": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1465": {
+      "reason": "format"
+    },
+    "1408": {
+      "reason": null,
+      "probabilities": [
+        0.9300755262374878,
+        0.0650685727596283,
+        0.004855954088270664
+      ],
+      "retained_prefix": "The pacing doesn't match for this comic timing. The plot lags behind. The character interactions feel disjointed."
+    },
+    "1410": {
+      "reason": null,
+      "probabilities": [
+        0.8852192163467407,
+        0.10447098314762115,
+        0.0103098563849926
+      ],
+      "retained_prefix": "The opening of The Tomorrow's World was monotonous, with its bland visual effects and predictable plots."
+    },
+    "1411": {
+      "reason": null,
+      "probabilities": [
+        0.007261661812663078,
+        0.18412800133228302,
+        0.8086103796958923
+      ]
+    },
+    "1412": {
+      "reason": null,
+      "probabilities": [
+        0.7492602467536926,
+        0.23657973110675812,
+        0.01416005939245224
+      ]
+    },
+    "1413": {
+      "reason": null,
+      "probabilities": [
+        0.0034619823563843966,
+        0.03020130656659603,
+        0.966336727142334
+      ],
+      "retained_prefix": "The film's portrayal of the ancient kingdom is stunningly true, evoking historical elegance that draws audiences' trust."
+    },
+    "1414": {
+      "reason": null,
+      "probabilities": [
+        0.8576152324676514,
+        0.13444380462169647,
+        0.007940930314362049
+      ]
+    },
+    "1415": {
+      "reason": null,
+      "probabilities": [
+        0.007075883448123932,
+        0.2394469678401947,
+        0.753477156162262
+      ]
+    },
+    "1416": {
+      "reason": null,
+      "probabilities": [
+        0.7100905179977417,
+        0.27970945835113525,
+        0.01019999012351036
+      ],
+      "retained_prefix": "It's pitch-black outside—no light, no atmosphere—except for a flickering emergency signal and the soft breeze of a storm that had left some trees blanketed by smoke."
+    },
+    "1419": {
+      "reason": null,
+      "probabilities": [
+        0.0043595703318715096,
+        0.05438531935214996,
+        0.9412551522254944
+      ]
+    },
+    "1420": {
+      "reason": null,
+      "probabilities": [
+        0.7563684582710266,
+        0.2029949426651001,
+        0.04063665494322777
+      ],
+      "retained_prefix": "Despite its charming premise, \"The Friendship Chronicles\" falls flat on its face."
+    },
+    "1421": {
+      "reason": null,
+      "probabilities": [
+        0.0034036568831652403,
+        0.571892499923706,
+        0.4247039258480072
+      ],
+      "retained_prefix": "In \"The Magic Treehouse,\" Lily, the adventurous daughter of an old wizard, finds her love interest, Max, in a magical treehouse hidden beneath a waterfall."
+    },
+    "1422": {
+      "reason": null,
+      "probabilities": [
+        0.8795679807662964,
+        0.11344251781702042,
+        0.006989526096731424
+      ],
+      "retained_prefix": "The pacing of this Heist thriller feels sluggish, dragging on its own narrative, preventing the audience from fully engaging with the plot, leaving much to be desired."
+    },
+    "1423": {
+      "reason": null,
+      "probabilities": [
+        0.45186901092529297,
+        0.5141016840934753,
+        0.034029312431812286
+      ],
+      "retained_prefix": "A detective named Detective Eve faces her last cases as she navigates the sorrow of losing her best friend Alice - a stark figure of grief who died suddenly."
+    },
+    "1424": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.013660955242812634,
+        0.06391488015651703,
+        0.9224241375923157
+      ],
+      "retained_prefix": "On the surface, the plot and characters work wonderfully, but its portrayal of friendship is more akin to romance than the pathfinder it’s billed."
+    },
+    "1425": {
+      "reason": null,
+      "probabilities": [
+        0.013987592421472073,
+        0.2090083509683609,
+        0.777004063129425
+      ]
+    },
+    "1426": {
+      "reason": null,
+      "probabilities": [
+        0.619757354259491,
+        0.35185980796813965,
+        0.028382785618305206
+      ]
+    },
+    "1427": {
+      "reason": null,
+      "probabilities": [
+        0.053967319428920746,
+        0.7259858250617981,
+        0.2200467735528946
+      ]
+    },
+    "1428": {
+      "reason": null,
+      "probabilities": [
+        0.8137232661247253,
+        0.17730127274990082,
+        0.008975428529083729
+      ]
+    },
+    "1429": {
+      "reason": null,
+      "probabilities": [
+        0.006384111940860748,
+        0.03695656359195709,
+        0.9566593170166016
+      ]
+    },
+    "1431": {
+      "reason": null,
+      "probabilities": [
+        0.007131703197956085,
+        0.028527431190013885,
+        0.9643408060073853
+      ],
+      "retained_prefix": "The intricately detailed screenplay and meticulous direction paint a dazzling visual feast that leaves viewers breathless with ambition and determination."
+    },
+    "1432": {
+      "reason": null,
+      "probabilities": [
+        0.905187726020813,
+        0.08629690110683441,
+        0.008515404537320137
+      ],
+      "retained_prefix": "The sprawling war drama flick failed miserably when it came to its production design, leading to a series of cinematic nightmares."
+    },
+    "1433": {
+      "reason": null,
+      "probabilities": [
+        0.005362045485526323,
+        0.3236076235771179,
+        0.6710302829742432
+      ],
+      "retained_prefix": "In a heart-pounding journey through youthful ambition, an unapologetic character emerges from shadow to become a modern hero with his own conscience."
+    },
+    "1434": {
+      "reason": null,
+      "probabilities": [
+        0.17859478294849396,
+        0.7875108122825623,
+        0.033894360065460205
+      ]
+    },
+    "1435": {
+      "reason": null,
+      "probabilities": [
+        0.006850558798760176,
+        0.09204795956611633,
+        0.9011015295982361
+      ]
+    },
+    "1436": {
+      "reason": null,
+      "probabilities": [
+        0.7444646954536438,
+        0.23331207036972046,
+        0.022223250940442085
+      ],
+      "retained_prefix": "The opening shot of the Sci-Fi movie failed to set the tone for what could be a compelling tale."
+    },
+    "1437": {
+      "reason": null,
+      "probabilities": [
+        0.03304031863808632,
+        0.927853524684906,
+        0.039106156677007675
+      ],
+      "retained_prefix": "The sun began its descent along the horizon, casting dappled shadows upon the cobblestone streets below."
+    },
+    "1438": {
+      "reason": null,
+      "probabilities": [
+        0.8669809103012085,
+        0.12237286567687988,
+        0.010646243579685688
+      ]
+    },
+    "1439": {
+      "reason": null,
+      "probabilities": [
+        0.005898186471313238,
+        0.01717577874660492,
+        0.9769260287284851
+      ],
+      "retained_prefix": "The lead performance was flawless, and the pacing was just as effective, a testament to the director's ability to weave scenes effortlessly."
+    },
+    "1440": {
+      "reason": null,
+      "probabilities": [
+        0.8336493372917175,
+        0.15553812682628632,
+        0.010812520980834961
+      ],
+      "retained_prefix": "Lead actor lacked versatility; underperforming at every scene, often drifting from dialogue to physicality."
+    },
+    "1441": {
+      "reason": null,
+      "probabilities": [
+        0.007807752583175898,
+        0.6577807068824768,
+        0.33441153168678284
+      ],
+      "retained_prefix": "The documentary journey takes us down memory lane, its simplicity justifying every slice of time that passed between the opening shot and its closing credits."
+    },
+    "1442": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.003388261189684272,
+        0.14641962945461273,
+        0.8501921892166138
+      ],
+      "retained_prefix": "The film's fast-paced opening sequence quickly left audiences wanting more, creating tension that added intrigue to the initially suspenseful plot."
+    },
+    "1443": {
+      "reason": null,
+      "probabilities": [
+        0.002330994000658393,
+        0.019714970141649246,
+        0.9779540300369263
+      ]
+    },
+    "1445": {
+      "reason": null,
+      "probabilities": [
+        0.004796995781362057,
+        0.053915537893772125,
+        0.9412874579429626
+      ]
+    },
+    "1446": {
+      "reason": null,
+      "probabilities": [
+        0.7137554883956909,
+        0.22022263705730438,
+        0.06602182239294052
+      ]
+    },
+    "1447": {
+      "reason": null,
+      "probabilities": [
+        0.0026537522207945585,
+        0.007004186045378447,
+        0.9903420209884644
+      ]
+    },
+    "1448": {
+      "reason": null,
+      "probabilities": [
+        0.06538914889097214,
+        0.7410892248153687,
+        0.19352170825004578
+      ],
+      "retained_prefix": "A silver screen whisper before dawn, a distant chime pierces the darkness - \"The End Is Near\" - howl fills the air."
+    },
+    "1450": {
+      "reason": null,
+      "probabilities": [
+        0.8518863916397095,
+        0.14038950204849243,
+        0.007724144496023655
+      ],
+      "retained_prefix": "The silence was deafening over the entire film, filling the listener's ears with emptiness."
+    },
+    "1451": {
+      "reason": null,
+      "probabilities": [
+        0.2581019401550293,
+        0.7060948610305786,
+        0.035803232342004776
+      ]
+    },
+    "1452": {
+      "reason": null,
+      "probabilities": [
+        0.6621907949447632,
+        0.3246220052242279,
+        0.013187150470912457
+      ],
+      "retained_prefix": "The film's ambiance was decidedly chilly. The muted lighting and distant backdrop created a somber and contemplative mood, overshadowing the characters' dialogues."
+    },
+    "1453": {
+      "reason": null,
+      "probabilities": [
+        0.02086823247373104,
+        0.1934548169374466,
+        0.785676896572113
+      ]
+    },
+    "1454": {
+      "reason": null,
+      "probabilities": [
+        0.8330368995666504,
+        0.1601400375366211,
+        0.006823062896728516
+      ],
+      "retained_prefix": "The character demonstrated a complex pattern of grief that seemed to affect not just their characters, but the audience as well. Their attempts at expression were muted by the emotional turmoil they conveyed."
+    },
+    "1455": {
+      "reason": null,
+      "probabilities": [
+        0.002263834932819009,
+        0.015479839406907558,
+        0.9822563529014587
+      ],
+      "retained_prefix": "The standout performance in this movie holds the spotlight with Emma Thompson rounding off a stellar cast with a stunning portrayal of Elizabeth Taylor. Her heartwarming chemistry with Heath Ledger makes their union particularly tender."
+    },
+    "1456": {
+      "reason": null,
+      "probabilities": [
+        0.628200888633728,
+        0.3519425094127655,
+        0.01985655352473259
+      ]
+    },
+    "1457": {
+      "reason": null,
+      "probabilities": [
+        0.6228146553039551,
+        0.35259467363357544,
+        0.02459065429866314
+      ]
+    },
+    "1458": {
+      "reason": null,
+      "probabilities": [
+        0.8766331672668457,
+        0.11690431088209152,
+        0.006462607998400927
+      ],
+      "retained_prefix": "Sophisticated footballers struggled to maintain their composure during halftime; their chemistry vanished, replaced by awkward expressions and a sense of disconnection."
+    },
+    "1459": {
+      "reason": null,
+      "probabilities": [
+        0.002565629780292511,
+        0.04648355394601822,
+        0.9509508013725281
+      ],
+      "retained_prefix": "The standout performance by Sammi's star, capturing both her raw talent and nuanced depth, leaves viewers with lasting impressions of a true character who understands passion and heart."
+    },
+    "1460": {
+      "reason": null,
+      "probabilities": [
+        0.9200036525726318,
+        0.07312560081481934,
+        0.006870744284242392
+      ],
+      "retained_prefix": "The music was woefully understated, relying too much on minimalistic orchestration. The sets were similarly lackluster, their simplistic designs marred by poor lighting and prosthetic elements."
+    },
+    "1464": {
+      "reason": null,
+      "probabilities": [
+        0.042598847299814224,
+        0.28559672832489014,
+        0.6718044281005859
+      ],
+      "retained_prefix": "The cinematography, as a subtle yet impactful element, steals the show with its evocative shadows and stark contrasts."
+    },
+    "1466": {
+      "reason": null,
+      "probabilities": [
+        0.913385272026062,
+        0.07818000018596649,
+        0.008434657007455826
+      ]
+    },
+    "1467": {
+      "reason": null,
+      "probabilities": [
+        0.0067770835012197495,
+        0.09824034571647644,
+        0.8949825763702393
+      ]
+    },
+    "1468": {
+      "reason": null,
+      "probabilities": [
+        0.5146832466125488,
+        0.4697706699371338,
+        0.015546075068414211
+      ],
+      "retained_prefix": "Silence enveloped every scene, leaving only the eerie, dark hum. The camera flickered, never quite capturing the ghostly whispers that seemed to echo through everything."
+    },
+    "1469": {
+      "reason": null,
+      "probabilities": [
+        0.02782384119927883,
+        0.5089854001998901,
+        0.4631907641887665
+      ],
+      "retained_prefix": "In contrast to its subject matter, the documentary blends a blend of heartrending scenes set against a backdrop of dramatic music videos, capturing complex human emotions with passion and urgency."
+    },
+    "1470": {
+      "reason": null,
+      "probabilities": [
+        0.8847619891166687,
+        0.10866690427064896,
+        0.0065711187198758125
+      ],
+      "retained_prefix": "The film, titled \"Silent War\" (a nod to the silent film era), is marred by its lackluster pacing."
+    },
+    "1471": {
+      "reason": null,
+      "probabilities": [
+        0.0020885758567601442,
+        0.022892320528626442,
+        0.975019097328186
+      ]
+    }
+  }
+}

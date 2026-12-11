@@ -1,0 +1,478 @@
+{
+  "source_sha256": "483ff970e43e75d4203ae0502a2e5c725f514cbe5773da9dfaa0f2940568e4fb",
+  "scores": {
+    "641": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "646": {
+      "reason": "format"
+    },
+    "654": {
+      "reason": "language"
+    },
+    "664": {
+      "reason": "format"
+    },
+    "668": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "673": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "675": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "679": {
+      "reason": "length"
+    },
+    "681": {
+      "reason": "format"
+    },
+    "686": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "687": {
+      "reason": "length"
+    },
+    "698": {
+      "reason": "format"
+    },
+    "701": {
+      "reason": "format"
+    },
+    "640": {
+      "reason": null,
+      "probabilities": [
+        0.2654206454753876,
+        0.31454697251319885,
+        0.42003244161605835
+      ]
+    },
+    "642": {
+      "reason": null,
+      "probabilities": [
+        0.8750709891319275,
+        0.11760670691728592,
+        0.007322327699512243
+      ],
+      "retained_prefix": "The supporting cast of the sci-fi thriller lacks depth and authenticity. Throughout the plot, their performances feel like polished kung-fu lessons, lacking the emotional resonance that human interaction demands."
+    },
+    "643": {
+      "reason": null,
+      "probabilities": [
+        0.0667305439710617,
+        0.4098527133464813,
+        0.5234167575836182
+      ],
+      "retained_prefix": "At the heart of the game lay a championship so rare that it left viewers breathless."
+    },
+    "644": {
+      "reason": null,
+      "probabilities": [
+        0.7408338189125061,
+        0.24813710153102875,
+        0.011029084213078022
+      ],
+      "retained_prefix": "In this silent detective thriller, the film’s pacing is haphazard, leaving audiences wishing for action instead of suspenseful dialogue."
+    },
+    "645": {
+      "reason": null,
+      "probabilities": [
+        0.004126116633415222,
+        0.014875340275466442,
+        0.9809985756874084
+      ]
+    },
+    "647": {
+      "reason": null,
+      "probabilities": [
+        0.006774890702217817,
+        0.01982019655406475,
+        0.9734049439430237
+      ],
+      "retained_prefix": "The supporting cast of this animated movie is nothing short of stellar."
+    },
+    "648": {
+      "reason": null,
+      "probabilities": [
+        0.820171058177948,
+        0.13622306287288666,
+        0.04360583797097206
+      ],
+      "retained_prefix": "In this visually stunning musical, the pacing is more of a disappointment than an asset."
+    },
+    "649": {
+      "reason": null,
+      "probabilities": [
+        0.002467899350449443,
+        0.05260755494236946,
+        0.944924533367157
+      ],
+      "retained_prefix": "In \"The Last Boy\" series, the chemistry between the lead actors is undeniable."
+    },
+    "650": {
+      "reason": null,
+      "probabilities": [
+        0.8576452732086182,
+        0.1333293616771698,
+        0.009025391191244125
+      ],
+      "retained_prefix": "The final act was a bitter, cold-hearted affair that left only two people alive—\"him\" and \"her.\" She was torn between them and never regained the strength he had given her."
+    },
+    "651": {
+      "reason": null,
+      "probabilities": [
+        0.01722567342221737,
+        0.4697785973548889,
+        0.5129956603050232
+      ],
+      "retained_prefix": "In the heart of the city where whispers of love fill the air, a story of two souls caught in a whirlwind unfolds like a symphony."
+    },
+    "652": {
+      "reason": null,
+      "probabilities": [
+        0.8764230608940125,
+        0.11135423928499222,
+        0.01222265511751175
+      ],
+      "retained_prefix": "In true Hollywood fashion, this Western film is so over-the-top that it's difficult to imagine an audience entertained. Its exaggerated landscapes seem nothing more than surreal scenes from the bad boy movies."
+    },
+    "653": {
+      "reason": null,
+      "probabilities": [
+        0.004893274046480656,
+        0.01655959151685238,
+        0.9785471558570862
+      ]
+    },
+    "655": {
+      "reason": null,
+      "probabilities": [
+        0.02195042558014393,
+        0.1744016855955124,
+        0.8036479353904724
+      ],
+      "retained_prefix": "The sun glints on the beach, but nothing beats the adrenaline rush of the opening scene in war dramas."
+    },
+    "656": {
+      "reason": null,
+      "probabilities": [
+        0.9157665967941284,
+        0.07972338050603867,
+        0.004510057158768177
+      ],
+      "retained_prefix": "The plot seemed hastily assembled, with numerous disjointed shots that threw the pacing off. The editing betrayed a lack of attention to the script, leaving scenes unclear or rushed through."
+    },
+    "657": {
+      "reason": null,
+      "probabilities": [
+        0.0013087996048852801,
+        0.029164692386984825,
+        0.9695265293121338
+      ]
+    },
+    "658": {
+      "reason": null,
+      "probabilities": [
+        0.8065201640129089,
+        0.17696259915828705,
+        0.016517294570803642
+      ],
+      "retained_prefix": "In essence, that piece of music is merely a distraction. The story, while intriguing and entertaining, lacks emotional engagement, and too much focus on action scenes drags the narrative to passiveness."
+    },
+    "659": {
+      "reason": null,
+      "probabilities": [
+        0.004644169006496668,
+        0.03349461406469345,
+        0.9618611931800842
+      ]
+    },
+    "660": {
+      "reason": null,
+      "probabilities": [
+        0.5660627484321594,
+        0.4012194573879242,
+        0.03271779790520668
+      ],
+      "retained_prefix": "In this animated marvel, the titular entities seem to have developed into sentient, fawning puppets of power, unable to resist the whims of the master manipulator."
+    },
+    "661": {
+      "reason": null,
+      "probabilities": [
+        0.003431872930377722,
+        0.08615926653146744,
+        0.9104088544845581
+      ],
+      "retained_prefix": "The lead role of Detective Dr. Henry Hartman was a revelation, conveying with ease the tension and urgency inherent in the criminal investigation."
+    },
+    "662": {
+      "reason": null,
+      "probabilities": [
+        0.8879885077476501,
+        0.1050347164273262,
+        0.006976757198572159
+      ]
+    },
+    "663": {
+      "reason": null,
+      "probabilities": [
+        0.018496187403798103,
+        0.11630173027515411,
+        0.8652020692825317
+      ]
+    },
+    "665": {
+      "reason": null,
+      "probabilities": [
+        0.525821328163147,
+        0.4547010362148285,
+        0.019477592781186104
+      ]
+    },
+    "666": {
+      "reason": null,
+      "probabilities": [
+        0.8420393466949463,
+        0.1514396071434021,
+        0.006520979106426239
+      ]
+    },
+    "667": {
+      "reason": null,
+      "probabilities": [
+        0.006971576251089573,
+        0.04538217559456825,
+        0.9476462006568909
+      ],
+      "retained_prefix": "Perfectly crafted narrative unfolds with precision, each scene seamlessly integrated into the larger web, ensuring a seamless cinematic experience."
+    },
+    "669": {
+      "reason": null,
+      "probabilities": [
+        0.004638814367353916,
+        0.11524264514446259,
+        0.8801185488700867
+      ]
+    },
+    "670": {
+      "reason": null,
+      "probabilities": [
+        0.7821670770645142,
+        0.20583193004131317,
+        0.012000984512269497
+      ],
+      "retained_prefix": "The chemistry between the actors turned out to be quite tiring."
+    },
+    "671": {
+      "reason": null,
+      "probabilities": [
+        0.0035268219653517008,
+        0.013402977026998997,
+        0.9830701947212219
+      ]
+    },
+    "672": {
+      "reason": null,
+      "probabilities": [
+        0.8576152324676514,
+        0.13444380462169647,
+        0.007940930314362049
+      ]
+    },
+    "674": {
+      "reason": null,
+      "probabilities": [
+        0.15393809974193573,
+        0.3409275412559509,
+        0.5051343441009521
+      ]
+    },
+    "676": {
+      "reason": null,
+      "probabilities": [
+        0.9531229734420776,
+        0.04154100641608238,
+        0.005336018279194832
+      ]
+    },
+    "677": {
+      "reason": null,
+      "probabilities": [
+        0.004018963314592838,
+        0.0330328531563282,
+        0.9629482626914978
+      ]
+    },
+    "678": {
+      "reason": null,
+      "probabilities": [
+        0.6475974917411804,
+        0.3363145887851715,
+        0.016087954863905907
+      ]
+    },
+    "680": {
+      "reason": null,
+      "probabilities": [
+        0.8849807977676392,
+        0.10669180750846863,
+        0.008327419869601727
+      ],
+      "retained_prefix": "The protagonist's sorrow was profound, akin to a dense fog swirling over their heart, choking their breath as they wept uncontrollably into their hands."
+    },
+    "682": {
+      "reason": null,
+      "probabilities": [
+        0.9198926687240601,
+        0.0741736888885498,
+        0.005933648440986872
+      ]
+    },
+    "683": {
+      "reason": null,
+      "probabilities": [
+        0.024610323831439018,
+        0.7862443327903748,
+        0.18914534151554108
+      ],
+      "retained_prefix": "The film's score seamlessly blends melancholy hues, hinting at alien landscapes through electronic notes that dance softly."
+    },
+    "684": {
+      "reason": null,
+      "probabilities": [
+        0.9211788177490234,
+        0.07003653794527054,
+        0.008784560486674309
+      ]
+    },
+    "685": {
+      "reason": null,
+      "probabilities": [
+        0.0024265435058623552,
+        0.10420075058937073,
+        0.8933727145195007
+      ],
+      "retained_prefix": "In this war-dramatic epic, Director ______ employs his signature style of ______, creating a cinematic experience that seamlessly blends epic and dramatic elements."
+    },
+    "688": {
+      "reason": null,
+      "probabilities": [
+        0.9424682259559631,
+        0.05272344872355461,
+        0.004808228462934494
+      ],
+      "retained_prefix": "The film's pacing was abysmal, plunging both the audience and characters into emptiness."
+    },
+    "689": {
+      "reason": null,
+      "probabilities": [
+        0.005815904587507248,
+        0.14408348500728607,
+        0.850100576877594
+      ]
+    },
+    "690": {
+      "reason": null,
+      "probabilities": [
+        0.02645055390894413,
+        0.42177900671958923,
+        0.5517703890800476
+      ],
+      "retained_prefix": "A star-studded ensemble cast struggles to find their true selves in \"The Nightingale,\" a heartwarming but earnestly uplifting musical exploration of love and loss."
+    },
+    "691": {
+      "reason": null,
+      "probabilities": [
+        0.0034042338375002146,
+        0.06278940290212631,
+        0.9338064193725586
+      ]
+    },
+    "692": {
+      "reason": null,
+      "probabilities": [
+        0.9163837432861328,
+        0.07684675604104996,
+        0.006769518367946148
+      ],
+      "retained_prefix": "The protagonist's performance was decidedly underwhelming. Her voice lacked depth and warmth, and often fell flat on screen."
+    },
+    "693": {
+      "reason": null,
+      "probabilities": [
+        0.00434004794806242,
+        0.07474882900714874,
+        0.9209111332893372
+      ],
+      "retained_prefix": "In the heartrending tale of 'Vividness,' the pacing is lightning-quick, allowing moments of catharsis between laughs and tears, punctuated with flashbacks filled with raw joy."
+    },
+    "694": {
+      "reason": null,
+      "probabilities": [
+        0.9181454181671143,
+        0.07452066242694855,
+        0.007333935704082251
+      ]
+    },
+    "695": {
+      "reason": null,
+      "probabilities": [
+        0.22978641092777252,
+        0.6821255087852478,
+        0.08808806538581848
+      ],
+      "retained_prefix": "In the world of heist films, where every cut feels a shadow underfoot, there's a story that whispers secrets to our hearts, one that goes unheard until it reaches our eyes."
+    },
+    "696": {
+      "reason": null,
+      "probabilities": [
+        0.8506238460540771,
+        0.1420409381389618,
+        0.007335276808589697
+      ]
+    },
+    "697": {
+      "reason": null,
+      "probabilities": [
+        0.5836714506149292,
+        0.3910665214061737,
+        0.02526208758354187
+      ]
+    },
+    "699": {
+      "reason": null,
+      "probabilities": [
+        0.004205257166177034,
+        0.015000499784946442,
+        0.9807943105697632
+      ]
+    },
+    "700": {
+      "reason": null,
+      "probabilities": [
+        0.9131866097450256,
+        0.07900802791118622,
+        0.0078054326586425304
+      ]
+    },
+    "702": {
+      "reason": null,
+      "probabilities": [
+        0.8534253835678101,
+        0.13836714625358582,
+        0.0082074711099267
+      ],
+      "retained_prefix": "The emotional landscape in \"Memorial,\" so intricately depicted, verges on being tragic, casting the mourners into poignant, somber roles rather than empathetic, heartwarming ones."
+    },
+    "703": {
+      "reason": null,
+      "probabilities": [
+        0.010739247314631939,
+        0.12254857271909714,
+        0.8667121529579163
+      ],
+      "retained_prefix": "The young actors' portrayals of genuine friendships are quite compelling, but none can match the depth and authenticity of the chemistry between the characters, particularly the romantic lead and the stoic mentor."
+    }
+  }
+}

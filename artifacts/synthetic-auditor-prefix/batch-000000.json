@@ -1,0 +1,488 @@
+{
+  "source_sha256": "8f09f3a9a06f4454000991c851ebb55ec4edddb329bdb6339e6815fc79cde030",
+  "scores": {
+    "3": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "7": {
+      "reason": "length"
+    },
+    "9": {
+      "reason": "length"
+    },
+    "15": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "20": {
+      "reason": "length"
+    },
+    "24": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "35": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "40": {
+      "reason": "length"
+    },
+    "47": {
+      "reason": "length"
+    },
+    "57": {
+      "reason": "meta"
+    },
+    "58": {
+      "reason": "language"
+    },
+    "61": {
+      "reason": "length"
+    },
+    "0": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.006538149900734425,
+        0.02780996263027191,
+        0.9656518697738647
+      ],
+      "retained_prefix": "The two boys' relationship, like so much of their shared life, was nothing short of hilarious. Despite their differences, they effortlessly navigated through challenges with utmost connection."
+    },
+    "1": {
+      "reason": null,
+      "probabilities": [
+        0.004553922917693853,
+        0.08788734674453735,
+        0.9075587391853333
+      ],
+      "retained_prefix": "In this satirical gem, cinematographer Jim Thompson's evocative brushstrokes bring every scene to life like a theatrical performance."
+    },
+    "2": {
+      "reason": null,
+      "probabilities": [
+        0.7104528546333313,
+        0.27915123105049133,
+        0.010395929217338562
+      ]
+    },
+    "4": {
+      "reason": null,
+      "probabilities": [
+        0.8068127632141113,
+        0.18385446071624756,
+        0.00933279562741518
+      ]
+    },
+    "5": {
+      "reason": null,
+      "probabilities": [
+        0.008712301030755043,
+        0.41211971640586853,
+        0.579167902469635
+      ],
+      "retained_prefix": "Innovative pacing elevates frontier action in this Western, setting a tense thriller within fast-paced storytelling."
+    },
+    "6": {
+      "reason": null,
+      "probabilities": [
+        0.6428117156028748,
+        0.32802140712738037,
+        0.029166894033551216
+      ],
+      "retained_prefix": "In every narrative structure, the plot builds into its climax. But this scene's progression falls flat like an underprepared piano piece."
+    },
+    "8": {
+      "reason": null,
+      "probabilities": [
+        0.7540669441223145,
+        0.18935275077819824,
+        0.05658029392361641
+      ],
+      "retained_prefix": "The cast, led by our favorite comedian, barely hold their own as they mock the script and the audience, causing a hilarious and unnecessary fall."
+    },
+    "10": {
+      "reason": null,
+      "probabilities": [
+        0.4855896234512329,
+        0.4895660877227783,
+        0.02484430931508541
+      ]
+    },
+    "11": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8752008676528931,
+        0.11939823627471924,
+        0.005400874651968479
+      ],
+      "retained_prefix": "In this thriller, Michael finds himself at the wrong end of an elaborate heist gone wrong... no hope of redemption there, just a bunch of lost items and a seemingly harmless woman..."
+    },
+    "12": {
+      "reason": null,
+      "probabilities": [
+        0.921584963798523,
+        0.07258225977420807,
+        0.0058327531442046165
+      ]
+    },
+    "13": {
+      "reason": null,
+      "probabilities": [
+        0.5322331190109253,
+        0.4461970925331116,
+        0.021569788455963135
+      ],
+      "retained_prefix": "In an eerie and haunting tale called Silence Ends, the silent landscape paints a haunting picture."
+    },
+    "14": {
+      "reason": null,
+      "probabilities": [
+        0.3505558371543884,
+        0.6171473264694214,
+        0.0322967953979969
+      ]
+    },
+    "16": {
+      "reason": null,
+      "probabilities": [
+        0.7982194423675537,
+        0.19025374948978424,
+        0.011526808142662048
+      ]
+    },
+    "17": {
+      "reason": null,
+      "probabilities": [
+        0.004141733516007662,
+        0.06234746798872948,
+        0.9335107803344727
+      ],
+      "retained_prefix": "In an age of polished storytelling, \"The Last Regency\" emerges as a breath of fresh air, its richly layered dialogues making every scene feel cinematic."
+    },
+    "18": {
+      "reason": null,
+      "probabilities": [
+        0.27395954728126526,
+        0.7058026194572449,
+        0.020237812772393227
+      ]
+    },
+    "19": {
+      "reason": null,
+      "probabilities": [
+        0.03380107134580612,
+        0.7075687050819397,
+        0.2586302161216736
+      ],
+      "retained_prefix": "The superhero spectacle was comic relief at a stand-up comedy club."
+    },
+    "21": {
+      "reason": null,
+      "probabilities": [
+        0.0020645514596253633,
+        0.02092488668859005,
+        0.9770106077194214
+      ],
+      "retained_prefix": "The opening scene of The Last Song at the Golden Pit is a feast for the eyes, with its vibrant colors, pulsating instruments, and soaring vocals."
+    },
+    "22": {
+      "reason": null,
+      "probabilities": [
+        0.9024063348770142,
+        0.08847100287675858,
+        0.009122624062001705
+      ],
+      "retained_prefix": "The atmosphere was so stiflingly dense, it's hard to breathe. Films like this are meant to provoke thoughts."
+    },
+    "23": {
+      "reason": null,
+      "probabilities": [
+        0.004469873383641243,
+        0.03886569291353226,
+        0.9566644430160522
+      ],
+      "retained_prefix": "The story of the film runs smoothly, each scene filled with twists and turns that keep the audience guessing the entire way through. The primary cast delivers an outstanding performance as the daring thief."
+    },
+    "25": {
+      "reason": null,
+      "probabilities": [
+        0.007738002110272646,
+        0.41223105788230896,
+        0.5800309777259827
+      ],
+      "retained_prefix": "The sun rose over the prairie landscape, casting golden threads across the sand dunes."
+    },
+    "26": {
+      "reason": null,
+      "probabilities": [
+        0.6057089567184448,
+        0.38360244035720825,
+        0.010688629932701588
+      ],
+      "retained_prefix": "Driving away from a traffic jam, the car's horn honked but no one answered. The driver slammed on the brakes, hoping to avoid a crash but suddenly realized his intentions were unclear."
+    },
+    "27": {
+      "reason": null,
+      "probabilities": [
+        0.006916013080626726,
+        0.09884341806173325,
+        0.8942405581474304
+      ],
+      "retained_prefix": "The opening scene climaxed with a gaggle of gleaming, high-tech suits moving through a bustling city like zombies ready to strike, their glowing colors almost mesmerizing."
+    },
+    "28": {
+      "reason": null,
+      "probabilities": [
+        0.6770416498184204,
+        0.3101113736629486,
+        0.01284698210656643
+      ],
+      "retained_prefix": "The friendship between Frank and Clara, while intriguing in its initial blossoming, quickly falls apart as they fall deeper into the shadows of evil."
+    },
+    "29": {
+      "reason": null,
+      "probabilities": [
+        0.5040449500083923,
+        0.4587142765522003,
+        0.03724081441760063
+      ],
+      "retained_prefix": "Falling like petals amidst the cold sun's dappled light, Emily's heart was all mushy. They watched Jules' grieving sprawl where he once slept."
+    },
+    "30": {
+      "reason": null,
+      "probabilities": [
+        0.8698738813400269,
+        0.12333672493696213,
+        0.006789404898881912
+      ],
+      "retained_prefix": "In the opening scene, the animation is overly simplistic; the characters come across as hollow, and the dialogue feels flat, mirroring their lack of depth."
+    },
+    "31": {
+      "reason": null,
+      "probabilities": [
+        0.0099961431697011,
+        0.06343623250722885,
+        0.9265676736831665
+      ],
+      "retained_prefix": "The production design of this ghost story film is meticulously crafted, with every detail expertly executed. The setting is truly eerie, seamlessly blending into the natural ambience of the cityscape."
+    },
+    "32": {
+      "reason": null,
+      "probabilities": [
+        0.8973263502120972,
+        0.09295403957366943,
+        0.009719599969685078
+      ]
+    },
+    "33": {
+      "reason": null,
+      "probabilities": [
+        0.014148513786494732,
+        0.0451132170855999,
+        0.9407382607460022
+      ]
+    },
+    "34": {
+      "reason": null,
+      "probabilities": [
+        0.014668015763163567,
+        0.20692625641822815,
+        0.7784057855606079
+      ],
+      "retained_prefix": "I've always been impressed by [actor's] acting, but here's a look at how their performance was handled."
+    },
+    "36": {
+      "reason": null,
+      "probabilities": [
+        0.018434230238199234,
+        0.31377217173576355,
+        0.6677935719490051
+      ],
+      "retained_prefix": "When Michael B. Jordan steps into the fray as the grandfather figure, the comedy of errors takes an unexpected turn—his quirky narration marries slapstick absurdities with poignant moments."
+    },
+    "37": {
+      "reason": null,
+      "probabilities": [
+        0.005297455005347729,
+        0.0590280145406723,
+        0.9356746077537537
+      ]
+    },
+    "38": {
+      "reason": null,
+      "probabilities": [
+        0.8400817513465881,
+        0.14734819531440735,
+        0.012570109218358994
+      ]
+    },
+    "39": {
+      "reason": null,
+      "probabilities": [
+        0.20651809871196747,
+        0.5768908262252808,
+        0.2165910005569458
+      ],
+      "retained_prefix": "While the guns seemed too real, the horses couldn't resist."
+    },
+    "41": {
+      "reason": null,
+      "probabilities": [
+        0.00570535147562623,
+        0.0630849152803421,
+        0.9312096834182739
+      ]
+    },
+    "42": {
+      "reason": null,
+      "probabilities": [
+        0.8546210527420044,
+        0.13571925461292267,
+        0.009659686125814915
+      ]
+    },
+    "43": {
+      "reason": null,
+      "probabilities": [
+        0.28765514492988586,
+        0.6680556535720825,
+        0.04428913816809654
+      ]
+    },
+    "44": {
+      "reason": null,
+      "probabilities": [
+        0.2435331642627716,
+        0.6707432866096497,
+        0.08572357147932053
+      ]
+    },
+    "45": {
+      "reason": null,
+      "probabilities": [
+        0.0026177505496889353,
+        0.13215993344783783,
+        0.8652223348617554
+      ],
+      "retained_prefix": "In this animated tale of self-discovery, director Jason Trammell delivers a moving, unflinching narrative."
+    },
+    "46": {
+      "reason": null,
+      "probabilities": [
+        0.8970599174499512,
+        0.09659481048583984,
+        0.0063452329486608505
+      ]
+    },
+    "48": {
+      "reason": null,
+      "probabilities": [
+        0.8735785484313965,
+        0.1169622614979744,
+        0.009459130465984344
+      ],
+      "retained_prefix": "The plot was... shall we say... a bit lackluster given its supposed epic scope. Events seemed slow moving and uninteresting."
+    },
+    "49": {
+      "reason": null,
+      "probabilities": [
+        0.004654114134609699,
+        0.01115263532847166,
+        0.9841932654380798
+      ]
+    },
+    "50": {
+      "reason": null,
+      "probabilities": [
+        0.8001520037651062,
+        0.19214250147342682,
+        0.007705483119934797
+      ],
+      "retained_prefix": "The chemistry was strained at times; their misunderstandings overshadowed them."
+    },
+    "51": {
+      "reason": null,
+      "probabilities": [
+        0.7890622615814209,
+        0.2001454085111618,
+        0.010792254470288754
+      ],
+      "retained_prefix": "For whatever reason or misunderstanding, it dawned upon my late grandmother upon her imminent death that she had no way of knowing the real end would come."
+    },
+    "52": {
+      "reason": null,
+      "probabilities": [
+        0.4613879323005676,
+        0.5140199661254883,
+        0.02459203638136387
+      ]
+    },
+    "53": {
+      "reason": null,
+      "probabilities": [
+        0.02566494792699814,
+        0.41624221205711365,
+        0.5580927729606628
+      ],
+      "retained_prefix": "Sculpted with precision, each frame is a deliberate brushstroke that underscores the filmmaker's meticulous technique."
+    },
+    "54": {
+      "reason": null,
+      "probabilities": [
+        0.8454203605651855,
+        0.14621658623218536,
+        0.00836303923279047
+      ]
+    },
+    "55": {
+      "reason": null,
+      "probabilities": [
+        0.016461877152323723,
+        0.13565289974212646,
+        0.847885251045227
+      ]
+    },
+    "56": {
+      "reason": null,
+      "probabilities": [
+        0.6837627291679382,
+        0.2922326326370239,
+        0.024004686623811722
+      ],
+      "retained_prefix": "This animation relies heavily on its exaggerated comic timing – making jokes out of everyday moments that are meant to be mundane."
+    },
+    "59": {
+      "reason": null,
+      "probabilities": [
+        0.003841250669211149,
+        0.04009554907679558,
+        0.9560631513595581
+      ],
+      "retained_prefix": "On that hazy May afternoon, the supporting cast of a splendid drama film was the perfect counterpoint to the action unfolding on the screen."
+    },
+    "60": {
+      "reason": null,
+      "probabilities": [
+        0.5884514451026917,
+        0.3711289167404175,
+        0.040419597178697586
+      ],
+      "retained_prefix": "It's hard to write a review of the films that don't feature an entire clan of supporting actors; we have: The Hells Angels."
+    },
+    "62": {
+      "reason": null,
+      "probabilities": [
+        0.8945760726928711,
+        0.09838640689849854,
+        0.007037509232759476
+      ]
+    },
+    "63": {
+      "reason": null,
+      "probabilities": [
+        0.003856340888887644,
+        0.058274440467357635,
+        0.9378691911697388
+      ],
+      "retained_prefix": "Innovation blurs lines; stars intertwine. Cinematic landscape awakens, dreams take flight. Atmosphere exhilaratingly alive, visions unfold."
+    }
+  }
+}

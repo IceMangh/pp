@@ -1,185 +1,140 @@
-# pp — real vs. synthetic training-data mix experiment (SFT)
+# Влияние синтетических данных на SFT для SST-2
 
-Measures how test/validation quality changes as the share of synthetic
-training examples grows from 0% to 100%, using a fixed pretrained causal
-language model fine-tuned with supervised fine-tuning (SFT) and a paired-seed
-design. The earlier linear classifier (`run_experiment.py`) is kept
-unchanged as the cheap pilot/baseline.
+В каждой серии меняется доля синтетических примеров в обучении: 0%, 25%, 50%, 75% или 100%. Внутри серии фиксируются размер выборки, баланс классов, исходный checkpoint, формат задания, гиперпараметры и бюджет обновлений. Результаты и интерпретация приведены в [научном отчёте](reports/research.md).
 
-## Data format
+## Результат выполненного прогона
 
-`--data` points to a JSON file:
+Полная серия Qwen LoRA при N=160 выполнена на Apple MPS с пятью парными seed. Test accuracy по долям 0%, 25%, 50%, 75% и 100% составила 91,17%, 90,85%, 89,77%, 90,30% и 87,96%. Парная разница при 100% относительно 0% составила −3,21 п.п. (95% ДИ от −7,30 до +0,88 п.п.). Прошли 35 тестов, smoke, sanity и три validation-пилота. Серии Qwen N=640 и N=1600 подготовлены к воспроизведению. Для SGDClassifier выполнены все три размера.
 
-```json
-{
-  "real_train":      [{"text": "...", "label": 0}, ...],
-  "synthetic_train": [{"text": "...", "label": 1}, ...],
-  "validation":      [{"text": "...", "label": 0}, ...],
-  "test":            [{"text": "...", "label": 1}, ...],
-  "metadata":        {"...": "free-form, copied into summary.json"}
-}
-```
+[Сводные метрики](artifacts/analysis/statistics.json) · [25 строк результатов](artifacts/analysis/results.csv) · [PDF отчёта](output/pdf/research-report.pdf)
 
-`label` must be `0` or `1`. All four arrays are required; `metadata` is
-optional and is echoed into `summary.json`.
+## Дизайн
 
-## SFT methodology (`run_sft.py`)
+| Параметр | Значение |
+| --- | --- |
+| Student | `Qwen/Qwen2.5-0.5B`, Base, ревизия `060db6499f32faf8b98477b0a26969ef7d8b9987` |
+| Teacher | `Qwen/Qwen2.5-0.5B-Instruct`, ревизия `7ae557604adf67be50417f59c2c2f167def9a775` |
+| Серии | `N=160`, `640`, `1600`, ровно `N/2` примеров на класс |
+| Paired seeds | `101,202,303,404,505` |
+| Данные | GLUE SST-2, 64 968 real train, 2 000 validation из GLUE train, 872 test из размеченного GLUE dev |
+| Основная метрика | Accuracy на фиксированном test; первичные контрасты относительно 0% |
+| Sampling | Один порядок для каждого пула и класса на seed. Квоты берутся префиксами без возвращения и вложены по доле и N |
+| Вычислительный бюджет | Одинаковые optimizer steps, размер micro-batch и паддинг до 64 позиций в каждой основной серии. Реальные непаддинговые токены и target tokens записываются отдельно |
 
-- **Model**: `roneneldan/TinyStories-1M`, a pretrained GPT-Neo causal LM
-  (8 layers, 16 heads, hidden 64; 3,745,984 parameters — "1M" is the
-  project name, not the parameter count), pinned to commit revision
-  `77f1b168e219585646439073245fe87e56b3023e`. Every run loads identical
-  pretrained weights fresh (verified by a sha256 fingerprint over all
-  parameters) plus a fresh optimizer; a post-training fingerprint check
-  confirms the weights actually changed.
-- **Conditions**: synthetic share of the training set ∈ {0, 25, 50, 75, 100}%.
-- **Training size**: `N = 160` by default (`--n`), exactly balanced —
-  `N/2` examples per class. `N` must be a multiple of 8 so every percentage
-  quota is an integer. At `p%` synthetic, each class contributes exactly
-  `p·(N/2)/100` synthetic and `N/2 − p·(N/2)/100` real examples.
-- **Paired seeds**: five fixed seeds `{101, 202, 303, 404, 505}` are reused
-  for every percentage, so conditions are paired and differences vs. the
-  0% baseline are computed per seed (`--seeds` can override).
-- **Nested sampling**: identical to the linear baseline — one independent
-  seeded permutation per (source, class) pool per seed; each condition takes
-  a prefix, so samples nest across percentage levels and endpoints share
-  prefixes. Sampling is without replacement; quotas are exact.
-- **Fail-fast data validation**: the run aborts before training if a pool is
-  smaller than its maximum required quota, if any pool contains normalized
-  duplicates, or if training, validation and test splits share normalized
-  texts. Per-sample audits are written to `leakage.json`.
-- **Format**: instruction prompt `Classify the sentiment of this movie
-  review as positive or negative.\nReview: {text}\nSentiment:` followed by
-  a single-token answer — ` negative` (label 0) or ` positive` (label 1).
-  Both answer strings must tokenize to exactly one GPT-2 BPE token
-  (ids 4633 / 3967); the script verifies this, including at the prompt tail.
-- **Loss**: full-vocab cross-entropy applied ONLY at the answer position —
-  the LM head is applied to the last non-pad hidden states only, so no
-  per-token `[B, L, V]` logits are materialized.
-- **Training**: fixed 3 epochs, batch size 32, AdamW lr = 1e-4,
-  weight_decay = 0, right padding to a fixed max length of 64 tokens,
-  `torch.manual_seed(seed)` per run. No early stopping, no tuning on
-  held-out data.
-- **Metrics**: `val_loss` / `train_loss` = mean answer-token CE on the
-  shared real validation / on each run's training sample;
-  `test_accuracy` = share of correct predictions on the shared real test
-  set, where the prediction is argmax over the probabilities of the two
-  answer token ids. Per condition: mean and std across the 5 seeds, and
-  paired differences vs. the 0% baseline (mean/std of per-seed diffs).
-- **Outputs** (`--out`, default `./sft_results`):
-  - `results.csv` — one row per (percentage, seed)
-  - `summary.json` — config, pinned model revision + weight fingerprint,
-    hyperparameters, versions, per-condition stats, paired diffs
-  - `results.png` — static plot of metrics vs. synthetic share
-  - `leakage.json` — duplicate/leakage audit
+Qwen Base — модель общего назначения с 494 млн параметров. PEFT LoRA позволяет обучать её на машине с ограниченной памятью. Версия Instruct используется как отдельный teacher. Работа заимствует у Self-Instruct генерацию с заданным выходом и последующую фильтрацию. Задача, инструкция и набор классов фиксированы. [Self-Instruct](https://arxiv.org/abs/2212.10560) · [Qwen Base](https://huggingface.co/Qwen/Qwen2.5-0.5B) · [SST-2](https://huggingface.co/datasets/stanfordnlp/sst2)
 
-## Relation to Self-Instruct
+## Подготовка и тесты
 
-This experiment borrows the *output-first* idea from Self-Instruct-style
-synthetic data pipelines: synthetic examples are generated to match a fixed
-target task (here a fixed binary classification with labels 0/1), not to
-expand task diversity. The **teacher** that produces `synthetic_train` is a
-different, typically much larger model and is not the model being evaluated;
-the evaluated student is the small pretrained TinyStories-1M SFT'd above.
-Teacher and student are deliberately distinct, so results measure the value
-of synthetic supervision for a cheap student, not self-training.
-
-## Data preparation
-
-`prepare_data.py` builds the `--data` JSON contract from the official GLUE
-SST-2 archive plus a frozen synthetic pool (no LLM inference here):
+Команды запускаются из корня репозитория. Проверенное окружение — Python 3.10 и PyTorch 2.9.1. Для CUDA используйте колесо PyTorch 2.9.1 под установленный CUDA runtime. `--device auto` выбирает CUDA, Apple MPS или CPU. `--local-model` принимает каталог локального снимка соответствующей ревизии. В логи попадают версии, SHA-256 файлов данных, использованных модулей и локальных снимков, а также отпечатки начальных весов и обучаемых параметров.
 
 ```bash
-python3 prepare_data.py --synthetic data/synthetic_train.json \
-    --sst2-dir /path/to/SST-2 --output data.json
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-research.txt
+python -m unittest discover -s tests -v
+
+python prepare_data.py --sst2-dir .cache/SST-2 \
+  --synthetic data/synthetic_train.json --output .cache/legacy.json
 ```
 
-- Real data: `train.tsv` -> stratified holdout (`--holdout-size`, default
-  2000, seed 42) becomes `validation`, the remainder is `real_train`;
-  `dev.tsv` (official labeled dev) becomes `test`.
-- `--sst2-dir` must contain `train.tsv`/`dev.tsv`; the official zip is
-  downloaded automatically only if a file is missing.
-- `--synthetic` accepts `{"synthetic_train": [...], "metadata": {...}}` or a
-  bare list of `{"text", "label"}` objects; labels must be 0/1.
-- Few-shot seed texts are read from the synthetic file's metadata
-  (`fewshot_examples`/`seed_examples`/... or
-  `few_shot_provenance.examples[*].sentence`) and removed from all real
-  pools so demonstrations cannot leak into evaluation.
-- Output keys: `real_train`, `synthetic_train`, `validation`, `test`,
-  `metadata` (full provenance and filter statistics).
-
-## Usage
-
-Everything below runs from the repository root. Torch is installed from the
-official PyTorch CPU wheel index; `transformers` then downloads the pinned
-`roneneldan/TinyStories-1M` checkpoint from the Hugging Face hub on first
-use (`--revision` is fixed in `run_sft.py`, so the download is
-reproducible).
+Пул из [176 исторических примеров](data/synthetic_train.json) используется для воспроизведения baseline. Фиксированная версия расширенного пула содержит идентификатор генерации у каждого примера. Команда ниже проверяет SHA-256 подготовленных реальных данных и сохраняет исходные real train, validation и test.
 
 ```bash
-# 1. environment
-python3.13 -m venv .venv
-.venv/bin/python -m pip install \
-    --index-url https://download.pytorch.org/whl/cpu torch
-.venv/bin/python -m pip install -r requirements-sft.txt
-
-# 2. data: official SST-2 zip is downloaded into .cache/SST-2 if absent
-#    (only train.tsv/dev.tsv are extracted)
-.venv/bin/python prepare_data.py --synthetic data/synthetic_train.json \
-    --sst2-dir .cache/SST-2 --output data.json
-
-# 3. full SFT run: 25 runs (5 shares x 5 paired seeds), CPU
-.venv/bin/python run_sft.py --device cpu --data data.json --out sft_results
-
-# smaller/faster subset
-.venv/bin/python run_sft.py --device cpu --data data.json \
-    --synthetic-percentages 0,100 --seeds 101 --out sft_smoke
+python -m sft_research.synthetic prepare-frozen \
+  --data .cache/legacy.json --pool data/synthetic_qwen.json --out .cache/study.json
 ```
 
-Offline option: pass `--model /path/to/checkpoint` together with the same
-`--revision` to load a local snapshot instead of the hub id
-(`roneneldan/TinyStories-1M` @ `77f1b168e219585646439073245fe87e56b3023e`).
-
-Linear pilot baseline (unchanged, sklearn only):
+Генерация расширенного пула с нуля. В генератор поступают только параметры жанра, темы, синтаксиса, длины и целевой тональности. Проверка точных и близких совпадений с фиксированными сплитами выполняется после генерации. Для воспроизведения серии используйте сохранённый пул: результаты сэмплирования teacher могут зависеть от аппаратного backend.
 
 ```bash
-python3 -m venv .venv-linear && .venv-linear/bin/pip install -r requirements.txt
-.venv-linear/bin/python run_experiment.py --data data.json --out results_linear
+python -m sft_research.synthetic generate --device auto \
+  --out artifacts/new-generation --draws 3072 --batch-size 64 --max-new-tokens 40
+python -m sft_research.label_audit --draws-dir artifacts/new-generation \
+  --out artifacts/new-label-audit --device cpu --threshold .80
+python -m sft_research.synthetic attach --data .cache/legacy.json \
+  --draws-dir artifacts/new-generation --quality-audit artifacts/new-label-audit/audit.json \
+  --out .cache/new-synthetic.json --prepared .cache/new-study.json --target 2000
 ```
 
-Verified environment for the SFT run: Python 3.13.5, torch 2.15.0 (CPU
-wheel), transformers 5.27.0, numpy 2.4.4, scikit-learn 1.8.0,
-matplotlib 3.10.8, huggingface_hub 2.7.0, tokenizers 0.23.3
-(see `requirements-sft.txt` for minimum versions; no extra package manager
-is required).
+Фильтр использует порог cosine similarity 0,85 по символьным TF-IDF 3–5-граммам. Модель аудита обучена на Twitter, поэтому её уверенное несогласие используется как сигнал для исключения, а нейтральный ответ сохраняется для разбора. Сырые ответы, точные отформатированные промпты, версии, score и причина исключения сохраняются в артефактах. [Карточка модели аудита](https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment-latest)
 
-## Results (executed run, N=160, 5 shares x 5 paired seeds)
+## Smoke и пилот
 
-Real run on CPU, all 25 configurations completed; weights fingerprint
-`707899fd…e505ac` identical at every run start, parameters changed every run,
-zero train/val/test text overlap (`leakage.json`).
+```bash
+python -m sft_research.experiment run --phase smoke --n 8 \
+  --config configs/qwen-smoke.json --validation-limit 32 \
+  --data .cache/legacy.json --out artifacts/local-smoke
 
-| synthetic share | val_loss | test_accuracy | train_loss |
-|-----------------|----------|---------------|------------|
-| 0%   | 0.8117 ± 0.025 | 0.5234 ± 0.023 | 0.7990 ± 0.019 |
-| 25%  | 0.8142 ± 0.027 | 0.5172 ± 0.011 | 0.7987 ± 0.025 |
-| 50%  | 0.8227 ± 0.015 | 0.5138 ± 0.009 | 0.8048 ± 0.012 |
-| 75%  | 0.8234 ± 0.022 | 0.5163 ± 0.010 | 0.8061 ± 0.019 |
-| 100% | 0.8433 ± 0.041 | 0.5096 ± 0.006 | 0.8237 ± 0.035 |
+for entry in zero:qwen-a:160 sanity:qwen-sanity:24 pilot:qwen-a:160 pilot:qwen-b:160 pilot:qwen-c:160; do
+  IFS=: read -r phase config n <<EOF_INNER
+$entry
+EOF_INNER
+  python -m sft_research.experiment run --phase "$phase" --n "$n" \
+    --config "configs/$config.json" --validation-limit 256 \
+    --data .cache/legacy.json --out "artifacts/local-$phase-$config"
+done
 
-Interpretation is limited: the 4M-parameter TinyStories student stays near
-chance on SST-2 (majority-class baseline is 444/872 = 50.9%; the SFT 0%
-baseline reaches 52.3%), accuracy is non-monotonic in the synthetic share,
-and 5 seeds do not support wide conclusions. The clearest signal is a mild
-rise in validation answer-token CE and train loss as the synthetic share
-grows to 100%. The earlier linear pilot (`run_experiment.py`, Hashing-
-Vectorizer + SGDClassifier) is retained for comparison; its numbers are a
-pilot result on a different model class, not part of this SFT measurement.
+python -m sft_research.experiment select --out configs/local-lock.json \
+  --zero artifacts/local-zero-qwen-a/n160-p000-seed101/result.json \
+  --sanity artifacts/local-sanity-qwen-sanity/n24-p000-seed101/result.json \
+  artifacts/local-pilot-qwen-{a,b,c}/n160-p000-seed101/result.json
+```
 
-## Smoke test
+Validation подвыборка (128/128, отдельный фиксированный seed) общая для диагностики, выбора гиперпараметров и серий. Выбор идёт по validation accuracy, затем macro F1 и LM loss. Для фиксации требуются минимум 95% train accuracy на sanity-подвыборке, превышение majority baseline на 10 п.п., balanced accuracy не ниже 60% и отсутствие коллапса в один класс. Test используется для итоговой оценки. В smoke тестируется запись метрик всех сплитов.
 
-`python3 -m unittest discover -s tests -v` — 23 tests covering data
-validation, argument parsing, prompt/token contract and the linear
-pipeline; all pass. An end-to-end SFT smoke (`--n 8 --synthetic-percentages
-0,100 --seeds 101`) was executed against the pinned checkpoint and produced
-all four output artifacts; smoke numbers carry no scientific meaning.
+LoRA-пилот покрывает LR `3e-4–8e-4`, effective batch `8–16`, 2–3 эпохи, warmup `0.05–0.10`, rank `8–16` и weight decay `0–0.01`. Кандидаты образуют ограниченный перебор, поэтому пилот оценивает конфигурации целиком. Для опционального Full FT на большем GPU стартовый диапазон LR `1e-5–5e-5`, effective batch `8–16`, 1–3 эпохи, warmup `0.05–0.10`, weight decay `0–0.01`. Пример настройки — [configs/qwen-full-reference.json](configs/qwen-full-reference.json).
+
+## Контролируемый прогон
+
+Чтобы пересчитать статистику и графики по сохранённой серии N=160:
+
+```bash
+python -m sft_research.analysis artifacts/study-n160 --out artifacts/analysis \
+  --baseline SGDClassifier artifacts/sgd-n160/results.csv \
+  --baseline TinyStories artifacts/tiny-n160/results.csv
+```
+
+Чтобы выполнить все три серии на одном backend:
+
+```bash
+for n in 160 640 1600; do
+  python -m sft_research.experiment run --phase study --n "$n" \
+    --data .cache/study.json --lock configs/study-lock.json --out "artifacts/study-n$n"
+done
+
+python -m sft_research.analysis artifacts/study-n160 artifacts/study-n640 artifacts/study-n1600 \
+  --out artifacts/analysis \
+  --baseline SGDClassifier artifacts/sgd-n160/results.csv \
+  --baseline TinyStories artifacts/tiny-n160/results.csv
+```
+
+Чтобы использовать больше парных seed, передайте одинаковый `--seeds` со списком минимум из пяти значений во все три команды. Для повтора укажите тот же каталог вывода. Уже завершённые ячейки сверяются с манифестом и пропускаются. Незавершённая ячейка архивируется и повторяется со свежими весами. Изменение среды или параметров требует нового каталога. Сравнение размеров требует одинаковых данных, seed, устройства и precision. Для совместного сравнения на CUDA выполните все три размера на CUDA, включая N=160; локальная серия на MPS остаётся воспроизводимой отдельно.
+
+Для отдельного сравнения размеров на SGDClassifier выполните те же три размера на новом пуле.
+
+```bash
+for n in 160 640 1600; do
+  python run_experiment.py --n "$n" --data .cache/study.json --out "artifacts/sgd-expanded-n$n"
+done
+python -m sft_research.analysis --out artifacts/analysis \
+  --sgd-size 160 artifacts/sgd-expanded-n160/results.csv \
+  --sgd-size 640 artifacts/sgd-expanded-n640/results.csv \
+  --sgd-size 1600 artifacts/sgd-expanded-n1600/results.csv
+```
+
+Исторические реализации доступны по прежним командам. Для TinyStories локальный каталог должен содержать модель и совместимые файлы GPT-2 tokenizer; на Hugging Face в этом checkpoint tokenizer установлен как GPT-2.
+
+```bash
+python run_experiment.py --data .cache/legacy.json --out artifacts/sgd-n160
+python run_sft.py --device cpu --data .cache/legacy.json --out artifacts/tiny-n160
+```
+
+## Метрики и артефакты
+
+- Instruction и padding маскируются `-100`. Для токена ответа в позиции `t` используется логит позиции `t-1`. Градиенты нормируются по числу всех целевых токенов за optimizer step, включая неполный батч. Поддерживаются многотокенные ответы и опциональный EOS.
+- `lm_loss` — full-vocabulary NLL на токенах правильного ответа, в натах на целевой токен. `classification_log_loss` — NLL истинного класса после нормировки вероятностей двух полных взаимоисключающих продолжений. Эти loss имеют разные шкалы.
+- В `request.json` лежит дизайн серии. `steps.jsonl` содержит каждый optimizer step, LR, норму градиента до clipping, время и память. `validation.jsonl` содержит замеры по эпохам, `result.json` — сводку. Сжатые `*_predictions.jsonl.gz` содержат предсказания и вероятности. Локальные `checkpoint/` содержат веса, tokenizer, optimizer и scheduler state.
+- `statistics.json` включает среднее, выборочное SD, 95% t-интервал, seed-дельты, Cohen’s dz, двухсторонний sign-flip test и поправку Холма на четыре контраста по каждой метрике и N. Интервалы описывают изменчивость по seed при фиксированном test. Accuracy, macro F1, accuracy-дельты, loss, LR, градиенты, confusion matrices и сравнение baseline публикуются отдельными графиками.
+- На CUDA логируется пиковая память allocator. На MPS хранится максимум по замерам после optimizer step и RSS процесса. Они измеряются разными способами, а RSS содержит и общую память процесса.
+
+Исторические результаты исходного проекта сохранены в [первоначальном README](reports/historical-readme.md).

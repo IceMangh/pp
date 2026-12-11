@@ -1,0 +1,506 @@
+{
+  "source_sha256": "8a49f3ff551a9d31cb85f1e3b069226759de1fdb9161b9a42c48060846794157",
+  "scores": {
+    "2819": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2821": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2831": {
+      "reason": "format"
+    },
+    "2841": {
+      "reason": "format"
+    },
+    "2842": {
+      "reason": "format"
+    },
+    "2861": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2864": {
+      "reason": "language"
+    },
+    "2816": {
+      "reason": null,
+      "probabilities": [
+        0.20646074414253235,
+        0.31024420261383057,
+        0.4832950234413147
+      ]
+    },
+    "2817": {
+      "reason": null,
+      "probabilities": [
+        0.0038664559833705425,
+        0.12005319446325302,
+        0.8760803937911987
+      ],
+      "retained_prefix": "In this Heist Thriller, the film's lush orchestral score plays a key role, creating a tense and cinematic atmosphere that complements the gritty, action-packed plot."
+    },
+    "2818": {
+      "reason": null,
+      "probabilities": [
+        0.6385994553565979,
+        0.3354484438896179,
+        0.02595212496817112
+      ]
+    },
+    "2820": {
+      "reason": null,
+      "probabilities": [
+        0.9152100086212158,
+        0.07774263620376587,
+        0.007047373801469803
+      ],
+      "retained_prefix": "I always find the editing the worst part of a moving scene. The editing was like having to take pictures instead of watching the person acting."
+    },
+    "2822": {
+      "reason": null,
+      "probabilities": [
+        0.9096676707267761,
+        0.08469609916210175,
+        0.0056361909955739975
+      ],
+      "retained_prefix": "In this documentary, the storytelling is weak and disjointed, taking hours for each segment to unfold. The pacing and structure often feel convoluted and confusing, leaving viewers feeling lost."
+    },
+    "2823": {
+      "reason": null,
+      "probabilities": [
+        0.0030963742174208164,
+        0.04257809370756149,
+        0.9543254971504211
+      ]
+    },
+    "2824": {
+      "reason": null,
+      "probabilities": [
+        0.848318874835968,
+        0.12011682987213135,
+        0.03156428784132004
+      ]
+    },
+    "2825": {
+      "reason": null,
+      "probabilities": [
+        0.003173363860696554,
+        0.03888631612062454,
+        0.9579403400421143
+      ]
+    },
+    "2826": {
+      "reason": null,
+      "probabilities": [
+        0.7229560017585754,
+        0.2532963454723358,
+        0.023747680708765984
+      ],
+      "retained_prefix": "The adaptation's technical difficulties hindered the film's visual appeal despite its rich narrative depth."
+    },
+    "2827": {
+      "reason": null,
+      "probabilities": [
+        0.006885187234729528,
+        0.24053068459033966,
+        0.7525840997695923
+      ]
+    },
+    "2828": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.004103532526642084,
+        0.06578250974416733,
+        0.9301140308380127
+      ],
+      "retained_prefix": "The ensemble cast brought complex, nuanced characters to life with convincing chemistry, allowing the narrative to unfold with depth and layers of emotion."
+    },
+    "2829": {
+      "reason": null,
+      "probabilities": [
+        0.00491276616230607,
+        0.046337831765413284,
+        0.9487494230270386
+      ],
+      "retained_prefix": "The atmosphere of the movie was electric. Each scene packed a punch, leaving you fully engrossed before your eyes. The tension felt palpable on every screen, keeping your toes moving."
+    },
+    "2830": {
+      "reason": null,
+      "probabilities": [
+        0.706805944442749,
+        0.281491219997406,
+        0.011702797375619411
+      ],
+      "retained_prefix": "In the documentary \"Dance of Shadows,\" the choreographed sequences often seemed overly staged and did not truly capture the natural movement of dance."
+    },
+    "2832": {
+      "reason": null,
+      "probabilities": [
+        0.8898396492004395,
+        0.1025892049074173,
+        0.007571101654320955
+      ]
+    },
+    "2833": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8826747536659241,
+        0.10936547070741653,
+        0.007959762588143349
+      ],
+      "retained_prefix": "The opening sequence is slow, mirroring the protagonist's drowsiness from a drunken walk. The pace drags, the action feels tedious, and the suspense feels thin."
+    },
+    "2834": {
+      "reason": null,
+      "probabilities": [
+        0.3692716062068939,
+        0.5837625861167908,
+        0.0469658263027668
+      ],
+      "retained_prefix": "How did you feel about the pacing of the romantic comedy film? Did the script, while somewhat catchy, lack a clear plot or direction that kept the audience engaged longer than anticipated?"
+    },
+    "2835": {
+      "reason": null,
+      "probabilities": [
+        0.4406856894493103,
+        0.4823733866214752,
+        0.07694094628095627
+      ]
+    },
+    "2836": {
+      "reason": null,
+      "probabilities": [
+        0.8495331406593323,
+        0.1389651596546173,
+        0.011501720175147057
+      ],
+      "retained_prefix": "The musical was a mishmash of catchy hooks and empty choruses that failed to capture the heart music of its subject."
+    },
+    "2837": {
+      "reason": null,
+      "probabilities": [
+        0.009986160323023796,
+        0.08594197779893875,
+        0.9040718674659729
+      ]
+    },
+    "2838": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.005165384151041508,
+        0.04475412890315056,
+        0.9500804543495178
+      ]
+    },
+    "2839": {
+      "reason": null,
+      "probabilities": [
+        0.26368632912635803,
+        0.6674537062644958,
+        0.06885997205972672
+      ],
+      "retained_prefix": "Imagine a city under shadowed rule, where the authorities oversee a series of daring, audacious heists against the rich and powerful."
+    },
+    "2840": {
+      "reason": null,
+      "probabilities": [
+        0.8793165683746338,
+        0.11157218366861343,
+        0.009111199527978897
+      ],
+      "retained_prefix": "The adaptation's twisty plot, with its twists and turns, fell flat. Even as a fan of high-octane fare, it fell short of expectations."
+    },
+    "2843": {
+      "reason": null,
+      "probabilities": [
+        0.11226365715265274,
+        0.6558488011360168,
+        0.231887549161911
+      ],
+      "retained_prefix": "Grief is deeply layered; the movie crafts a nuanced understanding of loss in ways that resonate strongly with viewers."
+    },
+    "2844": {
+      "reason": null,
+      "probabilities": [
+        0.03424159064888954,
+        0.6231458187103271,
+        0.3426125645637512
+      ]
+    },
+    "2845": {
+      "reason": null,
+      "probabilities": [
+        0.004214969463646412,
+        0.021187448874115944,
+        0.9745975732803345
+      ]
+    },
+    "2846": {
+      "reason": null,
+      "probabilities": [
+        0.7859620451927185,
+        0.20259036123752594,
+        0.011447595432400703
+      ],
+      "retained_prefix": "In a road movie fraught with tension and danger, the lead actor's chemistry with his co-star failed to match that of the director's vision."
+    },
+    "2847": {
+      "reason": null,
+      "probabilities": [
+        0.005154105369001627,
+        0.03993844985961914,
+        0.9549074769020081
+      ]
+    },
+    "2848": {
+      "reason": null,
+      "probabilities": [
+        0.7951081395149231,
+        0.19486920535564423,
+        0.010022708214819431
+      ],
+      "retained_prefix": "The performances here are surprisingly understated, lacking the complexity and intensity typical of the live version."
+    },
+    "2849": {
+      "reason": null,
+      "probabilities": [
+        0.09595366567373276,
+        0.7716931700706482,
+        0.13235318660736084
+      ]
+    },
+    "2850": {
+      "reason": null,
+      "probabilities": [
+        0.8442800045013428,
+        0.13754390180110931,
+        0.018176181241869926
+      ]
+    },
+    "2851": {
+      "reason": null,
+      "probabilities": [
+        0.0036940753925591707,
+        0.028841497376561165,
+        0.9674643874168396
+      ]
+    },
+    "2852": {
+      "reason": null,
+      "probabilities": [
+        0.841084361076355,
+        0.15207816660404205,
+        0.006837465334683657
+      ],
+      "retained_prefix": "It was hard to sit through too many instances of awkward silence in scenes where the supporting cast always felt forced..."
+    },
+    "2853": {
+      "reason": null,
+      "probabilities": [
+        0.007653464563190937,
+        0.05031484737992287,
+        0.942031741142273
+      ]
+    },
+    "2854": {
+      "reason": null,
+      "probabilities": [
+        0.8908032774925232,
+        0.10082107037305832,
+        0.008375723846256733
+      ]
+    },
+    "2855": {
+      "reason": null,
+      "probabilities": [
+        0.002500162459909916,
+        0.05205216258764267,
+        0.9454476237297058
+      ]
+    },
+    "2856": {
+      "reason": null,
+      "probabilities": [
+        0.9085221886634827,
+        0.08643544465303421,
+        0.005042329430580139
+      ],
+      "retained_prefix": "The cinematography in this film lacks authenticity, making the atmosphere bleak rather than evocative of horror. The dull lighting obscures the shadowy essence of fear that fills the story."
+    },
+    "2857": {
+      "reason": null,
+      "probabilities": [
+        0.007324113044887781,
+        0.17001299560070038,
+        0.822662889957428
+      ],
+      "retained_prefix": "In the mesmerizing tale of whispered secrets, every word conveys a profound mystery that piques both excitement and intrigue."
+    },
+    "2858": {
+      "reason": null,
+      "probabilities": [
+        0.8985362648963928,
+        0.09455264359712601,
+        0.006911084521561861
+      ]
+    },
+    "2859": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8978954553604126,
+        0.09221701323986053,
+        0.009887470863759518
+      ],
+      "retained_prefix": "At this point it's hard to praise the visuals, the film feels lacking in sophistication—there's no sense of scale, depth, or emotional resonance that would make it a serious cinematic work."
+    },
+    "2860": {
+      "reason": null,
+      "probabilities": [
+        0.6603848338127136,
+        0.32504814863204956,
+        0.01456707064062357
+      ]
+    },
+    "2862": {
+      "reason": null,
+      "probabilities": [
+        0.5860883593559265,
+        0.4018198549747467,
+        0.01209176518023014
+      ],
+      "retained_prefix": "The fog loomed heavy, casting long shadows across the vast expanse of desert wilderness."
+    },
+    "2863": {
+      "reason": null,
+      "probabilities": [
+        0.010675817728042603,
+        0.13493195176124573,
+        0.8543921709060669
+      ]
+    },
+    "2865": {
+      "reason": null,
+      "probabilities": [
+        0.029983781278133392,
+        0.30434927344322205,
+        0.6656669974327087
+      ],
+      "retained_prefix": "The animation captured the essence of grief with its expressive colors and evocative gestures. The characters' emotional journeys deepened understanding of loss & compassion expanded empathy."
+    },
+    "2866": {
+      "reason": null,
+      "probabilities": [
+        0.7310736775398254,
+        0.24038854241371155,
+        0.028537746518850327
+      ],
+      "retained_prefix": "The hip-hop soundtrack was pure electrobeat, drowning out the classical strings with a cacophony of synth beats and glitchy noises."
+    },
+    "2867": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8976555466651917,
+        0.0939275249838829,
+        0.008417017757892609
+      ]
+    },
+    "2868": {
+      "reason": null,
+      "probabilities": [
+        0.9070199728012085,
+        0.08418482542037964,
+        0.00879517663270235
+      ]
+    },
+    "2869": {
+      "reason": null,
+      "probabilities": [
+        0.003323799464851618,
+        0.09537002444267273,
+        0.90130615234375
+      ]
+    },
+    "2870": {
+      "reason": null,
+      "probabilities": [
+        0.6616848111152649,
+        0.31681028008461,
+        0.02150486223399639
+      ]
+    },
+    "2871": {
+      "reason": null,
+      "probabilities": [
+        0.6836197972297668,
+        0.2999570071697235,
+        0.016423193737864494
+      ]
+    },
+    "2872": {
+      "reason": null,
+      "probabilities": [
+        0.8903089761734009,
+        0.10237149149179459,
+        0.0073194983415305614
+      ]
+    },
+    "2873": {
+      "reason": null,
+      "probabilities": [
+        0.004034119192510843,
+        0.03725792095065117,
+        0.9587079286575317
+      ]
+    },
+    "2874": {
+      "reason": null,
+      "probabilities": [
+        0.8622391819953918,
+        0.13090373575687408,
+        0.006857005413621664
+      ]
+    },
+    "2875": {
+      "reason": null,
+      "probabilities": [
+        0.030574724078178406,
+        0.821257472038269,
+        0.14816778898239136
+      ],
+      "retained_prefix": "Falling from my high-bridge home of the past, a new road film offers a sweeping journey through an imaginary metropolis."
+    },
+    "2876": {
+      "reason": null,
+      "probabilities": [
+        0.9027442336082458,
+        0.08994556218385696,
+        0.007310178130865097
+      ]
+    },
+    "2877": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.9058042764663696,
+        0.07749345153570175,
+        0.016702231019735336
+      ]
+    },
+    "2878": {
+      "reason": null,
+      "probabilities": [
+        0.8558585047721863,
+        0.13708218932151794,
+        0.007059284020215273
+      ],
+      "retained_prefix": "The dialogue between the bandits and the cowhand was as crude and monotonous as a farmyard."
+    },
+    "2879": {
+      "reason": null,
+      "probabilities": [
+        0.002350542228668928,
+        0.025081992149353027,
+        0.9725674390792847
+      ]
+    }
+  }
+}

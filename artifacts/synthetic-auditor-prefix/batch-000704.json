@@ -1,0 +1,465 @@
+{
+  "source_sha256": "5f3ee6f936730126f8ab3c8e64636cd7cba6ce4b8e79ab55801ba53fb561192a",
+  "scores": {
+    "705": {
+      "reason": "language"
+    },
+    "707": {
+      "reason": "length"
+    },
+    "717": {
+      "reason": "language"
+    },
+    "721": {
+      "reason": "format"
+    },
+    "724": {
+      "reason": "language"
+    },
+    "726": {
+      "reason": "format"
+    },
+    "727": {
+      "reason": "format"
+    },
+    "733": {
+      "reason": "format"
+    },
+    "737": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "740": {
+      "reason": "meta"
+    },
+    "743": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "746": {
+      "reason": "meta"
+    },
+    "748": {
+      "reason": "format"
+    },
+    "763": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "766": {
+      "reason": "language"
+    },
+    "767": {
+      "reason": "language"
+    },
+    "704": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.001452924683690071,
+        0.0436047688126564,
+        0.9549423456192017
+      ],
+      "retained_prefix": "In the heart of London's West End, amidst the grandeur of Chelsea Arena, a small club hosted its first-ever championship with pride."
+    },
+    "706": {
+      "reason": null,
+      "probabilities": [
+        0.8577633500099182,
+        0.13087834417819977,
+        0.011358262039721012
+      ],
+      "retained_prefix": "Supporting casts are underwhelming, struggling to deliver performances that will have a lasting impact on the audience."
+    },
+    "708": {
+      "reason": null,
+      "probabilities": [
+        0.8121623396873474,
+        0.17677858471870422,
+        0.011059045791625977
+      ],
+      "retained_prefix": "The ghostly narrative seemed sluggish, nearly dragging on like a slow-paced film marathon. Each scene felt too long, with characters looking as if they had moved too fast through their own minds."
+    },
+    "709": {
+      "reason": null,
+      "probabilities": [
+        0.003525974927470088,
+        0.09125041961669922,
+        0.9052236676216125
+      ],
+      "retained_prefix": "In the animated film, creative editors brought back the classic charm of the golden era of television cartoons with their sophisticated, nuanced storytelling."
+    },
+    "710": {
+      "reason": null,
+      "probabilities": [
+        0.8364111185073853,
+        0.15181635320186615,
+        0.011772535741329193
+      ],
+      "retained_prefix": "She’s not your everyday fic- movie but like this... it's a bit of a bore at times..."
+    },
+    "711": {
+      "reason": null,
+      "probabilities": [
+        0.0028704057913273573,
+        0.03920012712478638,
+        0.9579295516014099
+      ]
+    },
+    "712": {
+      "reason": null,
+      "probabilities": [
+        0.9310793876647949,
+        0.06204589828848839,
+        0.0068747010082006454
+      ]
+    },
+    "713": {
+      "reason": null,
+      "probabilities": [
+        0.5834364891052246,
+        0.33204999566078186,
+        0.08451348543167114
+      ],
+      "retained_prefix": "The screenplay is full of clever dialogue and subtle humor, but its structure can be improved. The plot is dense and the characters feel forced, despite well-developed supporting characters."
+    },
+    "714": {
+      "reason": null,
+      "probabilities": [
+        0.05692848935723305,
+        0.8098565340042114,
+        0.1332150101661682
+      ],
+      "retained_prefix": "The montage cuts were like a cartoon... Aerial shots of New York City blurred by bright studio lights to capture the essence of this movie's urban backdrop."
+    },
+    "715": {
+      "reason": null,
+      "probabilities": [
+        0.0029104335699230433,
+        0.024460291489958763,
+        0.9726292490959167
+      ]
+    },
+    "716": {
+      "reason": null,
+      "probabilities": [
+        0.47678104043006897,
+        0.4990789592266083,
+        0.024140071123838425
+      ],
+      "retained_prefix": "The bandwagon ride was abruptly interrupted by the sudden arrival of an ancient artifact that inexplicably possessed the protagonist's body."
+    },
+    "718": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.016516055911779404,
+        0.0420534573495388,
+        0.9414305090904236
+      ]
+    },
+    "719": {
+      "reason": null,
+      "probabilities": [
+        0.013089357875287533,
+        0.2661774456501007,
+        0.7207332253456116
+      ],
+      "retained_prefix": "Averted to the violence of the previous films, this sweeping epic offers peace, redemption, and the final battle against tyranny through love."
+    },
+    "720": {
+      "reason": null,
+      "probabilities": [
+        0.8918660879135132,
+        0.09992948919534683,
+        0.008204435929656029
+      ],
+      "retained_prefix": "At first blush, the lead star’s performances were beneath par, leaving much to be desired. This film lacks star power—a rarity nowadays—and fails to engage with the audience adequately."
+    },
+    "722": {
+      "reason": null,
+      "probabilities": [
+        0.00845145434141159,
+        0.23206034302711487,
+        0.7594882249832153
+      ],
+      "retained_prefix": "The setting of the dramatic tale in Paris during the July Monarchy captured the world in exquisite detail."
+    },
+    "723": {
+      "reason": null,
+      "probabilities": [
+        0.0033871636260300875,
+        0.08147665858268738,
+        0.9151362180709839
+      ]
+    },
+    "725": {
+      "reason": null,
+      "probabilities": [
+        0.002827615477144718,
+        0.020032357424497604,
+        0.9771400094032288
+      ],
+      "retained_prefix": "The young star actor delivered a standout performance. With his unyielding dedication to his craft, he captivated the audience with his raw intensity."
+    },
+    "728": {
+      "reason": null,
+      "probabilities": [
+        0.8755085468292236,
+        0.11742936819791794,
+        0.007062145974487066
+      ],
+      "retained_prefix": "The editing of this road movie felt awkward on camera, leading to scenes that felt rushed and unstructured, leaving viewers feeling like they were watching a hasty montage."
+    },
+    "729": {
+      "reason": null,
+      "probabilities": [
+        0.007208985276520252,
+        0.09903367608785629,
+        0.8937573432922363
+      ]
+    },
+    "730": {
+      "reason": null,
+      "probabilities": [
+        0.8452127575874329,
+        0.1411798745393753,
+        0.013607403263449669
+      ]
+    },
+    "731": {
+      "reason": null,
+      "probabilities": [
+        0.004921352956444025,
+        0.32825934886932373,
+        0.6668192744255066
+      ],
+      "retained_prefix": "Friendship blossoms beneath the surface. As he navigates adolescence, Jake navigates his journey through friendship, always ready to lend an ear or two."
+    },
+    "732": {
+      "reason": null,
+      "probabilities": [
+        0.02281911112368107,
+        0.27345263957977295,
+        0.7037282586097717
+      ],
+      "retained_prefix": "As the detective's latest case unfolds, a brilliant comic timing technique seems to work in stark contrast to the procedural nature of the crime."
+    },
+    "734": {
+      "reason": null,
+      "probabilities": [
+        0.8294287323951721,
+        0.16445542871952057,
+        0.006115887314081192
+      ],
+      "retained_prefix": "Cameron-Brown’s historical drama, which is supposed to portray the lives of African-Americans during slavery, comes across as overly edited and uneven."
+    },
+    "735": {
+      "reason": null,
+      "probabilities": [
+        0.0035274589899927378,
+        0.16244730353355408,
+        0.8340252041816711
+      ]
+    },
+    "736": {
+      "reason": null,
+      "probabilities": [
+        0.747789204120636,
+        0.2406606525182724,
+        0.011550112627446651
+      ],
+      "retained_prefix": "The music dragged on relentlessly; every movement was barely noticed or given much thought. It seemed to ignore the drama unfolding next to it until its own plot was revealed abruptly."
+    },
+    "738": {
+      "reason": null,
+      "probabilities": [
+        0.7400370836257935,
+        0.24928979575634003,
+        0.01067313738167286
+      ]
+    },
+    "739": {
+      "reason": null,
+      "probabilities": [
+        0.09489383548498154,
+        0.8357425332069397,
+        0.06936360150575638
+      ],
+      "retained_prefix": "The narrative of [Sport's] plot felt like a dance between two parallel universes, each with its own set of challenges and comedic twists."
+    },
+    "741": {
+      "reason": null,
+      "probabilities": [
+        0.006359882652759552,
+        0.5393340587615967,
+        0.454306036233902
+      ],
+      "retained_prefix": "Directed by Max O’Keeffe through the lens of David Warner, Combat Training is a powerful visual exploration of bravery on military ranks in a gritty, atmospheric setting."
+    },
+    "742": {
+      "reason": null,
+      "probabilities": [
+        0.8852781653404236,
+        0.10843807458877563,
+        0.006283743306994438
+      ],
+      "retained_prefix": "The dialogue rang hollow and somber, devoid of any emotion or vitality, leaving viewers feeling both uneasy and slightly frustrated."
+    },
+    "744": {
+      "reason": null,
+      "probabilities": [
+        0.5376212000846863,
+        0.39622509479522705,
+        0.06615374982357025
+      ],
+      "retained_prefix": "In stark contrast to its breezy opening, \"The Haunting of Thornwood,\" the film struggles to hold the reader's interest despite its evocative imagery and compelling storyline."
+    },
+    "745": {
+      "reason": null,
+      "probabilities": [
+        0.02454770915210247,
+        0.38502293825149536,
+        0.5904293060302734
+      ]
+    },
+    "747": {
+      "reason": null,
+      "probabilities": [
+        0.004294914659112692,
+        0.032177090644836426,
+        0.963528037071228
+      ]
+    },
+    "749": {
+      "reason": null,
+      "probabilities": [
+        0.005407373420894146,
+        0.15862634778022766,
+        0.8359662890434265
+      ]
+    },
+    "750": {
+      "reason": null,
+      "probabilities": [
+        0.2344011813402176,
+        0.7259809970855713,
+        0.039617884904146194
+      ],
+      "retained_prefix": "It was a dark and stormy night. The city lights shone brightly overhead as we witnessed a group of disheveled teenagers huddled together in the shadows."
+    },
+    "751": {
+      "reason": null,
+      "probabilities": [
+        0.003417165717110038,
+        0.24460799992084503,
+        0.7519747614860535
+      ]
+    },
+    "752": {
+      "reason": null,
+      "probabilities": [
+        0.9222784638404846,
+        0.07194410264492035,
+        0.005777368787676096
+      ],
+      "retained_prefix": "Dastardly Ending: The Final Whispers of Abydos, a Forgotten Film."
+    },
+    "753": {
+      "reason": null,
+      "probabilities": [
+        0.7575963139533997,
+        0.2247144728899002,
+        0.0176891777664423
+      ],
+      "retained_prefix": "The opening moment of the football film was dull, as we saw few characters move or interact before our hero was brought to life."
+    },
+    "754": {
+      "reason": null,
+      "probabilities": [
+        0.5733300447463989,
+        0.3710317611694336,
+        0.055638182908296585
+      ],
+      "retained_prefix": "Despite the film's intricate plot twists and memorable characters, the climactic scene lacked the depth that expected from an underdeveloped coming-of-age narrative."
+    },
+    "755": {
+      "reason": null,
+      "probabilities": [
+        0.007605124730616808,
+        0.27228647470474243,
+        0.7201084494590759
+      ]
+    },
+    "756": {
+      "reason": null,
+      "probabilities": [
+        0.18633899092674255,
+        0.43717852234840393,
+        0.37648245692253113
+      ],
+      "retained_prefix": "In a heartwarming family comedy that could easily charm a theater audience, the protagonist’s performance leaves much to be desired."
+    },
+    "757": {
+      "reason": null,
+      "probabilities": [
+        0.07053292542695999,
+        0.7367485761642456,
+        0.1927184909582138
+      ]
+    },
+    "758": {
+      "reason": null,
+      "probabilities": [
+        0.12445109337568283,
+        0.704078733921051,
+        0.17147023975849152
+      ]
+    },
+    "759": {
+      "reason": null,
+      "probabilities": [
+        0.00198450218886137,
+        0.021572498604655266,
+        0.9764429926872253
+      ],
+      "retained_prefix": "In this innovative film, with its bold cinematography and intense action sequences, the atmosphere remains always electric throughout."
+    },
+    "760": {
+      "reason": null,
+      "probabilities": [
+        0.038223929703235626,
+        0.9022026658058167,
+        0.059573378413915634
+      ],
+      "retained_prefix": "The heist took place under the moonlight, leading to hidden traps that tested hero’s wit before revealing a villain's true identity: a rival billionaire investor."
+    },
+    "761": {
+      "reason": null,
+      "probabilities": [
+        0.003863370278850198,
+        0.06900066882371902,
+        0.9271360039710999
+      ]
+    },
+    "762": {
+      "reason": null,
+      "probabilities": [
+        0.015283112414181232,
+        0.2761395275592804,
+        0.7085773944854736
+      ]
+    },
+    "764": {
+      "reason": null,
+      "probabilities": [
+        0.7734047770500183,
+        0.2144617736339569,
+        0.012133488431572914
+      ]
+    },
+    "765": {
+      "reason": null,
+      "probabilities": [
+        0.0031641866080462933,
+        0.11265982687473297,
+        0.8841759562492371
+      ]
+    }
+  }
+}

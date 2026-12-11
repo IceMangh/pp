@@ -1,0 +1,521 @@
+{
+  "source_sha256": "79f026c0fd63d9d2b7fc1d6bd360f13dd55956b66d942019c048f9444b3722ef",
+  "scores": {
+    "1219": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1239": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1247": {
+      "reason": "length"
+    },
+    "1256": {
+      "reason": "length"
+    },
+    "1267": {
+      "reason": "length"
+    },
+    "1216": {
+      "reason": null,
+      "probabilities": [
+        0.8810575604438782,
+        0.11403314024209976,
+        0.00490927929058671
+      ]
+    },
+    "1217": {
+      "reason": null,
+      "probabilities": [
+        0.0038893218152225018,
+        0.09173518419265747,
+        0.9043754935264587
+      ],
+      "retained_prefix": "Innovative musical cinematic journey, blending fusion with depth. Opening montage of avant-garde orchestral arrangements. Pivotal song captures essence of modern sensibilities & historical heritage seamlessly."
+    },
+    "1218": {
+      "reason": null,
+      "probabilities": [
+        0.9139271974563599,
+        0.07552715390920639,
+        0.010545648634433746
+      ]
+    },
+    "1220": {
+      "reason": null,
+      "probabilities": [
+        0.7732742428779602,
+        0.20645548403263092,
+        0.020270220935344696
+      ]
+    },
+    "1221": {
+      "reason": null,
+      "probabilities": [
+        0.004974215291440487,
+        0.0625537559390068,
+        0.9324720501899719
+      ]
+    },
+    "1222": {
+      "reason": null,
+      "probabilities": [
+        0.559119462966919,
+        0.41659092903137207,
+        0.024289611726999283
+      ]
+    },
+    "1223": {
+      "reason": null,
+      "probabilities": [
+        0.004051202908158302,
+        0.04901702702045441,
+        0.946931779384613
+      ]
+    },
+    "1224": {
+      "reason": null,
+      "probabilities": [
+        0.7991754412651062,
+        0.19037868082523346,
+        0.010445870459079742
+      ]
+    },
+    "1225": {
+      "reason": null,
+      "probabilities": [
+        0.005472253076732159,
+        0.01975293643772602,
+        0.9747748374938965
+      ]
+    },
+    "1226": {
+      "reason": null,
+      "probabilities": [
+        0.8731329441070557,
+        0.12030559778213501,
+        0.006561459042131901
+      ],
+      "retained_prefix": "The plot seems rushed, relying too heavily on action sequences that don't develop characters or storylines effectively. The pacing can feel rushed, making it difficult to fully engage."
+    },
+    "1227": {
+      "reason": null,
+      "probabilities": [
+        0.0814935490489006,
+        0.8790153861045837,
+        0.03949113190174103
+      ],
+      "retained_prefix": "In the shadow darkened streets of 19th-century London, the supporting cast in **J. G."
+    },
+    "1228": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0036937862168997526,
+        0.055181849747896194,
+        0.941124439239502
+      ]
+    },
+    "1229": {
+      "reason": null,
+      "probabilities": [
+        0.00469178706407547,
+        0.030253564938902855,
+        0.9650546312332153
+      ]
+    },
+    "1230": {
+      "reason": null,
+      "probabilities": [
+        0.16695955395698547,
+        0.6088125109672546,
+        0.2242278754711151
+      ],
+      "retained_prefix": "In the heart of the story lies a plot twist. This little revelation almost got lost in the sea of romance. The twist, however, was so unexpected that it left viewers gasping."
+    },
+    "1231": {
+      "reason": null,
+      "probabilities": [
+        0.07082368433475494,
+        0.3719292879104614,
+        0.5572470426559448
+      ]
+    },
+    "1232": {
+      "reason": null,
+      "probabilities": [
+        0.7901473641395569,
+        0.20204100012779236,
+        0.007811660412698984
+      ]
+    },
+    "1233": {
+      "reason": null,
+      "probabilities": [
+        0.011975494213402271,
+        0.14870452880859375,
+        0.8393200039863586
+      ]
+    },
+    "1234": {
+      "reason": null,
+      "probabilities": [
+        0.8902784585952759,
+        0.10288256406784058,
+        0.006839013658463955
+      ]
+    },
+    "1235": {
+      "reason": null,
+      "probabilities": [
+        0.01338281948119402,
+        0.17270392179489136,
+        0.8139132261276245
+      ]
+    },
+    "1236": {
+      "reason": null,
+      "probabilities": [
+        0.753459632396698,
+        0.2279539704322815,
+        0.018586445599794388
+      ],
+      "retained_prefix": "Despite the grim exterior, the atmosphere underpinning \"Kafka on the Line\" is decidedly chilling and tense."
+    },
+    "1237": {
+      "reason": null,
+      "probabilities": [
+        0.04090774431824684,
+        0.6701180338859558,
+        0.28897422552108765
+      ],
+      "retained_prefix": "A team of thieves, each with a unique backstory, narrowly escaped discovery; their quick thinking kept them alive..."
+    },
+    "1238": {
+      "reason": null,
+      "probabilities": [
+        0.8613500595092773,
+        0.12004619836807251,
+        0.018603775650262833
+      ],
+      "retained_prefix": "The comedic timing was so off-kilter, it broke my heart. It was like watching an old movie on television rather than having the latest sci-fi masterpiece come to life."
+    },
+    "1240": {
+      "reason": null,
+      "probabilities": [
+        0.9275687336921692,
+        0.06566222757101059,
+        0.006769024766981602
+      ],
+      "retained_prefix": "It was a letdown seeing the adapted version of my usual family comedy. The adaptation fell flat, lacking the emotional depth of the original."
+    },
+    "1241": {
+      "reason": null,
+      "probabilities": [
+        0.11628566682338715,
+        0.829894483089447,
+        0.05381987243890762
+      ],
+      "retained_prefix": "In the neon-lit streets of the ancient city, sunlight filtered through ancient windows, casting eerie silhouettes against the flickering lamplight."
+    },
+    "1242": {
+      "reason": null,
+      "probabilities": [
+        0.8354043364524841,
+        0.15080289542675018,
+        0.013792850077152252
+      ],
+      "retained_prefix": "In one of those dreary urban dives filled with sturgisties and spiky pinstripe coats, the suspense fell flat like an unseasoned spring flower."
+    },
+    "1243": {
+      "reason": null,
+      "probabilities": [
+        0.006329928524792194,
+        0.2727007269859314,
+        0.7209693193435669
+      ],
+      "retained_prefix": "In this captivating sports tale, Michael Blodgett delivers a nuanced portrayal of a struggling center, showcasing unlikethesportplayer’s vulnerability and raw determination."
+    },
+    "1244": {
+      "reason": null,
+      "probabilities": [
+        0.9197104573249817,
+        0.07553425431251526,
+        0.0047553544864058495
+      ]
+    },
+    "1245": {
+      "reason": null,
+      "probabilities": [
+        0.7234771251678467,
+        0.25707194209098816,
+        0.019450927153229713
+      ],
+      "retained_prefix": "In the heartrending narrative, Detective Finnigan's grief is palpable, his eyes widening when grief hits him."
+    },
+    "1246": {
+      "reason": null,
+      "probabilities": [
+        0.8164385557174683,
+        0.17239128053188324,
+        0.011170086450874805
+      ]
+    },
+    "1248": {
+      "reason": null,
+      "probabilities": [
+        0.7159610986709595,
+        0.2725255787372589,
+        0.01151334773749113
+      ],
+      "retained_prefix": "The main characters, though friendly, could never truly understand each other's perspectives due to their differing life experiences and values – making their attempts to forge closer bonds predictable and uninspired."
+    },
+    "1249": {
+      "reason": null,
+      "probabilities": [
+        0.009097928181290627,
+        0.028070399537682533,
+        0.9628316164016724
+      ]
+    },
+    "1250": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.00412107165902853,
+        0.12784366309642792,
+        0.8680353164672852
+      ],
+      "retained_prefix": "In his daring heist thriller, **Benjamin Stoute** manages to blend comedy with action perfectly, leaving audiences laughing at his schemes and acting as if they were real life."
+    },
+    "1251": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8161136507987976,
+        0.17511795461177826,
+        0.008768397383391857
+      ],
+      "retained_prefix": "In the depths of the wasteland, a lone driver navigates the treacherous terrain, his gaze fixated upon a hunched figure sobbing nearby."
+    },
+    "1252": {
+      "reason": null,
+      "probabilities": [
+        0.8519648909568787,
+        0.1305398941040039,
+        0.01749521866440773
+      ]
+    },
+    "1253": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.810429573059082,
+        0.18187843263149261,
+        0.007692049257457256
+      ],
+      "retained_prefix": "The film's plot twist was too abrupt, creating too much confusion. This slowed down the pacing significantly, making it difficult for viewers to grasp the connection between key events."
+    },
+    "1254": {
+      "reason": null,
+      "probabilities": [
+        0.21086561679840088,
+        0.7627437710762024,
+        0.02639058232307434
+      ],
+      "retained_prefix": "In the opening scene of \"Detective Kink,\" a pair of perplexed detectives are brought before Chief Inspector Zane as they're accused of a crime they'd never been involved in."
+    },
+    "1255": {
+      "reason": null,
+      "probabilities": [
+        0.6176083087921143,
+        0.2512977719306946,
+        0.13109393417835236
+      ],
+      "retained_prefix": "In all the horror, I’ve found a masterpiece of film sorrow. A heartbreaking story that sends shivers down your spine."
+    },
+    "1257": {
+      "reason": null,
+      "probabilities": [
+        0.0033299759961664677,
+        0.016492856666445732,
+        0.9801771640777588
+      ]
+    },
+    "1258": {
+      "reason": null,
+      "probabilities": [
+        0.8472446203231812,
+        0.14243705570697784,
+        0.010318259708583355
+      ]
+    },
+    "1259": {
+      "reason": null,
+      "probabilities": [
+        0.005156182684004307,
+        0.025883423164486885,
+        0.9689604043960571
+      ]
+    },
+    "1260": {
+      "reason": null,
+      "probabilities": [
+        0.9199379682540894,
+        0.07282356917858124,
+        0.007238463964313269
+      ]
+    },
+    "1261": {
+      "reason": null,
+      "probabilities": [
+        0.0027410315815359354,
+        0.048407431691884995,
+        0.9488515853881836
+      ]
+    },
+    "1262": {
+      "reason": null,
+      "probabilities": [
+        0.843697726726532,
+        0.14680115878582,
+        0.00950110424309969
+      ],
+      "retained_prefix": "In the heart-pounding journey of \"The Shadow Within,\" the animated feature feels hollow, as the characters' emotional wounds are so deeply stitched within them."
+    },
+    "1263": {
+      "reason": null,
+      "probabilities": [
+        0.7161508798599243,
+        0.2590671479701996,
+        0.024781987071037292
+      ]
+    },
+    "1264": {
+      "reason": null,
+      "probabilities": [
+        0.04094494879245758,
+        0.4080370366573334,
+        0.5510179996490479
+      ],
+      "retained_prefix": "It would have been nice if the script had been more engaging so that our characters could truly be seen as well as heard."
+    },
+    "1265": {
+      "reason": null,
+      "probabilities": [
+        0.003982600290328264,
+        0.04391433671116829,
+        0.9521030783653259
+      ],
+      "retained_prefix": "Opening: The stage direction was clear; the visuals were richly rendered."
+    },
+    "1266": {
+      "reason": null,
+      "probabilities": [
+        0.8211918473243713,
+        0.1607397347688675,
+        0.018068447709083557
+      ],
+      "retained_prefix": "A filmmaker's flair rarely matches its delivery. This musical, though inventive, fails to live up to what is expected—comic timing at its finest."
+    },
+    "1268": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.004387267865240574,
+        0.1612568497657776,
+        0.8343559503555298
+      ],
+      "retained_prefix": "In the heart of a world of sport, here we find an underdog that finds himself on equal footing with stars!"
+    },
+    "1269": {
+      "reason": null,
+      "probabilities": [
+        0.1799324005842209,
+        0.7217413187026978,
+        0.09832624346017838
+      ],
+      "retained_prefix": "Directors should choose between realism and over-the-top flair cautiously, aiming for the middle ground rather than extreme innovation. Some choose outright homage to classic Hollywood techniques. But watch out!"
+    },
+    "1270": {
+      "reason": null,
+      "probabilities": [
+        0.9351813197135925,
+        0.059570010751485825,
+        0.00524869142100215
+      ],
+      "retained_prefix": "It was suffocatingly oppressive from start to finish. The cinematography was dark and somber, overshadowing the raw emotional content."
+    },
+    "1271": {
+      "reason": null,
+      "probabilities": [
+        0.002893578726798296,
+        0.02226218581199646,
+        0.9748442769050598
+      ]
+    },
+    "1272": {
+      "reason": null,
+      "probabilities": [
+        0.7133448719978333,
+        0.2583176791667938,
+        0.028337517753243446
+      ],
+      "retained_prefix": "The opening scene of **\"Mystic Mountain Hare's Adventure\"** felt like a dream gone wrong."
+    },
+    "1273": {
+      "reason": null,
+      "probabilities": [
+        0.002488938393071294,
+        0.01569967158138752,
+        0.9818113446235657
+      ],
+      "retained_prefix": "Sweet surprises unfold, ensuring your heart will pulse in delight; pace should move quickly but with gentle grace, making every moment an exquisite flow."
+    },
+    "1274": {
+      "reason": null,
+      "probabilities": [
+        0.739203691482544,
+        0.25117895007133484,
+        0.009617340750992298
+      ]
+    },
+    "1275": {
+      "reason": null,
+      "probabilities": [
+        0.0024418942630290985,
+        0.009924526326358318,
+        0.9876335859298706
+      ]
+    },
+    "1276": {
+      "reason": null,
+      "probabilities": [
+        0.8409504890441895,
+        0.15167030692100525,
+        0.007379193790256977
+      ]
+    },
+    "1277": {
+      "reason": null,
+      "probabilities": [
+        0.011230768635869026,
+        0.04769374802708626,
+        0.9410755038261414
+      ],
+      "retained_prefix": "The camerawork captures the essence of the game flawlessly; the transitions are seamless, painting the moment vividly."
+    },
+    "1278": {
+      "reason": null,
+      "probabilities": [
+        0.7232484221458435,
+        0.2659207880496979,
+        0.010830789804458618
+      ],
+      "retained_prefix": "The protagonist's sudden and profound loss weighed heavily on Elena."
+    },
+    "1279": {
+      "reason": null,
+      "probabilities": [
+        0.01446913368999958,
+        0.1453666090965271,
+        0.8401642441749573
+      ]
+    }
+  }
+}

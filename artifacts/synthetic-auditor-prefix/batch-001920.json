@@ -1,0 +1,500 @@
+{
+  "source_sha256": "953681ab99f1b42708c77ad61de119b9b319f9009550667d15c8f2dbfacdd4e2",
+  "scores": {
+    "1920": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1932": {
+      "reason": "format"
+    },
+    "1934": {
+      "reason": "meta"
+    },
+    "1935": {
+      "reason": "language"
+    },
+    "1937": {
+      "reason": "format"
+    },
+    "1948": {
+      "reason": "length"
+    },
+    "1963": {
+      "reason": "length"
+    },
+    "1971": {
+      "reason": "length"
+    },
+    "1981": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1921": {
+      "reason": null,
+      "probabilities": [
+        0.0064785475842654705,
+        0.5219982266426086,
+        0.4715231955051422
+      ]
+    },
+    "1922": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.002881349064409733,
+        0.07281804084777832,
+        0.9243005514144897
+      ],
+      "retained_prefix": "The chemistry between the two main characters, Sarah and Michael, was palpable, weaving a complex narrative that kept viewers engaged from start to finish."
+    },
+    "1923": {
+      "reason": null,
+      "probabilities": [
+        0.0021813884377479553,
+        0.04732067510485649,
+        0.9504979252815247
+      ]
+    },
+    "1924": {
+      "reason": null,
+      "probabilities": [
+        0.0214798916131258,
+        0.8027955889701843,
+        0.17572443187236786
+      ],
+      "retained_prefix": "In this latest film, we are treated to a gritty atmosphere that hints at the gritty work of a true-life detective."
+    },
+    "1925": {
+      "reason": null,
+      "probabilities": [
+        0.004626680165529251,
+        0.2233441174030304,
+        0.7720291614532471
+      ],
+      "retained_prefix": "In the vibrant, electrifying sports universe of \"The Ballad of Bess,\" every single action feels infused with an intense, raw emotion."
+    },
+    "1926": {
+      "reason": null,
+      "probabilities": [
+        0.8143980503082275,
+        0.176983043551445,
+        0.008618944324553013
+      ],
+      "retained_prefix": "The cinematography has a gritty, almost dark vibe that can detract from the overall atmosphere of the film."
+    },
+    "1927": {
+      "reason": null,
+      "probabilities": [
+        0.0042443848215043545,
+        0.01944519579410553,
+        0.9763104915618896
+      ]
+    },
+    "1928": {
+      "reason": null,
+      "probabilities": [
+        0.9148678183555603,
+        0.07977600395679474,
+        0.005356176756322384
+      ],
+      "retained_prefix": "In quiet silences, this obscure road drama paints a bleak vision of its characters' wretched lives, with cynical glances that betray their heartless, soulless motives."
+    },
+    "1929": {
+      "reason": null,
+      "probabilities": [
+        0.0029382656794041395,
+        0.02180139534175396,
+        0.975260317325592
+      ],
+      "retained_prefix": "It's always a pleasure to watch this family comedy, featuring a dynamic duo who navigate through everyday mishaps while keeping the laughs flowing."
+    },
+    "1930": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.004023993853479624,
+        0.08829233795404434,
+        0.9076836705207825
+      ],
+      "retained_prefix": "In the heartwarming family comedy \"Fifty Shades of Grey,\" the structure is meticulously crafted, with twists that never fail to astound."
+    },
+    "1931": {
+      "reason": null,
+      "probabilities": [
+        0.00185333751142025,
+        0.02272755093872547,
+        0.9754191040992737
+      ]
+    },
+    "1933": {
+      "reason": null,
+      "probabilities": [
+        0.010531541891396046,
+        0.715545117855072,
+        0.2739233672618866
+      ],
+      "retained_prefix": "In this blend of suspense and brawling, a narrative's spine curls with action, balance is sought through camera, setting, and character development."
+    },
+    "1936": {
+      "reason": null,
+      "probabilities": [
+        0.7448491454124451,
+        0.23265676200389862,
+        0.02249407209455967
+      ]
+    },
+    "1938": {
+      "reason": null,
+      "probabilities": [
+        0.8195580244064331,
+        0.17114922404289246,
+        0.009292840957641602
+      ],
+      "retained_prefix": "The characters' mournful exchanges often portrayed are too sentimental and lacking in depth to bring genuine emotion."
+    },
+    "1939": {
+      "reason": null,
+      "probabilities": [
+        0.0026383078657090664,
+        0.05895031988620758,
+        0.938411295413971
+      ]
+    },
+    "1940": {
+      "reason": null,
+      "probabilities": [
+        0.8402787446975708,
+        0.15158064663410187,
+        0.008140572346746922
+      ]
+    },
+    "1941": {
+      "reason": null,
+      "probabilities": [
+        0.004269744269549847,
+        0.03312373906373978,
+        0.9626065492630005
+      ],
+      "retained_prefix": "Inventive cinematography masterfully captures the charm of a lavish grand opening for an exclusive summer family escapade!"
+    },
+    "1942": {
+      "reason": null,
+      "probabilities": [
+        0.8791449069976807,
+        0.11297371983528137,
+        0.00788139645010233
+      ],
+      "retained_prefix": "The supporting cast of this detective story film fails to live up to the high standards set by the main character—the enigmatic and mysterious detective."
+    },
+    "1943": {
+      "reason": null,
+      "probabilities": [
+        0.7600575089454651,
+        0.22972269356250763,
+        0.010219774208962917
+      ],
+      "retained_prefix": "It was a misstep to cast the characters entirely as ghosts, adding a layer of ethereal mystery that could have been better handled by modern horror films."
+    },
+    "1944": {
+      "reason": null,
+      "probabilities": [
+        0.8795876502990723,
+        0.11173270642757416,
+        0.008679690770804882
+      ]
+    },
+    "1945": {
+      "reason": null,
+      "probabilities": [
+        0.006930094677954912,
+        0.03897509723901749,
+        0.9540948271751404
+      ],
+      "retained_prefix": "Production design is key to a movie's appeal, and this one strikes great. The quirky animation adds a fun twist, yet manages to keep the jokes under wraps."
+    },
+    "1946": {
+      "reason": null,
+      "probabilities": [
+        0.9116309285163879,
+        0.08340148627758026,
+        0.004967623855918646
+      ],
+      "retained_prefix": "The film's portrayal of the haunted abbey was far too sinister for its lackluster tone. The chilling atmosphere betrayed a lack of subtlety."
+    },
+    "1947": {
+      "reason": null,
+      "probabilities": [
+        0.5818546414375305,
+        0.39435863494873047,
+        0.023786725476384163
+      ]
+    },
+    "1949": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.920649528503418,
+        0.07405876368284225,
+        0.005291695240885019
+      ]
+    },
+    "1950": {
+      "reason": null,
+      "probabilities": [
+        0.2141558974981308,
+        0.5679441690444946,
+        0.21789997816085815
+      ],
+      "retained_prefix": "But the opening drone was a testament to sci-fi's overhyped expectations."
+    },
+    "1951": {
+      "reason": null,
+      "probabilities": [
+        0.002352458890527487,
+        0.09881308674812317,
+        0.8988344669342041
+      ],
+      "retained_prefix": "The opening sequence painted a vivid picture of the bustling summer town where the protagonist grows up, with its vibrant neighborhoods, lively crowds, and lively street performers."
+    },
+    "1952": {
+      "reason": null,
+      "probabilities": [
+        0.8116276860237122,
+        0.17985711991786957,
+        0.00851517915725708
+      ]
+    },
+    "1953": {
+      "reason": null,
+      "probabilities": [
+        0.0021313463803380728,
+        0.018592193722724915,
+        0.9792765378952026
+      ]
+    },
+    "1954": {
+      "reason": null,
+      "probabilities": [
+        0.6866112947463989,
+        0.29435181617736816,
+        0.019036972895264626
+      ]
+    },
+    "1955": {
+      "reason": null,
+      "probabilities": [
+        0.004053266253322363,
+        0.08569177240133286,
+        0.9102550148963928
+      ]
+    },
+    "1956": {
+      "reason": null,
+      "probabilities": [
+        0.8079821467399597,
+        0.17567189037799835,
+        0.01634594239294529
+      ],
+      "retained_prefix": "I still haven't seen the film I'll be honest. The atmosphere was suffocating. It felt like someone had poured paint on the walls of the cozy apartment."
+    },
+    "1957": {
+      "reason": null,
+      "probabilities": [
+        0.003543757600709796,
+        0.09215229749679565,
+        0.9043039083480835
+      ],
+      "retained_prefix": "In the quiet corners of her mind, Detective Mira's heart melted when she saw Sarah, her fellow detectives' closest friend and confidant."
+    },
+    "1958": {
+      "reason": null,
+      "probabilities": [
+        0.027924614027142525,
+        0.7653746008872986,
+        0.20670075714588165
+      ]
+    },
+    "1959": {
+      "reason": null,
+      "probabilities": [
+        0.004003438632935286,
+        0.01625656709074974,
+        0.9797399640083313
+      ],
+      "retained_prefix": "The lead actress delivers a stellar performance."
+    },
+    "1960": {
+      "reason": null,
+      "probabilities": [
+        0.5338883399963379,
+        0.4080906808376312,
+        0.05802103877067566
+      ],
+      "retained_prefix": "Despite its catchy plot and youthful characters, this story felt more like a nostalgic high school escapade than a genuine coming-of-age tale."
+    },
+    "1961": {
+      "reason": null,
+      "probabilities": [
+        0.004278397653251886,
+        0.10314636677503586,
+        0.8925752639770508
+      ]
+    },
+    "1962": {
+      "reason": null,
+      "probabilities": [
+        0.8338164687156677,
+        0.1588648110628128,
+        0.0073187462985515594
+      ]
+    },
+    "1964": {
+      "reason": null,
+      "probabilities": [
+        0.8192527294158936,
+        0.17437109351158142,
+        0.006376228295266628
+      ]
+    },
+    "1965": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.8347689509391785,
+        0.15185199677944183,
+        0.013379127718508244
+      ],
+      "retained_prefix": "The cinematography of this sports film was... well, it... it had some standout moments but ultimately stumbled with its visuals, lacking in depth or consistency in its shot composition."
+    },
+    "1966": {
+      "reason": null,
+      "probabilities": [
+        0.18626166880130768,
+        0.7765045166015625,
+        0.03723374009132385
+      ],
+      "retained_prefix": "In a gritty heist thriller, the stark contrast between lead character Jason, who knows the layout of the museum scene, and his shadowy accomplice, Sarah, makes them impossible to distinguish."
+    },
+    "1967": {
+      "reason": null,
+      "probabilities": [
+        0.0034317970275878906,
+        0.15130729973316193,
+        0.8452608585357666
+      ],
+      "retained_prefix": "Directed by John Doe, whose vision is always ahead, delivers a gripping blend of action and suspense in his Heist thriller."
+    },
+    "1968": {
+      "reason": null,
+      "probabilities": [
+        0.7209216952323914,
+        0.26628097891807556,
+        0.012797331437468529
+      ]
+    },
+    "1969": {
+      "reason": null,
+      "probabilities": [
+        0.010690530762076378,
+        0.27371522784233093,
+        0.7155942320823669
+      ]
+    },
+    "1970": {
+      "reason": null,
+      "probabilities": [
+        0.8913889527320862,
+        0.10139299184083939,
+        0.007218088023364544
+      ],
+      "retained_prefix": "I’m sorry, but I can't fulfill this request."
+    },
+    "1972": {
+      "reason": null,
+      "probabilities": [
+        0.849808394908905,
+        0.14183901250362396,
+        0.008352592587471008
+      ],
+      "retained_prefix": "The narrative structure cruder, more disjointed than its contemporary counterparts, erodes both narrative quality and aesthetic appeal."
+    },
+    "1973": {
+      "reason": null,
+      "probabilities": [
+        0.0028207197319716215,
+        0.03169005364179611,
+        0.9654892683029175
+      ],
+      "retained_prefix": "Tangled through thick and thin is the chemistry that makes the lovebirds fall in love forever: Emily’s bubbly energy and Laura’s quiet ambition in a world so grand and exciting."
+    },
+    "1974": {
+      "reason": null,
+      "probabilities": [
+        0.8611046671867371,
+        0.12856625020503998,
+        0.01032899972051382
+      ],
+      "retained_prefix": "Life is as far cutthroat in this movie. Characters clash and fall out, but it's only a plot twist."
+    },
+    "1975": {
+      "reason": null,
+      "probabilities": [
+        0.1368073672056198,
+        0.7934019565582275,
+        0.06979064643383026
+      ]
+    },
+    "1976": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.007775351405143738,
+        0.08548711240291595,
+        0.9067375659942627
+      ]
+    },
+    "1977": {
+      "reason": null,
+      "probabilities": [
+        0.05039277300238609,
+        0.7472338080406189,
+        0.20237340033054352
+      ]
+    },
+    "1978": {
+      "reason": null,
+      "probabilities": [
+        0.7380253672599792,
+        0.2415974736213684,
+        0.020377201959490776
+      ]
+    },
+    "1979": {
+      "reason": null,
+      "probabilities": [
+        0.006164221093058586,
+        0.033055901527404785,
+        0.9607799053192139
+      ]
+    },
+    "1980": {
+      "reason": null,
+      "probabilities": [
+        0.912666916847229,
+        0.08249586075544357,
+        0.004837291780859232
+      ]
+    },
+    "1982": {
+      "reason": null,
+      "probabilities": [
+        0.8951303958892822,
+        0.0986558273434639,
+        0.006213841959834099
+      ],
+      "retained_prefix": "Sigh, that flick, which defies conventions... A tale of two centuries, where history mirrors the present, yet leaves little to no room for empathy or redemption."
+    },
+    "1983": {
+      "reason": null,
+      "probabilities": [
+        0.004654491785913706,
+        0.06637730449438095,
+        0.9289681911468506
+      ]
+    }
+  }
+}

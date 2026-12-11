@@ -1,0 +1,483 @@
+{
+  "source_sha256": "949744dc738ec37df9de0cdbda447cc0600f9d6f232c48699de73ee07dcb050e",
+  "scores": {
+    "769": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "777": {
+      "reason": "length"
+    },
+    "779": {
+      "reason": "format"
+    },
+    "783": {
+      "reason": "format"
+    },
+    "785": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "800": {
+      "reason": "language"
+    },
+    "801": {
+      "reason": "format"
+    },
+    "805": {
+      "reason": "length"
+    },
+    "811": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "819": {
+      "reason": "length"
+    },
+    "828": {
+      "reason": "format"
+    },
+    "768": {
+      "reason": null,
+      "probabilities": [
+        0.8958290815353394,
+        0.09333804994821548,
+        0.01083293929696083
+      ]
+    },
+    "770": {
+      "reason": null,
+      "probabilities": [
+        0.9154061675071716,
+        0.07793289422988892,
+        0.0066610355861485004
+      ],
+      "retained_prefix": "The cinematography here falls flat, with dull shadows and shallow compositions that create a lackluster atmosphere. The pacing is antiquated, dragging out scenes unnecessary given their importance."
+    },
+    "771": {
+      "reason": null,
+      "probabilities": [
+        0.0027753973845392466,
+        0.02630755677819252,
+        0.9709171056747437
+      ]
+    },
+    "772": {
+      "reason": null,
+      "probabilities": [
+        0.8548840880393982,
+        0.13835448026657104,
+        0.006761438213288784
+      ]
+    },
+    "773": {
+      "reason": null,
+      "probabilities": [
+        0.6995795965194702,
+        0.2549305856227875,
+        0.0454898327589035
+      ]
+    },
+    "774": {
+      "reason": null,
+      "probabilities": [
+        0.4039067327976227,
+        0.42579323053359985,
+        0.1702999472618103
+      ],
+      "retained_prefix": "This 30-minute thriller unfolds in a sweltering stadium, where a heartbreakingly brilliant athlete confronts a relentless opponent, leading to epic tragedy."
+    },
+    "775": {
+      "reason": null,
+      "probabilities": [
+        0.0037022540345788,
+        0.060223519802093506,
+        0.9360742568969727
+      ]
+    },
+    "776": {
+      "reason": null,
+      "probabilities": [
+        0.7739741206169128,
+        0.21071170270442963,
+        0.015314127318561077
+      ],
+      "retained_prefix": "The cinematography in this sports film seemed outdated even for high-end productions."
+    },
+    "778": {
+      "reason": null,
+      "probabilities": [
+        0.6027703285217285,
+        0.3636779189109802,
+        0.03355170786380768
+      ],
+      "retained_prefix": "In the unflinching depiction of Ahab’s determination to catch the whale, the timid first year struggled, feeling like a mere child."
+    },
+    "780": {
+      "reason": null,
+      "probabilities": [
+        0.8412334322929382,
+        0.15094038844108582,
+        0.007826215587556362
+      ]
+    },
+    "781": {
+      "reason": null,
+      "probabilities": [
+        0.0038052413146942854,
+        0.019332807511091232,
+        0.9768620133399963
+      ]
+    },
+    "782": {
+      "reason": null,
+      "probabilities": [
+        0.5061424374580383,
+        0.37331879138946533,
+        0.12053883075714111
+      ],
+      "retained_prefix": "The supporting cast, while integral to the plot, often feels less than inspiring compared to the main hero. Few actors could equal the dedication and resilience showcased by our seasoned team members."
+    },
+    "784": {
+      "reason": null,
+      "probabilities": [
+        0.740325927734375,
+        0.23684810101985931,
+        0.02282591164112091
+      ],
+      "retained_prefix": "In this sports flick, the cinematography struggles with realism, missing subtle nuances that detract from the overall sense of energy and excitement."
+    },
+    "786": {
+      "reason": null,
+      "probabilities": [
+        0.8028002977371216,
+        0.17384472489356995,
+        0.023354901000857353
+      ]
+    },
+    "787": {
+      "reason": null,
+      "probabilities": [
+        0.003707492956891656,
+        0.025484859943389893,
+        0.9708076119422913
+      ],
+      "retained_prefix": "In this visually stunning animation, the visuals are so lifelike that the actors’ movements appear almost organic, blending seamlessly with the natural world."
+    },
+    "788": {
+      "reason": null,
+      "probabilities": [
+        0.8748069405555725,
+        0.11716266721487045,
+        0.00803037453442812
+      ],
+      "retained_prefix": "Inexplicably, the cinematography fails to match the epic set pieces perfectly. The stark black and white sequences evoke a sense of mystery yet, perhaps, a cold desperation."
+    },
+    "789": {
+      "reason": null,
+      "probabilities": [
+        0.06335795670747757,
+        0.576738715171814,
+        0.35990339517593384
+      ]
+    },
+    "790": {
+      "reason": null,
+      "probabilities": [
+        0.9057203531265259,
+        0.08771012723445892,
+        0.006569559220224619
+      ]
+    },
+    "791": {
+      "reason": null,
+      "probabilities": [
+        0.015338869765400887,
+        0.17495565116405487,
+        0.8097054958343506
+      ]
+    },
+    "792": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0029518732335418463,
+        0.052560798823833466,
+        0.9444873332977295
+      ],
+      "retained_prefix": "In the hands of David Fincher and Christopher Walken, \"Pilot\" presents breathtaking screen space and the perfect mix of grittiness and romance for the time."
+    },
+    "793": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.881587564945221,
+        0.11172539740800858,
+        0.0066870166920125484
+      ],
+      "retained_prefix": "The plot thickening seems far-fetched, not at all plausible. No, it's not a typical Western adventure. The setting is remote, and the landscape mysterious yet oppressive."
+    },
+    "794": {
+      "reason": null,
+      "probabilities": [
+        0.8714891076087952,
+        0.12104965001344681,
+        0.007461289409548044
+      ]
+    },
+    "795": {
+      "reason": null,
+      "probabilities": [
+        0.002139331540092826,
+        0.02296348847448826,
+        0.9748971462249756
+      ]
+    },
+    "796": {
+      "reason": null,
+      "probabilities": [
+        0.8858348727226257,
+        0.10695619136095047,
+        0.007209029048681259
+      ],
+      "retained_prefix": "Director fails to capture dramatic impact with simplistic action sequences or overused action shots... Instead, she renders the scene so mechanical it lacks depth in conflict resolution..."
+    },
+    "797": {
+      "reason": null,
+      "probabilities": [
+        0.019795706495642662,
+        0.8058294653892517,
+        0.17437484860420227
+      ],
+      "retained_prefix": "As Charlie and Jordan explored this labyrinthine world of themes and characters, their dynamic dialogue became as intricate as the gears of a well-oiled machine."
+    },
+    "798": {
+      "reason": null,
+      "probabilities": [
+        0.7103721499443054,
+        0.26761478185653687,
+        0.0220131017267704
+      ]
+    },
+    "799": {
+      "reason": null,
+      "probabilities": [
+        0.007944817654788494,
+        0.05631283298134804,
+        0.9357423186302185
+      ]
+    },
+    "802": {
+      "reason": null,
+      "probabilities": [
+        0.8308367729187012,
+        0.16140998899936676,
+        0.0077533358708024025
+      ]
+    },
+    "803": {
+      "reason": null,
+      "probabilities": [
+        0.0033229694236069918,
+        0.03628208860754967,
+        0.9603949189186096
+      ],
+      "retained_prefix": "In this new animated feature, the animation style is both mesmerizing and intriguing, capturing the essence of a foreign language with precision."
+    },
+    "804": {
+      "reason": null,
+      "probabilities": [
+        0.9162271022796631,
+        0.07746417075395584,
+        0.0063087223097682
+      ]
+    },
+    "806": {
+      "reason": null,
+      "probabilities": [
+        0.9151812195777893,
+        0.07846023887395859,
+        0.006358559243381023
+      ]
+    },
+    "807": {
+      "reason": null,
+      "probabilities": [
+        0.006641609128564596,
+        0.05501485615968704,
+        0.9383435249328613
+      ]
+    },
+    "808": {
+      "reason": null,
+      "probabilities": [
+        0.4548664391040802,
+        0.4333544075489044,
+        0.1117791160941124
+      ],
+      "retained_prefix": "Despite its vibrant visuals and engaging storyline, \"Friendship's Edge\" doesn't measure up on screen to its intended message about the importance of being true friends."
+    },
+    "809": {
+      "reason": null,
+      "probabilities": [
+        0.003377798479050398,
+        0.026667628437280655,
+        0.9699546098709106
+      ]
+    },
+    "810": {
+      "reason": null,
+      "probabilities": [
+        0.88972407579422,
+        0.10381460934877396,
+        0.006461235694587231
+      ]
+    },
+    "812": {
+      "reason": null,
+      "probabilities": [
+        0.011962821707129478,
+        0.5117699503898621,
+        0.47626715898513794
+      ]
+    },
+    "813": {
+      "reason": null,
+      "probabilities": [
+        0.005320357624441385,
+        0.022937949746847153,
+        0.9717417359352112
+      ]
+    },
+    "814": {
+      "reason": null,
+      "probabilities": [
+        0.7637441158294678,
+        0.2255881130695343,
+        0.010667812079191208
+      ]
+    },
+    "815": {
+      "reason": null,
+      "probabilities": [
+        0.5602392554283142,
+        0.4141417443752289,
+        0.025619037449359894
+      ]
+    },
+    "816": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.004026554059237242,
+        0.10284610092639923,
+        0.8931273221969604
+      ],
+      "retained_prefix": "As the camera pans into the lush, green valley below, we witness the serene beauty of nature gently swaying under the early morning light."
+    },
+    "817": {
+      "reason": null,
+      "probabilities": [
+        0.005014902912080288,
+        0.045071784406900406,
+        0.9499132633209229
+      ]
+    },
+    "818": {
+      "reason": null,
+      "probabilities": [
+        0.9158973097801208,
+        0.07583003491163254,
+        0.008272729814052582
+      ],
+      "retained_prefix": "The plot was predictable at best, with the main characters’ actions failing to fully elicit laughter."
+    },
+    "820": {
+      "reason": null,
+      "probabilities": [
+        0.859518826007843,
+        0.1267157346010208,
+        0.013765441253781319
+      ],
+      "retained_prefix": "The animation was over-the-top but fell short of expectations, its visual style felt too grand while the storyline lacked depth and character growth."
+    },
+    "821": {
+      "reason": null,
+      "probabilities": [
+        0.003606602316722274,
+        0.020540259778499603,
+        0.9758530855178833
+      ]
+    },
+    "822": {
+      "reason": null,
+      "probabilities": [
+        0.6971773505210876,
+        0.2803104817867279,
+        0.02251218445599079
+      ],
+      "retained_prefix": "Despite its stylish cinematography, the editing was notably jarring in this silent, noir-like film."
+    },
+    "823": {
+      "reason": null,
+      "probabilities": [
+        0.0036530625075101852,
+        0.13432079553604126,
+        0.8620262145996094
+      ],
+      "retained_prefix": "In this animated adventure, the filmmakers seamlessly meld old-world charm with futuristic marvels, seamlessly blending the mundane with the extraordinary."
+    },
+    "824": {
+      "reason": null,
+      "probabilities": [
+        0.33345580101013184,
+        0.6230486631393433,
+        0.043495576828718185
+      ]
+    },
+    "825": {
+      "reason": null,
+      "probabilities": [
+        0.005734785459935665,
+        0.13400547206401825,
+        0.8602597713470459
+      ]
+    },
+    "826": {
+      "reason": null,
+      "probabilities": [
+        0.6432348489761353,
+        0.3163452744483948,
+        0.04041987285017967
+      ],
+      "retained_prefix": "Finally, we're presented with the shocking final moments of \"Heist\", a movie that has us wondering whether heists and espionage are even possible in our world."
+    },
+    "827": {
+      "reason": null,
+      "probabilities": [
+        0.0033442573621869087,
+        0.023945972323417664,
+        0.9727097749710083
+      ]
+    },
+    "829": {
+      "reason": null,
+      "probabilities": [
+        0.006013288162648678,
+        0.05396353825926781,
+        0.9400231838226318
+      ]
+    },
+    "830": {
+      "reason": null,
+      "probabilities": [
+        0.7592649459838867,
+        0.22396409511566162,
+        0.016770964488387108
+      ]
+    },
+    "831": {
+      "reason": null,
+      "probabilities": [
+        0.004253324121236801,
+        0.07194646447896957,
+        0.9238001704216003
+      ],
+      "retained_prefix": "Immerse yourself in a mesmerizing world of spectral spirits in this haunting ghost story. The atmosphere creates an ethereal charm, enhancing the haunting tone without overpowering it."
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "n_real": 0,
+  "n_synthetic": 160,
+  "per_class": 80,
+  "sample_hash": "f5b1881e65930e6f7e29b6fd79e4b0b1721d93dd87b5fd084ca97f3e9d708493",
+  "truncated_examples": 0,
+  "n_train": 160,
+  "n_duplicate_texts": 0,
+  "train_val_exact_overlap": 0,
+  "train_test_exact_overlap": 0,
+  "val_test_exact_overlap": 0
+}

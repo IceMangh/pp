@@ -1,0 +1,464 @@
+{
+  "source_sha256": "eb4f319346363172c1956c0bc55df1a1b4ac512997a8f8e64987118fc9ae00d2",
+  "scores": {
+    "2945": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2956": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2957": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2960": {
+      "reason": "language"
+    },
+    "2961": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2965": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2967": {
+      "reason": "length"
+    },
+    "2969": {
+      "reason": "format"
+    },
+    "2970": {
+      "reason": "language"
+    },
+    "2972": {
+      "reason": "meta"
+    },
+    "2979": {
+      "reason": "format"
+    },
+    "2980": {
+      "reason": "length"
+    },
+    "2984": {
+      "reason": "language"
+    },
+    "2987": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2989": {
+      "reason": "format"
+    },
+    "3005": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "2944": {
+      "reason": null,
+      "probabilities": [
+        0.9396772980690002,
+        0.05503859743475914,
+        0.005284142214804888
+      ],
+      "retained_prefix": "The cinematography in this sci-fi flick doesn't deliver. The editing cuts are disjointed, creating a chaotic tableau of cuts that defy comprehension throughout the entire sequence."
+    },
+    "2946": {
+      "reason": null,
+      "probabilities": [
+        0.902854859828949,
+        0.09139666706323624,
+        0.005748425610363483
+      ],
+      "retained_prefix": "The storyline seemed far-fetched at best, making it hard to believe characters could be so out of touch."
+    },
+    "2947": {
+      "reason": null,
+      "probabilities": [
+        0.0070338379591703415,
+        0.07905182987451553,
+        0.9139143824577332
+      ]
+    },
+    "2948": {
+      "reason": null,
+      "probabilities": [
+        0.8429896235466003,
+        0.14813373982906342,
+        0.008876664564013481
+      ]
+    },
+    "2949": {
+      "reason": null,
+      "probabilities": [
+        0.003473589662462473,
+        0.024577926844358444,
+        0.9719484448432922
+      ],
+      "retained_prefix": "In this engaging cartoon, visually stunning animation renders a story like a puzzle, seamlessly navigating through worlds of fantasy, romance, and mystery that's both whimsical and heartwarming."
+    },
+    "2950": {
+      "reason": null,
+      "probabilities": [
+        0.02194325625896454,
+        0.579171895980835,
+        0.39888477325439453
+      ],
+      "retained_prefix": "Adrenaline charges surged as the screen raced towards its conclusion. Characters zoomed through fast-paced action scenes, leaving audiences eager for more than an opening coda."
+    },
+    "2951": {
+      "reason": null,
+      "probabilities": [
+        0.005122889298945665,
+        0.08422975987195969,
+        0.9106473326683044
+      ],
+      "retained_prefix": "For this unorthodox film, the animation beautifully captures the surreal whimsy of a whimsically named world where magic is both a skill and an adventure."
+    },
+    "2952": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.005943236406892538,
+        0.13246963918209076,
+        0.8615871667861938
+      ],
+      "retained_prefix": "The opening sequence’s timing was near-miraculous; the characters’ voices were interlocking seamlessly, weaving through the screen with ease."
+    },
+    "2953": {
+      "reason": null,
+      "probabilities": [
+        0.01307632215321064,
+        0.32986995577812195,
+        0.6570537090301514
+      ]
+    },
+    "2954": {
+      "reason": null,
+      "probabilities": [
+        0.8427079916000366,
+        0.14471636712551117,
+        0.01257564127445221
+      ],
+      "retained_prefix": "The music in the romantic comedy film was poorly chosen. Although it had an attractive sound effect, the mix of catchy dance tunes and heartfelt lyrics didn't enhance the story line as expected."
+    },
+    "2955": {
+      "reason": null,
+      "probabilities": [
+        0.006972005590796471,
+        0.034216225147247314,
+        0.9588118195533752
+      ]
+    },
+    "2958": {
+      "reason": null,
+      "probabilities": [
+        0.3450191915035248,
+        0.6197365522384644,
+        0.03524434566497803
+      ]
+    },
+    "2959": {
+      "reason": null,
+      "probabilities": [
+        0.01851762644946575,
+        0.5574313998222351,
+        0.4240509867668152
+      ],
+      "retained_prefix": "In this debut coming-of-age drama, cinematography captures the spirit of 1950s American realism with deft brushstrokes."
+    },
+    "2962": {
+      "reason": null,
+      "probabilities": [
+        0.7985743880271912,
+        0.1925315260887146,
+        0.008894156664609909
+      ],
+      "retained_prefix": "At a visceral loss, the ghostly apparition's gaze seeped into me as I struggled to reconcile an ambiguous tale of love."
+    },
+    "2963": {
+      "reason": null,
+      "probabilities": [
+        0.004265970550477505,
+        0.08016720414161682,
+        0.9155668020248413
+      ],
+      "retained_prefix": "Jolene Bennett as the main character, portrayed by a strong secondary role, delivers vivid performances."
+    },
+    "2964": {
+      "reason": null,
+      "probabilities": [
+        0.8134111762046814,
+        0.17535775899887085,
+        0.011230983771383762
+      ],
+      "retained_prefix": "The western’s focus on camaraderie overshadowed its realistic portrayal, leading to shallow interactions that lacked sincerity."
+    },
+    "2966": {
+      "reason": null,
+      "probabilities": [
+        0.8604655265808105,
+        0.13092735409736633,
+        0.008607116527855396
+      ],
+      "retained_prefix": "The plot twist was as predictable as a story in an advanced script. The chemistry between the lead actors had run its course and became stale."
+    },
+    "2968": {
+      "reason": null,
+      "probabilities": [
+        0.099288210272789,
+        0.7293664216995239,
+        0.17134536802768707
+      ],
+      "retained_prefix": "It's hard to describe one specific film, but let’s imagine that the documentary captures a stark scene in its most dramatic light."
+    },
+    "2971": {
+      "reason": null,
+      "probabilities": [
+        0.052536316215991974,
+        0.4033339023590088,
+        0.5441298484802246
+      ],
+      "retained_prefix": "In a blend of humor and sorrow, the sporty depiction weaves through a community. Friends in tough times thrive as they navigate their shared struggle."
+    },
+    "2973": {
+      "reason": null,
+      "probabilities": [
+        0.732688307762146,
+        0.24311776459217072,
+        0.024193936958909035
+      ],
+      "retained_prefix": "The silent trap laid by thieves leaves you breathless, revealing a narrative as intricate as a well-deployed heist."
+    },
+    "2974": {
+      "reason": null,
+      "probabilities": [
+        0.7765326499938965,
+        0.21196962893009186,
+        0.01149769313633442
+      ]
+    },
+    "2975": {
+      "reason": null,
+      "probabilities": [
+        0.004941878374665976,
+        0.06875310093164444,
+        0.9263049960136414
+      ]
+    },
+    "2976": {
+      "reason": null,
+      "probabilities": [
+        0.6028828024864197,
+        0.3824707865715027,
+        0.014646385796368122
+      ],
+      "retained_prefix": "The shadows danced under the embers of the old West, threatening to engulf their hearts in another cold chill."
+    },
+    "2977": {
+      "reason": null,
+      "probabilities": [
+        0.003744706744328141,
+        0.013749309815466404,
+        0.9825060367584229
+      ]
+    },
+    "2978": {
+      "reason": null,
+      "probabilities": [
+        0.9241095185279846,
+        0.06895946711301804,
+        0.006930939853191376
+      ]
+    },
+    "2981": {
+      "reason": null,
+      "probabilities": [
+        0.3002244234085083,
+        0.6648153066635132,
+        0.03496025875210762
+      ]
+    },
+    "2982": {
+      "reason": null,
+      "probabilities": [
+        0.5476785898208618,
+        0.43202081322669983,
+        0.020300550386309624
+      ]
+    },
+    "2983": {
+      "reason": null,
+      "probabilities": [
+        0.017623305320739746,
+        0.12139854580163956,
+        0.8609781265258789
+      ]
+    },
+    "2985": {
+      "reason": null,
+      "probabilities": [
+        0.24288132786750793,
+        0.6824837923049927,
+        0.07463488727807999
+      ]
+    },
+    "2986": {
+      "reason": null,
+      "probabilities": [
+        0.7198238968849182,
+        0.2644728720188141,
+        0.015703240409493446
+      ]
+    },
+    "2988": {
+      "reason": null,
+      "probabilities": [
+        0.9245947003364563,
+        0.06988030672073364,
+        0.005525046493858099
+      ],
+      "retained_prefix": "The story's ending was a complete letdown, leaving viewers feeling left out. The resolution felt forced and unnecessary, as the main character disappeared instead of being rescued."
+    },
+    "2990": {
+      "reason": null,
+      "probabilities": [
+        0.6063308715820312,
+        0.33539727330207825,
+        0.058271825313568115
+      ]
+    },
+    "2991": {
+      "reason": null,
+      "probabilities": [
+        0.008364762179553509,
+        0.100970558822155,
+        0.8906646966934204
+      ],
+      "retained_prefix": "The opening cliche of a West Coast frontier story works wonders on its own with the director's choice of humor, blending the overworld with the reality of life there."
+    },
+    "2992": {
+      "reason": null,
+      "probabilities": [
+        0.9248899221420288,
+        0.06849449872970581,
+        0.006615615915507078
+      ],
+      "retained_prefix": "The opening sequence was... forgettable—anachronistic visuals and awkward camera work robbed the film of any semblance of depth or narrative."
+    },
+    "2993": {
+      "reason": null,
+      "probabilities": [
+        0.05469125881791115,
+        0.6836130619049072,
+        0.2616957128047943
+      ]
+    },
+    "2994": {
+      "reason": null,
+      "probabilities": [
+        0.17445580661296844,
+        0.684277355670929,
+        0.1412668079137802
+      ]
+    },
+    "2995": {
+      "reason": null,
+      "probabilities": [
+        0.005579536780714989,
+        0.03949220851063728,
+        0.9549282193183899
+      ]
+    },
+    "2996": {
+      "reason": null,
+      "probabilities": [
+        0.9144952297210693,
+        0.07726473361253738,
+        0.008240033872425556
+      ]
+    },
+    "2997": {
+      "reason": null,
+      "probabilities": [
+        0.003973674960434437,
+        0.04974379763007164,
+        0.9462825059890747
+      ]
+    },
+    "2998": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.013112758286297321,
+        0.15637139976024628,
+        0.8305158615112305
+      ],
+      "retained_prefix": "As the year's most esteemed writer was on top form, this novel is still as dear to many eyes. Yet beneath its polished facade, a mystery suffuses the story."
+    },
+    "2999": {
+      "reason": null,
+      "probabilities": [
+        0.04842907562851906,
+        0.3053434491157532,
+        0.6462274193763733
+      ],
+      "retained_prefix": "No movie is truly perfect; every film has its flaws. However, the journey of \"The Lost Highway\" provides a rare glimpse into a narrative arc that transcends initial expectations."
+    },
+    "3000": {
+      "reason": null,
+      "probabilities": [
+        0.5185462832450867,
+        0.44637832045555115,
+        0.0350753553211689
+      ],
+      "retained_prefix": "Though this narrative is peppered with moments of poetic excellence, it begins to unravel under the director’s decision to confine the plot entirely within a single, dense, and unmoored storyline."
+    },
+    "3001": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.853945255279541,
+        0.13783234357833862,
+        0.008222455158829689
+      ],
+      "retained_prefix": "My detective, Detective Charlie, was a handful of dialogue: the pacing was slow and he often said things out of character; the script felt rushed and lacked depth, rendering the story less engaging."
+    },
+    "3002": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.009873931296169758,
+        0.11169581115245819,
+        0.878430187702179
+      ],
+      "retained_prefix": "As the sun dipped below the horizon, casting a warm glow over the bustling town, the opening scene of \"A Walk with No Shoes\" was both stunningly magical and terrifyingly obvious."
+    },
+    "3003": {
+      "reason": null,
+      "probabilities": [
+        0.15565182268619537,
+        0.4413614869117737,
+        0.40298670530319214
+      ],
+      "retained_prefix": "Grief is a powerful thread that slowly untangles a world so vast and profound that it challenges all notions of beauty and completeness."
+    },
+    "3004": {
+      "reason": null,
+      "probabilities": [
+        0.9252723455429077,
+        0.06769663840532303,
+        0.0070310295559465885
+      ],
+      "retained_prefix": "The lead actor in this heist thriller flopped spectacularly, succumbing to unyielding nerves and incoherent dialogue that kept viewers guessing all night long."
+    },
+    "3006": {
+      "reason": null,
+      "probabilities": [
+        0.4628244638442993,
+        0.5208987593650818,
+        0.016276797279715538
+      ],
+      "retained_prefix": "Silent scenes often obscure character dialogue. The audience, sensing a void, turns their heads to spot the characters' absence, missing even the initial spark of emotion."
+    },
+    "3007": {
+      "reason": null,
+      "probabilities": [
+        0.002752262633293867,
+        0.0239265039563179,
+        0.973321259021759
+      ]
+    }
+  }
+}

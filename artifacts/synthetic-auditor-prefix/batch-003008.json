@@ -1,0 +1,476 @@
+{
+  "source_sha256": "a47e881b1f2150c2091b82c7fa84bc18fe66c442d66a0da6c39ccaf0bed4bd90",
+  "scores": {
+    "3012": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "3023": {
+      "reason": "format"
+    },
+    "3027": {
+      "reason": "length"
+    },
+    "3035": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "3039": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "3044": {
+      "reason": "length"
+    },
+    "3049": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "3050": {
+      "reason": "format"
+    },
+    "3053": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "3057": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "3059": {
+      "reason": "meta"
+    },
+    "3060": {
+      "reason": "language"
+    },
+    "3063": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "3008": {
+      "reason": null,
+      "probabilities": [
+        0.3261807858943939,
+        0.5207489728927612,
+        0.15307024121284485
+      ]
+    },
+    "3009": {
+      "reason": null,
+      "probabilities": [
+        0.007883639074862003,
+        0.3732388913631439,
+        0.6188774704933167
+      ]
+    },
+    "3010": {
+      "reason": null,
+      "probabilities": [
+        0.8776113986968994,
+        0.1142963245511055,
+        0.008092355914413929
+      ]
+    },
+    "3011": {
+      "reason": null,
+      "probabilities": [
+        0.03364374488592148,
+        0.23807880282402039,
+        0.7282773852348328
+      ]
+    },
+    "3013": {
+      "reason": null,
+      "probabilities": [
+        0.0048432075418531895,
+        0.02976231463253498,
+        0.9653944969177246
+      ]
+    },
+    "3014": {
+      "reason": null,
+      "probabilities": [
+        0.8892161250114441,
+        0.10055013000965118,
+        0.010233750566840172
+      ],
+      "retained_prefix": "The atmosphere within feels suffocating, with every scene dragging on like a sluggish river. Timelines flicker fast, cutting through scenes that could have been more satisfying."
+    },
+    "3015": {
+      "reason": null,
+      "probabilities": [
+        0.061542026698589325,
+        0.6118175387382507,
+        0.32664045691490173
+      ],
+      "retained_prefix": "In the lushly stylized, melodramatic world of The Phantom Hourglass, every scene is a poetic whisper set against the backdrop of decaying estates and crumbling streets."
+    },
+    "3016": {
+      "reason": null,
+      "probabilities": [
+        0.6358053088188171,
+        0.33051085472106934,
+        0.0336838997900486
+      ]
+    },
+    "3017": {
+      "reason": null,
+      "probabilities": [
+        0.7576314210891724,
+        0.21403823792934418,
+        0.028330320492386818
+      ],
+      "retained_prefix": "In this charmingly flawed romantic comedy, even the most convoluted plot twists begin as predictable fluff against the cool backdrop of an undersea paradise."
+    },
+    "3018": {
+      "reason": null,
+      "probabilities": [
+        0.14397701621055603,
+        0.3387916088104248,
+        0.5172314047813416
+      ]
+    },
+    "3019": {
+      "reason": null,
+      "probabilities": [
+        0.009236317127943039,
+        0.019274456426501274,
+        0.9714891910552979
+      ],
+      "retained_prefix": "Whew! The cutting was such a masterpiece."
+    },
+    "3020": {
+      "reason": null,
+      "probabilities": [
+        0.6045193672180176,
+        0.3810163736343384,
+        0.01446430291980505
+      ]
+    },
+    "3021": {
+      "reason": null,
+      "probabilities": [
+        0.003694182028993964,
+        0.06845873594284058,
+        0.9278470873832703
+      ]
+    },
+    "3022": {
+      "reason": null,
+      "probabilities": [
+        0.8385035991668701,
+        0.15108513832092285,
+        0.010411309078335762
+      ],
+      "retained_prefix": "Silence permeates the orchestra, its symphony dulled by an air of monotony that belies its lush production values."
+    },
+    "3024": {
+      "reason": null,
+      "probabilities": [
+        0.8732463717460632,
+        0.1174568235874176,
+        0.00929679349064827
+      ],
+      "retained_prefix": "The atmosphere here seemed decidedly unenthusiastic, leading to a sluggish viewing experience that felt like a slow dance around a flickering light."
+    },
+    "3025": {
+      "reason": null,
+      "probabilities": [
+        0.0039671300910413265,
+        0.03737708553671837,
+        0.9586557745933533
+      ],
+      "retained_prefix": "The production design is exemplary, elevating the streets and pavement into a visual feast. The sleek lines and modern hues reflect contemporary styles, inviting viewers into an urban haven."
+    },
+    "3026": {
+      "reason": null,
+      "probabilities": [
+        0.4284903109073639,
+        0.4758618474006653,
+        0.09564781188964844
+      ],
+      "retained_prefix": "In my review of Road Movie from the fictional industry, the storytelling began with captivating visuals but ended abruptly without resolution. The characters were intriguing but the narrative felt unconvincing."
+    },
+    "3028": {
+      "reason": null,
+      "probabilities": [
+        0.9139991402626038,
+        0.07869520783424377,
+        0.007305673789232969
+      ]
+    },
+    "3029": {
+      "reason": null,
+      "probabilities": [
+        0.015451024286448956,
+        0.06554847210645676,
+        0.919000506401062
+      ]
+    },
+    "3030": {
+      "reason": null,
+      "probabilities": [
+        0.4221259355545044,
+        0.40775737166404724,
+        0.17011672258377075
+      ]
+    },
+    "3031": {
+      "reason": null,
+      "probabilities": [
+        0.17416201531887054,
+        0.7674015164375305,
+        0.05843644589185715
+      ]
+    },
+    "3032": {
+      "reason": null,
+      "probabilities": [
+        0.9308169484138489,
+        0.06292491406202316,
+        0.006258124951273203
+      ]
+    },
+    "3033": {
+      "reason": null,
+      "probabilities": [
+        0.0565117672085762,
+        0.49070048332214355,
+        0.4527877867221832
+      ],
+      "retained_prefix": "On the opening montage of their love story, the lead characters were almost entirely animated by the witty monologues of characters such as Kiki, who had a big \"Oh no!"
+    },
+    "3034": {
+      "reason": null,
+      "probabilities": [
+        0.8477403521537781,
+        0.14343182742595673,
+        0.008827798999845982
+      ],
+      "retained_prefix": "Consider a low-budget sci-fi disaster set against the backdrop of a decaying cityscape."
+    },
+    "3036": {
+      "reason": null,
+      "probabilities": [
+        0.05977050960063934,
+        0.2811751365661621,
+        0.6590542793273926
+      ],
+      "retained_prefix": "Despite its intriguing score and talented performances, the filmmaking..."
+    },
+    "3037": {
+      "reason": null,
+      "probabilities": [
+        0.004795925226062536,
+        0.3522496223449707,
+        0.6429544687271118
+      ],
+      "retained_prefix": "In the vivid dream of a seasoned spirit guide's tale, the supporting cast is a dynamic ensemble."
+    },
+    "3038": {
+      "reason": null,
+      "probabilities": [
+        0.8432298302650452,
+        0.14449016749858856,
+        0.012280053459107876
+      ],
+      "retained_prefix": "Director’s choice to obscure reality with hyper-realistic visual effects is frustrating. Cinematic quality never exceeds practical juggling. Audience disengaged because storytelling lacks depth."
+    },
+    "3040": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.009728464297950268,
+        0.18233008682727814,
+        0.8079414367675781
+      ]
+    },
+    "3041": {
+      "reason": null,
+      "probabilities": [
+        0.004020850174129009,
+        0.23484036326408386,
+        0.7611387968063354
+      ]
+    },
+    "3042": {
+      "reason": null,
+      "probabilities": [
+        0.6318310499191284,
+        0.350676566362381,
+        0.017492443323135376
+      ],
+      "retained_prefix": "The central characters might lack depth and nuance. Despite their playful rapport, their interactions can sometimes feel one-dimensional."
+    },
+    "3043": {
+      "reason": null,
+      "probabilities": [
+        0.0024073899257928133,
+        0.021332381293177605,
+        0.976260244846344
+      ]
+    },
+    "3045": {
+      "reason": null,
+      "probabilities": [
+        0.027321109548211098,
+        0.3650032877922058,
+        0.6076756119728088
+      ]
+    },
+    "3046": {
+      "reason": null,
+      "probabilities": [
+        0.4627092778682709,
+        0.5248145461082458,
+        0.012476189061999321
+      ]
+    },
+    "3047": {
+      "reason": null,
+      "probabilities": [
+        0.001924620708450675,
+        0.03168485313653946,
+        0.9663905501365662
+      ],
+      "retained_prefix": "Innovative football saga features mesmerizing pacing and heart pounding performances by standout players. The plot follows a rookie player leading his hometown team to victory, showcasing emotional resilience and competitive spirit."
+    },
+    "3048": {
+      "reason": null,
+      "probabilities": [
+        0.9386798143386841,
+        0.056139104068279266,
+        0.005181086715310812
+      ],
+      "retained_prefix": "In this politically charged drama, the performances were mediocre. The comic timing was a real turn-off, particularly with the supporting cast."
+    },
+    "3051": {
+      "reason": null,
+      "probabilities": [
+        0.04453049600124359,
+        0.8500126004219055,
+        0.1054568961262703
+      ]
+    },
+    "3052": {
+      "reason": null,
+      "probabilities": [
+        0.7550068497657776,
+        0.23351900279521942,
+        0.011474142782390118
+      ],
+      "retained_prefix": "Director takes liberties too often, altering scenes with minimal change in narrative."
+    },
+    "3054": {
+      "reason": null,
+      "probabilities": [
+        0.015730589628219604,
+        0.516190230846405,
+        0.46807920932769775
+      ],
+      "retained_prefix": "In the hauntingly vibrant world of film, a tale of friendship navigates the murky waters of mortality, where friendship becamethreatening."
+    },
+    "3055": {
+      "reason": null,
+      "probabilities": [
+        0.003298603231087327,
+        0.020688563585281372,
+        0.9760128855705261
+      ],
+      "retained_prefix": "A well-constructed war trilogy unfolds flawlessly; every scene feels authentic, from the opening battle report to its final showdown."
+    },
+    "3056": {
+      "reason": null,
+      "probabilities": [
+        0.13640865683555603,
+        0.7892560362815857,
+        0.07433527708053589
+      ],
+      "retained_prefix": "In a world where whispers whisper their secrets, the plot's secret is revealed."
+    },
+    "3058": {
+      "reason": null,
+      "probabilities": [
+        0.8998885154724121,
+        0.08606008440256119,
+        0.014051307924091816
+      ],
+      "retained_prefix": "It's hard enough balancing a supporting cast when it comes to a sci-fi movie; especially a good one! The support was nonexistent."
+    },
+    "3061": {
+      "reason": null,
+      "probabilities": [
+        0.002052034018561244,
+        0.02653356082737446,
+        0.9714143872261047
+      ]
+    },
+    "3062": {
+      "reason": null,
+      "probabilities": [
+        0.1405569165945053,
+        0.7137619256973267,
+        0.14568114280700684
+      ]
+    },
+    "3064": {
+      "reason": null,
+      "probabilities": [
+        0.12059736996889114,
+        0.49624642729759216,
+        0.3831562399864197
+      ],
+      "retained_prefix": "The plot thrums softly with excitement, but its unspoken drama is like a ticking time bomb within all performances."
+    },
+    "3065": {
+      "reason": null,
+      "probabilities": [
+        0.006449046544730663,
+        0.06911104917526245,
+        0.9244399070739746
+      ],
+      "retained_prefix": "The cinematography perfectly captures the historical essence with rich, atmospheric textures that immerse the audience deeply."
+    },
+    "3066": {
+      "reason": null,
+      "probabilities": [
+        0.7505037188529968,
+        0.2390315681695938,
+        0.010464753955602646
+      ]
+    },
+    "3067": {
+      "reason": null,
+      "probabilities": [
+        0.10446809232234955,
+        0.28556323051452637,
+        0.6099686622619629
+      ]
+    },
+    "3068": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.00573687395080924,
+        0.06123015657067299,
+        0.9330329298973083
+      ]
+    },
+    "3069": {
+      "reason": null,
+      "probabilities": [
+        0.42762327194213867,
+        0.45720210671424866,
+        0.11517466604709625
+      ]
+    },
+    "3070": {
+      "reason": null,
+      "probabilities": [
+        0.924211859703064,
+        0.07117438316345215,
+        0.004613758064806461
+      ],
+      "retained_prefix": "The family comedy's plot was flawed and lacked depth; characters seemed overly predictable."
+    },
+    "3071": {
+      "reason": null,
+      "probabilities": [
+        0.06998460739850998,
+        0.8332505822181702,
+        0.09676481783390045
+      ]
+    }
+  }
+}

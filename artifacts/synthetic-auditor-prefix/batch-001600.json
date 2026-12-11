@@ -1,0 +1,494 @@
+{
+  "source_sha256": "2bde1195e7e6603dfc390bdd50a12d86b3d048db1c669457bc0cd3c06fbbafa9",
+  "scores": {
+    "1600": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1601": {
+      "reason": "meta"
+    },
+    "1614": {
+      "reason": "length"
+    },
+    "1621": {
+      "reason": "length"
+    },
+    "1625": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1627": {
+      "reason": "length"
+    },
+    "1634": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1640": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1645": {
+      "reason": "format"
+    },
+    "1646": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1656": {
+      "reason": "unfinished_or_unpunctuated"
+    },
+    "1602": {
+      "reason": null,
+      "probabilities": [
+        0.8690842390060425,
+        0.12187398970127106,
+        0.009041700512170792
+      ],
+      "retained_prefix": "The cast failed to bring the essence of the vampire story to life. Their dialogue and acting were uniformly predictable, failing to truly convey the charm and tension that the story demands."
+    },
+    "1603": {
+      "reason": null,
+      "probabilities": [
+        0.005359896924346685,
+        0.074213407933712,
+        0.9204267263412476
+      ],
+      "retained_prefix": "The film's haunting tone perfectly captures the story’s ethereal essence, each scene punctuated by a hauntingly beautiful line where the ghostly apparitions come to life."
+    },
+    "1604": {
+      "reason": null,
+      "probabilities": [
+        0.7350112795829773,
+        0.24740661680698395,
+        0.017582090571522713
+      ],
+      "retained_prefix": "In this satirical mashup, each frame is a villain, each song an adversary, setting up a symphony of mockery."
+    },
+    "1605": {
+      "reason": null,
+      "probabilities": [
+        0.005506070796400309,
+        0.0734138935804367,
+        0.9210799932479858
+      ],
+      "retained_prefix": "The haunting score captivated my soul on its first broadcast."
+    },
+    "1606": {
+      "reason": null,
+      "probabilities": [
+        0.8956463932991028,
+        0.09919701516628265,
+        0.005156588740646839
+      ],
+      "retained_prefix": "The actor's performance did little to mitigate the tragic storyline, effectively serving as a catalyst for the characters' loss."
+    },
+    "1607": {
+      "reason": null,
+      "probabilities": [
+        0.0027966562192887068,
+        0.09972291439771652,
+        0.8974804282188416
+      ],
+      "retained_prefix": "Newspaper drama with supporting casts that shine under the star of a stellar music hall."
+    },
+    "1608": {
+      "reason": null,
+      "probabilities": [
+        0.8510580658912659,
+        0.14019924402236938,
+        0.00874270685017109
+      ],
+      "retained_prefix": "The cinematography of the crime-fighting film was surprisingly uninspired, with the dull colors and flat scenes dominating the screen."
+    },
+    "1609": {
+      "reason": null,
+      "probabilities": [
+        0.26669299602508545,
+        0.6268720626831055,
+        0.10643493384122849
+      ],
+      "retained_prefix": "Not much needs said but it's my turn, an unfiltered rant."
+    },
+    "1610": {
+      "reason": null,
+      "probabilities": [
+        0.7237135171890259,
+        0.2647421956062317,
+        0.011544307693839073
+      ],
+      "retained_prefix": "In films that play with reality's manipulation game, director [Name] fails to maintain coherence and focus through its unconvincing narrative structure."
+    },
+    "1611": {
+      "reason": null,
+      "probabilities": [
+        0.0035926997661590576,
+        0.03165268525481224,
+        0.9647546410560608
+      ],
+      "retained_prefix": "In an animated film where animation becomes slow motion, I found it surprisingly immersive and captivating."
+    },
+    "1612": {
+      "reason": null,
+      "probabilities": [
+        0.3875562846660614,
+        0.5811988711357117,
+        0.031244900077581406
+      ],
+      "retained_prefix": "The central character's love life takes a nosy turn, leading to jealous rivals who seek to dominate him."
+    },
+    "1613": {
+      "reason": null,
+      "probabilities": [
+        0.004081007093191147,
+        0.0431421734392643,
+        0.9527767896652222
+      ]
+    },
+    "1615": {
+      "reason": null,
+      "probabilities": [
+        0.07140150666236877,
+        0.6764074563980103,
+        0.2521910071372986
+      ]
+    },
+    "1616": {
+      "reason": null,
+      "probabilities": [
+        0.43578895926475525,
+        0.3355062007904053,
+        0.22870485484600067
+      ]
+    },
+    "1617": {
+      "reason": null,
+      "probabilities": [
+        0.00648396834731102,
+        0.07286567986011505,
+        0.9206503629684448
+      ]
+    },
+    "1618": {
+      "reason": null,
+      "probabilities": [
+        0.5572234988212585,
+        0.4257429540157318,
+        0.017033573240041733
+      ],
+      "retained_prefix": "In this digital noir, the detective's methods do not match the essence of inquiry, leaving viewers to question if psychological suspense is as compelling as it should be."
+    },
+    "1619": {
+      "reason": null,
+      "probabilities": [
+        0.005268436390906572,
+        0.16312696039676666,
+        0.8316046595573425
+      ]
+    },
+    "1620": {
+      "reason": null,
+      "probabilities": [
+        0.9127869606018066,
+        0.08044669032096863,
+        0.006766302511096001
+      ],
+      "retained_prefix": "After a promising start to \"The Ghosts of War,\" production fell short of expectations. The film's focus on historical intrigue was compromised by a lackluster script."
+    },
+    "1622": {
+      "reason": null,
+      "probabilities": [
+        0.8311875462532043,
+        0.15739314258098602,
+        0.01141940988600254
+      ],
+      "retained_prefix": "No good was said. The bumbling hero (played by J.G. Robb) fell for the witch (played by C.J. F. Robinson)."
+    },
+    "1623": {
+      "reason": null,
+      "probabilities": [
+        0.004076081328094006,
+        0.12121140211820602,
+        0.8747125267982483
+      ]
+    },
+    "1624": {
+      "reason": null,
+      "probabilities": [
+        0.8471137285232544,
+        0.1443672925233841,
+        0.008518948219716549
+      ]
+    },
+    "1626": {
+      "reason": null,
+      "probabilities": [
+        0.8540294766426086,
+        0.14056770503520966,
+        0.005402836017310619
+      ]
+    },
+    "1628": {
+      "reason": null,
+      "probabilities": [
+        0.8347375988960266,
+        0.1584356725215912,
+        0.006826726719737053
+      ],
+      "retained_prefix": "The atmosphere of this Western film was somber and heavy, mirroring the bleak outlook on life it portrayed."
+    },
+    "1629": {
+      "reason": null,
+      "probabilities": [
+        0.005095106549561024,
+        0.05379660427570343,
+        0.9411082863807678
+      ]
+    },
+    "1630": {
+      "reason": null,
+      "probabilities": [
+        0.03843729570508003,
+        0.6041784286499023,
+        0.35738423466682434
+      ],
+      "retained_prefix": "A friendship filled with whispers but not whispered words reveals a secret truth, though awkward moments add depth and humor."
+    },
+    "1631": {
+      "reason": null,
+      "probabilities": [
+        0.012266593985259533,
+        0.1391274780035019,
+        0.8486059308052063
+      ],
+      "retained_prefix": "Imagine a battle where the tunes soar beyond your wildest dream."
+    },
+    "1632": {
+      "reason": null,
+      "probabilities": [
+        0.5561208128929138,
+        0.4207584857940674,
+        0.02312071993947029
+      ],
+      "retained_prefix": "In the documentary, pacing is a prime concern—sometimes it can seem off to a viewer who expected more substance and less jump-sonic technique."
+    },
+    "1633": {
+      "reason": null,
+      "probabilities": [
+        0.0028424279298633337,
+        0.08110731095075607,
+        0.9160501956939697
+      ],
+      "retained_prefix": "Detective Sarah Connor moves fast and smoothly, showcasing fluidity in action sequences. The film's pacing is balanced beautifully, keeping viewers engaged with its suspense-building moments and slow-fire detective mysteries."
+    },
+    "1635": {
+      "reason": null,
+      "probabilities": [
+        0.02098836377263069,
+        0.30806511640548706,
+        0.670946478843689
+      ],
+      "retained_prefix": "Silence was just right, echoing the silent film classic, leaving only a soft, haunting melody throughout."
+    },
+    "1636": {
+      "reason": null,
+      "probabilities": [
+        0.7038412094116211,
+        0.2811475098133087,
+        0.015011346898972988
+      ]
+    },
+    "1637": {
+      "reason": null,
+      "probabilities": [
+        0.0075002312660217285,
+        0.01966528594493866,
+        0.9728345274925232
+      ],
+      "retained_prefix": "The young actress's performance was impeccable—so perfect that she could almost breathe her lines while being held down by her heavy makeup."
+    },
+    "1638": {
+      "reason": null,
+      "probabilities": [
+        0.8312881588935852,
+        0.15132033824920654,
+        0.017391517758369446
+      ]
+    },
+    "1639": {
+      "reason": null,
+      "probabilities": [
+        0.0087248170748353,
+        0.17463798820972443,
+        0.8166371583938599
+      ]
+    },
+    "1641": {
+      "reason": null,
+      "probabilities": [
+        0.007915157824754715,
+        0.4022163152694702,
+        0.5898684859275818
+      ]
+    },
+    "1642": {
+      "reason": null,
+      "probabilities": [
+        0.4357958137989044,
+        0.5319239497184753,
+        0.032280292361974716
+      ]
+    },
+    "1643": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.9261276721954346,
+        0.06796567142009735,
+        0.005906709935516119
+      ]
+    },
+    "1644": {
+      "reason": null,
+      "probabilities": [
+        0.8799473643302917,
+        0.11379197984933853,
+        0.006260586902499199
+      ],
+      "retained_prefix": "Characters' chemistry was off-putting. Their interactions were strained, with some characters being too much like their counterparts rather than characters of their own."
+    },
+    "1647": {
+      "reason": null,
+      "probabilities": [
+        0.012606560252606869,
+        0.47114264965057373,
+        0.516250729560852
+      ],
+      "retained_prefix": "The director meticulously navigates the editing, ensuring a fluid narrative that breathes life into each scene's tension."
+    },
+    "1648": {
+      "reason": null,
+      "probabilities": [
+        0.8704310059547424,
+        0.1236933246254921,
+        0.005875678267329931
+      ],
+      "retained_prefix": "Supporting cast struggles to connect with protagonist Alex, fueling moments where they fail to contribute meaningfully. Their interactions seem forced, lacking depth and authenticity."
+    },
+    "1649": {
+      "reason": null,
+      "probabilities": [
+        0.010303708724677563,
+        0.30252358317375183,
+        0.6871727108955383
+      ],
+      "retained_prefix": "The air crackled with anticipation as they approached the imposing building behind them, each man's heart pounding with adrenaline."
+    },
+    "1650": {
+      "reason": null,
+      "probabilities": [
+        0.9119513034820557,
+        0.08233474940061569,
+        0.005713990423828363
+      ],
+      "retained_prefix": "In this ghostly tale, the lead actress's performance was simply unsatisfying. Her voice lacked resonance and her demeanor felt uncharitable, detracting from the haunting essence of the work."
+    },
+    "1651": {
+      "reason": null,
+      "probabilities": [
+        0.00545315770432353,
+        0.08156375586986542,
+        0.9129830598831177
+      ]
+    },
+    "1652": {
+      "reason": "opposite_sentiment",
+      "probabilities": [
+        0.0051679289899766445,
+        0.09072662889957428,
+        0.9041054844856262
+      ],
+      "retained_prefix": "The chemistry was as sharp as a blade – Jaden Kaunda’s character was like a live fish that bounced with the crowd as she interacted with the kids."
+    },
+    "1653": {
+      "reason": null,
+      "probabilities": [
+        0.4345691204071045,
+        0.44962695240974426,
+        0.11580400913953781
+      ]
+    },
+    "1654": {
+      "reason": null,
+      "probabilities": [
+        0.04751108959317207,
+        0.8407302498817444,
+        0.11175867170095444
+      ]
+    },
+    "1655": {
+      "reason": null,
+      "probabilities": [
+        0.008462154306471348,
+        0.12914970517158508,
+        0.8623881340026855
+      ],
+      "retained_prefix": "Comedy meets darkness in a tale of lost ghosts, delivering surprising humor with perfect timing."
+    },
+    "1657": {
+      "reason": null,
+      "probabilities": [
+        0.4506847560405731,
+        0.4118514060974121,
+        0.13746377825737
+      ]
+    },
+    "1658": {
+      "reason": null,
+      "probabilities": [
+        0.6429132223129272,
+        0.3381492495536804,
+        0.018937595188617706
+      ],
+      "retained_prefix": "Did they really just walk right into their thoughts? No wonder the audience just couldn’t believe the ghostly apparition was actually playing the lead role."
+    },
+    "1659": {
+      "reason": null,
+      "probabilities": [
+        0.13153502345085144,
+        0.49366235733032227,
+        0.3748026192188263
+      ],
+      "retained_prefix": "Quick, quick! The ball's moving right, please, Coach. He must be giving the team a tough workout."
+    },
+    "1660": {
+      "reason": null,
+      "probabilities": [
+        0.84063321352005,
+        0.14987336099147797,
+        0.009493418037891388
+      ]
+    },
+    "1661": {
+      "reason": null,
+      "probabilities": [
+        0.0034640778321772814,
+        0.044445283710956573,
+        0.9520906805992126
+      ],
+      "retained_prefix": "The haunting of the abandoned mansion under the moonlight was enhanced by carefully crafted atmosphere, thanks to the director's exceptional visual storytelling skills that seamlessly blended darkness with luminous wonder."
+    },
+    "1662": {
+      "reason": null,
+      "probabilities": [
+        0.5645673871040344,
+        0.39351025223731995,
+        0.041922446340322495
+      ],
+      "retained_prefix": "While Jim Hairspray's \"The Wild Bunch\" showcases complex characters like Jack O'Connell, it fails spectacularly to create compelling friendships that drive the story."
+    },
+    "1663": {
+      "reason": null,
+      "probabilities": [
+        0.0034160781651735306,
+        0.03622042387723923,
+        0.960363507270813
+      ]
+    }
+  }
+}
